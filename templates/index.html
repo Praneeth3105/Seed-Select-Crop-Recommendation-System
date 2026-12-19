@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="seedselect-token" content="{{ token }}">
+<title>SeedSelect · Crop variety intelligence</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='styles.css') }}">
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="#recommend"><span class="brandmark">✳</span><span>SeedSelect<small>FARM DECISION SUPPORT</small></span></a>
+  <nav aria-label="Main navigation">
+    <button type="button" data-page="recommend" class="nav active"><span>◈</span> Recommend</button>
+    <button type="button" data-page="weather" class="nav"><span>☼</span> Weather &amp; risk</button>
+    <button type="button" data-page="market" class="nav"><span>▥</span> Market &amp; yield</button>
+    <button type="button" data-page="farm" class="nav"><span>▤</span> Farmer records</button>
+    <button type="button" data-page="models" class="nav"><span>◎</span> Model health</button>
+  </nav>
+  <div class="side-note"><span class="status-dot"></span> Local workspace<br><small>Private farm records remain on this computer.</small></div>
+</aside>
+<main class="workspace">
+  <header class="topbar"><div><span class="eyebrow">SEEDSELECT / DECISION WORKSPACE</span><h1 id="pageTitle">Crop recommendation</h1></div><button id="refreshStatus" type="button" class="button secondary small">Refresh model status</button></header>
+  <div class="banner" id="modelBanner" role="status">Checking installed models…</div>
+  <section id="recommend" class="page visible">
+    <div class="intro"><h2>Plan a crop for your field</h2><p>Use a soil photograph and measured land conditions, then compare source-backed seed variety candidates for your region and season.</p></div>
+    <div class="columns">
+      <div class="panel">
+        <h3>Field details</h3>
+        <form id="recommendForm">
+          <div class="form-grid">
+            <label>State<select id="recState" name="state">{% for s in states %}<option {% if s=='Andhra Pradesh' %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
+            <label>Growing season<select id="recSeason" name="season"><option>Kharif</option><option>Rabi</option><option>Zaid</option></select></label>
+          </div>
+          <label>Farmer ID <small>(optional, pseudonymous)</small><input id="recFarmer" name="farmer_id" maxlength="60" placeholder="e.g. FARM-001"></label>
+          <div class="section-heading"><h4>Soil type</h4><span id="soilSource" class="tag neutral">Manual selection</span></div>
+          <label class="upload" id="dropZone"><img id="imagePreview" alt="Selected soil image" hidden><span id="uploadLabel"><strong>Choose a soil photograph</strong><small>JPEG, PNG or WebP · up to 6 MB</small></span><input id="soilImage" type="file" accept="image/jpeg,image/png,image/webp,image/bmp,image/tiff"></label>
+          <button class="button secondary" id="classifyBtn" type="button">Classify soil image</button>
+          <div id="soilResult" class="result" aria-live="polite"></div>
+          <label>Soil category<select id="soilSelect" name="soil">{% for s in soils %}<option>{{ s }}</option>{% endfor %}</select></label>
+          <label class="check"><input type="checkbox" id="experienceEnabled" checked> Prefer matching prior farmer outcomes and feedback</label>
+          <label class="check"><input type="checkbox" id="numericEnabled" checked> Use numeric crop prediction</label>
+          <p class="help">Enter measured NPK and pH, and temperature, humidity and rainfall using the original training-data units and time period. Forecast values are not automatically inserted.</p>
+          <div id="numericFields" class="form-grid numeric">
+            <label>Nitrogen (N)<input name="N" type="number" min="0" step="any" placeholder="Measured N" required></label>
+            <label>Phosphorus (P)<input name="P" type="number" min="0" step="any" placeholder="Measured P" required></label>
+            <label>Potassium (K)<input name="K" type="number" min="0" step="any" placeholder="Measured K" required></label>
+            <label>Temperature (°C)<input name="temperature" type="number" step="any" placeholder="Measured temperature" required></label>
+            <label>Humidity (%)<input name="humidity" type="number" min="0" max="100" step="any" placeholder="0–100" required></label>
+            <label>Soil pH<input name="ph" type="number" min="0" max="14" step="any" placeholder="0–14" required></label>
+            <label>Rainfall (mm)<input name="rainfall" type="number" min="0" step="any" placeholder="Comparable period" required></label>
+          </div>
+          <button class="button primary full" id="recommendBtn" type="submit">Generate recommendations</button>
+        </form>
+      </div>
+      <div class="results-stack">
+        <div class="panel"><div class="section-heading"><h3>Crop predictions</h3><span class="tag neutral">Numeric ML</span></div><div id="cropResult" class="empty">Enter your measured soil and climate values to see ranked crop predictions.</div></div>
+        <div class="panel"><div class="section-heading"><h3>Seed variety candidates</h3><span class="tag neutral">Reference-based</span></div><div id="varietyResult" class="empty">Choose a region, season and soil type to find candidate varieties. Unverified synthetic rows are excluded.</div></div>
+        <div class="panel"><h3>Farmer experience</h3><div id="experienceResult" class="empty">Add prior consented harvest records with a farmer ID to find experience-based evidence.</div></div>
+        <div class="panel muted"><h3>Before planting</h3><p>Confirm the cultivar, local water conditions and soil chemistry with agricultural extension. A model score is not a guarantee of yield or crop suitability.</p></div>
+      </div>
+    </div>
+  </section>
+  <section id="weather" class="page">
+    <div class="intro"><h2>Weather and crop risk indicators</h2><p>Compare a seven-day forecast with a three-year historical baseline. Weather anomalies are not a trained crop-failure probability.</p></div>
+    <div class="panel">
+      <form id="weatherForm">
+        <div class="form-grid four">
+          <label>Location reference<select id="locSelect">{% for l in locations %}<option value="{{ l.location_id }}" data-lat="{{ l.latitude }}" data-lon="{{ l.longitude }}">{{ l.city }}, {{ l.state }}</option>{% endfor %}<option value="custom">Own farm coordinates</option></select></label>
+          <label>Latitude<input id="lat" name="latitude" type="number" step="any" min="-90" max="90" required></label>
+          <label>Longitude<input id="lon" name="longitude" type="number" step="any" min="-180" max="180" required></label>
+          <button class="button primary" type="submit">Get live forecast</button>
+        </div>
+      </form>
+      <p class="help">Reference coordinates are approximate city centres; enter actual field coordinates for more relevant estimates. Open-Meteo does not require a key for eligible noncommercial use.</p>
+      <div id="weatherError" class="result" aria-live="polite"></div>
+    </div>
+    <div class="panel"><div class="section-heading"><h3>Seven-day forecast</h3><span class="tag neutral" id="weatherTag">Not requested</span></div><div id="forecast" class="empty">Request live weather to see forecast values.</div></div>
+    <div class="columns equal">
+      <div class="panel"><h3>Historical monthly rainfall</h3><div id="historyChart" class="empty">Historical weather estimates will appear here.</div></div>
+      <div class="panel"><h3>Risk indicators</h3><div id="risk" class="empty">No live comparison available. Risk cannot be estimated yet.</div></div>
+    </div>
+  </section>
+  <section id="market" class="page">
+    <div class="intro"><h2>Local market and agricultural trends</h2><p>Compare actual mandi price records, local buyer demand, market arrivals and production. Demo data is opt-in and clearly identified.</p></div>
+    <div class="panel">
+      <form id="marketForm"><div class="form-grid four">
+        <label>State<select name="state" id="marketState">{% for s in states %}<option {% if s=='Andhra Pradesh' %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
+        <label>Crop<select name="crop" id="marketCrop">{% for c in crops %}<option value="{{ c }}" {% if c=='rice' %}selected{% endif %}>{{ c|title }}</option>{% endfor %}</select></label>
+        <label>Analysis<select name="kind" id="marketKind"><option value="market">Market price history</option><option value="demand">Historical demand</option><option value="production">District yield</option></select></label>
+        <button type="submit" class="button primary">View trends</button>
+      </div><label>District or city (optional exact match)<input name="district" id="marketDistrict" maxlength="100" placeholder="e.g. Guntur"></label><label class="check"><input name="demo" id="demoToggle" type="checkbox"> Show synthetic demo records (not real data)</label></form>
+      <div class="actions"><button id="liveMandi" type="button" class="button secondary">Fetch government mandi prices</button><a href="/api/template/market" class="button ghost" id="schemaLink">Download CSV schema</a></div>
+      <div id="marketMessage" class="result" aria-live="polite"></div>
+    </div>
+    <div class="panel"><div class="section-heading"><h3>Historical trend</h3><span id="marketTag" class="tag neutral">No data requested</span></div><div id="marketChart" class="empty">Choose a data source and run analysis.</div></div>
+    <div class="panel"><h3>Records</h3><div id="marketRecords" class="empty">No records loaded.</div></div>
+    <div class="panel"><h3>Import your observed data</h3><form id="importForm"><div class="form-grid"><label>Dataset<select name="kind"><option value="market">Market prices</option><option value="demand">Buyer demand</option><option value="production">Production / yield</option></select></label><label>CSV file<input name="file" type="file" accept=".csv,text/csv" required></label></div><label class="check"><input type="checkbox" name="confirm" required> I confirm these are actual observations, not generated demo records.</label><button class="button primary" type="submit">Import records</button><div id="importMsg" class="result" aria-live="polite"></div></form><p class="help">Import replaces the previous file of that category. Use the downloadable schema. Standard AGMARKNET price headers are accepted; actual data is still user-supplied and not independently verified.</p></div>
+  </section>
+  <section id="farm" class="page">
+    <div class="intro"><h2>Farmer experience and feedback</h2><p>Record actual outcomes with consent and pseudonymous IDs. Prior user-reported observations support contextual recommendations; retraining requires a separate validated process.</p></div>
+    <div class="columns equal">
+      <div class="panel">
+        <h3>Add previous harvest</h3>
+        <form id="historyForm">
+          <label>Farmer ID<input name="farmer_id" required maxlength="60" placeholder="FARM-001"></label>
+          <div class="form-grid">
+            <label>State<select name="state">{% for s in states %}<option {% if s=='Andhra Pradesh' %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
+            <label>District / city<input name="city" maxlength="100"></label>
+            <label>Year<input name="year" type="number" min="1900" max="{{ year }}" value="{{ year-1 }}" required></label>
+            <label>Season<select name="season"><option>Kharif</option><option>Rabi</option><option>Zaid</option></select></label>
+            <label>Soil<select name="soil_type">{% for s in soils %}<option>{{ s }}</option>{% endfor %}</select></label>
+            <label>Crop<input name="crop" required maxlength="60" placeholder="e.g. rice"></label>
+            <label>Variety<input name="crop_variety" maxlength="100"></label>
+            <label>Water supply<select name="water_supply"><option>irrigated</option><option>rainfed</option><option>other</option></select></label>
+            <label>Area (hectares)<input name="area_ha" type="number" min=".001" step="any" required></label>
+            <label>Actual harvest (kg)<input name="harvest_kg" type="number" min="0" step="any" required></label>
+          </div>
+          <label>Observed outcome<select name="outcome"><option value="successful">Successful</option><option value="partial_loss">Partial loss</option><option value="failure">Failure</option></select></label>
+          <label class="check"><input name="consent" type="checkbox" required> I consent to saving this actual harvest record locally.</label>
+          <button class="button primary full" type="submit">Save harvest record</button><div id="historyMsg" class="result" aria-live="polite"></div>
+        </form>
+      </div>
+      <div class="panel"><h3>Give recommendation feedback</h3>
+        <form id="feedbackForm">
+          <label>Farmer ID<input name="farmer_id" required maxlength="60" placeholder="FARM-001"></label>
+          <div class="form-grid">
+            <label>State<select name="state">{% for s in states %}<option {% if s=='Andhra Pradesh' %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
+            <label>Season<select name="season"><option>Kharif</option><option>Rabi</option><option>Zaid</option></select></label>
+            <label>Soil<select name="soil_type">{% for s in soils %}<option>{{ s }}</option>{% endfor %}</select></label>
+            <label>Recommended crop<input name="recommended_crop" required maxlength="60"></label>
+            <label>Recommended variety<input name="recommended_variety" maxlength="100"></label>
+            <label>Adopted?<select name="adopted"><option value="not_yet">Not yet</option><option value="yes">Yes</option><option value="no">No</option></select></label>
+            <label>Rating (1–5)<select name="rating_1_to_5"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label>
+            <label>Observed outcome<select name="observed_outcome"><option value="not_observed">Not observed yet</option><option value="successful">Successful</option><option value="partial_loss">Partial loss</option><option value="failure">Failure</option></select></label>
+          </div>
+          <label>Feedback<textarea name="feedback_text" rows="3" maxlength="1000" placeholder="What worked well?"></textarea></label>
+          <label class="check"><input name="consent" type="checkbox" required> I consent to saving this actual feedback locally.</label>
+          <button class="button primary full" type="submit">Save feedback</button><div id="feedbackMsg" class="result" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+    <div class="panel"><h3>Saved records</h3><form id="recordForm" class="form-grid"><label>Farmer ID<input name="farmer_id" maxlength="60" required></label><button type="submit" class="button primary">View saved records</button></form><div class="actions"><button id="downloadHistory" class="button secondary" type="button">Download harvest CSV</button><button id="downloadFeedback" class="button secondary" type="button">Download feedback CSV</button></div><div id="savedRecords" class="empty">Enter your farmer ID.</div></div>
+  </section>
+  <section id="models" class="page">
+    <div class="intro"><h2>Model health and deployment</h2><p>Check actual installed files and evaluation provenance. Running the application does not change the measured test results.</p></div>
+    <div class="panel"><h3>Installation</h3><div id="modelDetails" class="empty">Checking model files…</div><p class="help">Copy your own <code>SeedSelect_Trained_Artifacts.zip</code> next to <code>app.py</code> and restart. Install <code>requirements-soil.txt</code> for TFLite classification.</p></div>
+    <div class="panel"><h3>Measured model metrics</h3><div id="metricsTable" class="empty">Model metrics are shown only from installed artifacts or locally recreated crop training.</div><p class="help">Soil image results from the original notebook are provisional because original augmentation families were unknown. Crop CSV evaluation is not independent field performance.</p></div>
+    <div class="panel"><h3>Data governance</h3><p>All synthetic rows remain labelled. Imported actual records are not independently verified. No synthetic labels are used to train the production model. Farmer feedback is collected for reviewed retraining, not automatic self-learning. No calibrated crop failure probability is claimed.</p></div>
+  </section>
+  <footer>SeedSelect · Local agricultural decision support · Verify recommendations before field use</footer>
+</main>
+<script src="{{ url_for('static',filename='app.js') }}" defer></script>
+</body></html>

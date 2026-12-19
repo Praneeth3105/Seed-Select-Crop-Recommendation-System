@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+storage/*
+!storage/.gitkeep
+models/*
+!models/README.txt
+SeedSelect_Trained_Artifacts.zip

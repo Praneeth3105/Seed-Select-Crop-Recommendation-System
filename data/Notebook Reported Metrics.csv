@@ -1,0 +1,5 @@
+model,test_rows,accuracy,balanced_accuracy,macro_f1,macro_roc_auc,evaluation_protocol
+Soil multiclass,803,0.937733,0.894913,0.896208,0.992326,Provisional perceptual hash group split; independent original holdout not available
+Soil binary,803,0.992528,0.990046,0.990046,0.998537,Black soil versus other soils; provisional split
+ExtraTrees crop,330,0.993939,0.993939,0.993933,1.000000,Original crop CSV held-out split; external field validation absent
+Neural crop,330,0.978788,0.978788,0.978778,0.999817,Original crop CSV held-out split; external field validation absent

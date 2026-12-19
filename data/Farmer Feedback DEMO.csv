@@ -1,0 +1,601 @@
+feedback_id,farmer_id,location_id,state,recommended_crop,rating_1_to_5,adopted,feedback_text,data_status,source
+DEMO-FB0000,DEMO-F000,TS-WGL,Telangana,rice,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0001,DEMO-F001,MP-BPL,Madhya Pradesh,mothbeans,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0002,DEMO-F002,KL-TVM,Kerala,cotton,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0003,DEMO-F003,KL-TVM,Kerala,maize,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0004,DEMO-F004,TS-WGL,Telangana,rice,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0005,DEMO-F005,RJ-JDH,Rajasthan,rice,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0006,DEMO-F006,BR-PAT,Bihar,mothbeans,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0007,DEMO-F007,MP-BPL,Madhya Pradesh,chickpea,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0008,DEMO-F008,MH-NGP,Maharashtra,rice,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0009,DEMO-F009,RJ-JDH,Rajasthan,maize,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0010,DEMO-F010,MP-BPL,Madhya Pradesh,mothbeans,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0011,DEMO-F011,HP-SML,Himachal Pradesh,rice,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0012,DEMO-F012,MP-BPL,Madhya Pradesh,wheat,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0013,DEMO-F013,RJ-JDH,Rajasthan,wheat,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0014,DEMO-F014,TS-WGL,Telangana,wheat,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0015,DEMO-F015,RJ-JDH,Rajasthan,wheat,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0016,DEMO-F016,AP-VSK,Andhra Pradesh,chickpea,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0017,DEMO-F017,KL-TVM,Kerala,chickpea,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0018,DEMO-F018,BR-PAT,Bihar,cotton,3,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0019,DEMO-F019,MH-NGP,Maharashtra,rice,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0020,DEMO-F020,MP-BPL,Madhya Pradesh,cotton,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0021,DEMO-F021,BR-PAT,Bihar,rice,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0022,DEMO-F022,OD-BBS,Odisha,wheat,1,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0023,DEMO-F023,KL-TVM,Kerala,chickpea,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0024,DEMO-F024,RJ-JDH,Rajasthan,maize,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0025,DEMO-F025,TS-WGL,Telangana,wheat,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0026,DEMO-F026,AP-VSK,Andhra Pradesh,cotton,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0027,DEMO-F027,MP-BPL,Madhya Pradesh,wheat,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0028,DEMO-F028,MP-BPL,Madhya Pradesh,rice,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0029,DEMO-F029,RJ-JDH,Rajasthan,maize,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0030,DEMO-F030,HP-SML,Himachal Pradesh,chickpea,1,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0031,DEMO-F031,UK-ALM,Uttarakhand,cotton,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0032,DEMO-F032,KL-TVM,Kerala,wheat,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0033,DEMO-F033,TS-WGL,Telangana,wheat,3,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0034,DEMO-F034,PB-LDH,Punjab,cotton,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0035,DEMO-F035,UK-ALM,Uttarakhand,mothbeans,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0036,DEMO-F036,MH-NGP,Maharashtra,rice,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0037,DEMO-F037,AP-VSK,Andhra Pradesh,rice,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0038,DEMO-F038,RJ-JDH,Rajasthan,rice,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0039,DEMO-F039,BR-PAT,Bihar,rice,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0040,DEMO-F040,OD-BBS,Odisha,maize,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0041,DEMO-F041,RJ-JDH,Rajasthan,maize,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0042,DEMO-F042,RJ-JDH,Rajasthan,wheat,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0043,DEMO-F043,PB-LDH,Punjab,cotton,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0044,DEMO-F044,MP-BPL,Madhya Pradesh,rice,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0045,DEMO-F045,UK-ALM,Uttarakhand,mothbeans,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0046,DEMO-F046,KL-TVM,Kerala,maize,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0047,DEMO-F047,HP-SML,Himachal Pradesh,rice,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0048,DEMO-F048,UK-ALM,Uttarakhand,maize,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0049,DEMO-F049,RJ-JDH,Rajasthan,chickpea,4,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0050,DEMO-F050,OD-BBS,Odisha,maize,4,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0051,DEMO-F051,TS-WGL,Telangana,chickpea,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0052,DEMO-F052,AP-VSK,Andhra Pradesh,chickpea,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0053,DEMO-F053,MH-NGP,Maharashtra,mothbeans,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0054,DEMO-F054,PB-LDH,Punjab,cotton,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0055,DEMO-F055,MP-BPL,Madhya Pradesh,maize,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0056,DEMO-F056,BR-PAT,Bihar,cotton,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0057,DEMO-F057,AP-VSK,Andhra Pradesh,cotton,1,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0058,DEMO-F058,MP-BPL,Madhya Pradesh,wheat,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0059,DEMO-F059,TS-WGL,Telangana,mothbeans,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0060,DEMO-F060,OD-BBS,Odisha,maize,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0061,DEMO-F061,HP-SML,Himachal Pradesh,wheat,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0062,DEMO-F062,MH-NGP,Maharashtra,wheat,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0063,DEMO-F063,KL-TVM,Kerala,maize,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0064,DEMO-F064,UK-ALM,Uttarakhand,maize,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0065,DEMO-F065,RJ-JDH,Rajasthan,mothbeans,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0066,DEMO-F066,MH-NGP,Maharashtra,wheat,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0067,DEMO-F067,BR-PAT,Bihar,cotton,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0068,DEMO-F068,PB-LDH,Punjab,mothbeans,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0069,DEMO-F069,MH-NGP,Maharashtra,wheat,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0070,DEMO-F070,BR-PAT,Bihar,mothbeans,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0071,DEMO-F071,BR-PAT,Bihar,chickpea,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0072,DEMO-F072,UK-ALM,Uttarakhand,cotton,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0073,DEMO-F073,AP-GNT,Andhra Pradesh,maize,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0074,DEMO-F074,UK-ALM,Uttarakhand,maize,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0075,DEMO-F075,RJ-JDH,Rajasthan,cotton,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0076,DEMO-F076,HP-SML,Himachal Pradesh,cotton,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0077,DEMO-F077,HP-SML,Himachal Pradesh,maize,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0078,DEMO-F078,UK-ALM,Uttarakhand,wheat,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0079,DEMO-F079,AP-GNT,Andhra Pradesh,rice,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0080,DEMO-F080,RJ-JDH,Rajasthan,maize,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0081,DEMO-F081,TS-WGL,Telangana,mothbeans,2,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0082,DEMO-F082,UK-ALM,Uttarakhand,maize,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0083,DEMO-F083,AP-VSK,Andhra Pradesh,cotton,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0084,DEMO-F084,OD-BBS,Odisha,cotton,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0085,DEMO-F085,BR-PAT,Bihar,cotton,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0086,DEMO-F086,KL-TVM,Kerala,cotton,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0087,DEMO-F087,AP-GNT,Andhra Pradesh,cotton,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0088,DEMO-F088,MP-BPL,Madhya Pradesh,chickpea,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0089,DEMO-F089,AP-VSK,Andhra Pradesh,wheat,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0090,DEMO-F090,BR-PAT,Bihar,wheat,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0091,DEMO-F091,OD-BBS,Odisha,chickpea,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0092,DEMO-F092,UK-ALM,Uttarakhand,maize,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0093,DEMO-F093,OD-BBS,Odisha,mothbeans,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0094,DEMO-F094,MP-BPL,Madhya Pradesh,wheat,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0095,DEMO-F095,MP-BPL,Madhya Pradesh,chickpea,1,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0096,DEMO-F096,AP-VSK,Andhra Pradesh,chickpea,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0097,DEMO-F097,BR-PAT,Bihar,mothbeans,3,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0098,DEMO-F098,AP-VSK,Andhra Pradesh,mothbeans,1,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0099,DEMO-F099,OD-BBS,Odisha,mothbeans,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0100,DEMO-F100,AP-GNT,Andhra Pradesh,rice,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0101,DEMO-F101,OD-BBS,Odisha,maize,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0102,DEMO-F102,HP-SML,Himachal Pradesh,cotton,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0103,DEMO-F103,OD-BBS,Odisha,wheat,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0104,DEMO-F104,KL-TVM,Kerala,mothbeans,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0105,DEMO-F105,UK-ALM,Uttarakhand,chickpea,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0106,DEMO-F106,MP-BPL,Madhya Pradesh,wheat,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0107,DEMO-F107,UK-ALM,Uttarakhand,maize,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0108,DEMO-F108,OD-BBS,Odisha,maize,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0109,DEMO-F109,BR-PAT,Bihar,maize,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0110,DEMO-F110,TS-WGL,Telangana,mothbeans,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0111,DEMO-F111,PB-LDH,Punjab,rice,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0112,DEMO-F112,AP-GNT,Andhra Pradesh,mothbeans,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0113,DEMO-F113,UK-ALM,Uttarakhand,mothbeans,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0114,DEMO-F114,AP-VSK,Andhra Pradesh,maize,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0115,DEMO-F115,AP-GNT,Andhra Pradesh,rice,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0116,DEMO-F116,MH-NGP,Maharashtra,maize,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0117,DEMO-F117,TS-WGL,Telangana,rice,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0118,DEMO-F118,OD-BBS,Odisha,maize,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0119,DEMO-F119,HP-SML,Himachal Pradesh,rice,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0120,DEMO-F120,MH-NGP,Maharashtra,rice,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0121,DEMO-F121,MP-BPL,Madhya Pradesh,mothbeans,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0122,DEMO-F122,PB-LDH,Punjab,cotton,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0123,DEMO-F123,MP-BPL,Madhya Pradesh,chickpea,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0124,DEMO-F124,AP-VSK,Andhra Pradesh,mothbeans,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0125,DEMO-F125,MH-NGP,Maharashtra,cotton,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0126,DEMO-F126,UK-ALM,Uttarakhand,rice,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0127,DEMO-F127,UK-ALM,Uttarakhand,cotton,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0128,DEMO-F128,OD-BBS,Odisha,rice,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0129,DEMO-F129,UK-ALM,Uttarakhand,mothbeans,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0130,DEMO-F130,OD-BBS,Odisha,cotton,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0131,DEMO-F131,RJ-JDH,Rajasthan,maize,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0132,DEMO-F132,BR-PAT,Bihar,wheat,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0133,DEMO-F133,AP-VSK,Andhra Pradesh,chickpea,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0134,DEMO-F134,BR-PAT,Bihar,rice,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0135,DEMO-F135,AP-GNT,Andhra Pradesh,wheat,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0136,DEMO-F136,MH-NGP,Maharashtra,chickpea,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0137,DEMO-F137,AP-GNT,Andhra Pradesh,mothbeans,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0138,DEMO-F138,MP-BPL,Madhya Pradesh,cotton,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0139,DEMO-F139,MH-NGP,Maharashtra,cotton,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0140,DEMO-F140,MP-BPL,Madhya Pradesh,chickpea,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0141,DEMO-F141,UK-ALM,Uttarakhand,maize,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0142,DEMO-F142,PB-LDH,Punjab,maize,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0143,DEMO-F143,OD-BBS,Odisha,cotton,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0144,DEMO-F144,AP-VSK,Andhra Pradesh,cotton,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0145,DEMO-F145,UK-ALM,Uttarakhand,wheat,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0146,DEMO-F146,RJ-JDH,Rajasthan,wheat,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0147,DEMO-F147,UK-ALM,Uttarakhand,mothbeans,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0148,DEMO-F148,AP-GNT,Andhra Pradesh,chickpea,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0149,DEMO-F149,HP-SML,Himachal Pradesh,maize,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0150,DEMO-F150,HP-SML,Himachal Pradesh,rice,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0151,DEMO-F151,KL-TVM,Kerala,wheat,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0152,DEMO-F152,KL-TVM,Kerala,chickpea,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0153,DEMO-F153,AP-GNT,Andhra Pradesh,cotton,3,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0154,DEMO-F154,OD-BBS,Odisha,wheat,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0155,DEMO-F155,OD-BBS,Odisha,chickpea,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0156,DEMO-F156,OD-BBS,Odisha,cotton,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0157,DEMO-F157,BR-PAT,Bihar,mothbeans,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0158,DEMO-F158,UK-ALM,Uttarakhand,mothbeans,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0159,DEMO-F159,RJ-JDH,Rajasthan,maize,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0160,DEMO-F160,HP-SML,Himachal Pradesh,wheat,1,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0161,DEMO-F161,PB-LDH,Punjab,maize,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0162,DEMO-F162,OD-BBS,Odisha,rice,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0163,DEMO-F163,PB-LDH,Punjab,wheat,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0164,DEMO-F164,HP-SML,Himachal Pradesh,cotton,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0165,DEMO-F165,OD-BBS,Odisha,chickpea,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0166,DEMO-F166,RJ-JDH,Rajasthan,rice,3,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0167,DEMO-F167,PB-LDH,Punjab,cotton,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0168,DEMO-F168,TS-WGL,Telangana,rice,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0169,DEMO-F169,BR-PAT,Bihar,rice,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0170,DEMO-F170,RJ-JDH,Rajasthan,mothbeans,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0171,DEMO-F171,OD-BBS,Odisha,wheat,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0172,DEMO-F172,BR-PAT,Bihar,mothbeans,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0173,DEMO-F173,AP-GNT,Andhra Pradesh,chickpea,4,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0174,DEMO-F174,BR-PAT,Bihar,mothbeans,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0175,DEMO-F175,OD-BBS,Odisha,cotton,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0176,DEMO-F176,KL-TVM,Kerala,rice,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0177,DEMO-F177,PB-LDH,Punjab,cotton,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0178,DEMO-F178,OD-BBS,Odisha,rice,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0179,DEMO-F179,TS-WGL,Telangana,mothbeans,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0180,DEMO-F180,HP-SML,Himachal Pradesh,wheat,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0181,DEMO-F181,TS-WGL,Telangana,maize,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0182,DEMO-F182,PB-LDH,Punjab,maize,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0183,DEMO-F183,RJ-JDH,Rajasthan,rice,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0184,DEMO-F184,MP-BPL,Madhya Pradesh,wheat,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0185,DEMO-F185,OD-BBS,Odisha,chickpea,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0186,DEMO-F186,MP-BPL,Madhya Pradesh,maize,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0187,DEMO-F187,BR-PAT,Bihar,rice,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0188,DEMO-F188,AP-GNT,Andhra Pradesh,mothbeans,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0189,DEMO-F189,TS-WGL,Telangana,mothbeans,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0190,DEMO-F190,MH-NGP,Maharashtra,maize,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0191,DEMO-F191,AP-VSK,Andhra Pradesh,wheat,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0192,DEMO-F192,AP-GNT,Andhra Pradesh,chickpea,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0193,DEMO-F193,UK-ALM,Uttarakhand,wheat,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0194,DEMO-F194,UK-ALM,Uttarakhand,cotton,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0195,DEMO-F195,AP-GNT,Andhra Pradesh,chickpea,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0196,DEMO-F196,BR-PAT,Bihar,cotton,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0197,DEMO-F197,BR-PAT,Bihar,chickpea,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0198,DEMO-F198,HP-SML,Himachal Pradesh,mothbeans,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0199,DEMO-F199,MH-NGP,Maharashtra,cotton,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0200,DEMO-F200,TS-WGL,Telangana,wheat,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0201,DEMO-F201,UK-ALM,Uttarakhand,chickpea,4,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0202,DEMO-F202,AP-VSK,Andhra Pradesh,chickpea,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0203,DEMO-F203,KL-TVM,Kerala,mothbeans,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0204,DEMO-F204,KL-TVM,Kerala,rice,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0205,DEMO-F205,RJ-JDH,Rajasthan,maize,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0206,DEMO-F206,AP-GNT,Andhra Pradesh,cotton,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0207,DEMO-F207,RJ-JDH,Rajasthan,mothbeans,4,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0208,DEMO-F208,TS-WGL,Telangana,cotton,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0209,DEMO-F209,MP-BPL,Madhya Pradesh,mothbeans,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0210,DEMO-F210,RJ-JDH,Rajasthan,cotton,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0211,DEMO-F211,HP-SML,Himachal Pradesh,chickpea,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0212,DEMO-F212,MH-NGP,Maharashtra,cotton,4,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0213,DEMO-F213,MH-NGP,Maharashtra,rice,3,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0214,DEMO-F214,UK-ALM,Uttarakhand,mothbeans,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0215,DEMO-F215,HP-SML,Himachal Pradesh,chickpea,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0216,DEMO-F216,TS-WGL,Telangana,maize,3,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0217,DEMO-F217,AP-VSK,Andhra Pradesh,rice,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0218,DEMO-F218,AP-VSK,Andhra Pradesh,rice,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0219,DEMO-F219,KL-TVM,Kerala,cotton,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0220,DEMO-F220,AP-GNT,Andhra Pradesh,wheat,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0221,DEMO-F221,KL-TVM,Kerala,rice,2,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0222,DEMO-F222,KL-TVM,Kerala,chickpea,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0223,DEMO-F223,BR-PAT,Bihar,chickpea,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0224,DEMO-F224,KL-TVM,Kerala,cotton,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0225,DEMO-F225,BR-PAT,Bihar,cotton,2,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0226,DEMO-F226,KL-TVM,Kerala,maize,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0227,DEMO-F227,AP-VSK,Andhra Pradesh,maize,2,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0228,DEMO-F228,BR-PAT,Bihar,chickpea,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0229,DEMO-F229,RJ-JDH,Rajasthan,mothbeans,1,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0230,DEMO-F230,RJ-JDH,Rajasthan,chickpea,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0231,DEMO-F231,TS-WGL,Telangana,maize,3,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0232,DEMO-F232,BR-PAT,Bihar,chickpea,2,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0233,DEMO-F233,AP-GNT,Andhra Pradesh,rice,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0234,DEMO-F234,HP-SML,Himachal Pradesh,chickpea,1,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0235,DEMO-F235,AP-GNT,Andhra Pradesh,cotton,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0236,DEMO-F236,TS-WGL,Telangana,rice,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0237,DEMO-F237,OD-BBS,Odisha,rice,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0238,DEMO-F238,AP-VSK,Andhra Pradesh,chickpea,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0239,DEMO-F239,BR-PAT,Bihar,rice,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0240,DEMO-F240,MH-NGP,Maharashtra,cotton,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0241,DEMO-F241,TS-WGL,Telangana,maize,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0242,DEMO-F242,KL-TVM,Kerala,chickpea,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0243,DEMO-F243,HP-SML,Himachal Pradesh,maize,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0244,DEMO-F244,BR-PAT,Bihar,maize,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0245,DEMO-F245,TS-WGL,Telangana,chickpea,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0246,DEMO-F246,PB-LDH,Punjab,rice,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0247,DEMO-F247,AP-GNT,Andhra Pradesh,chickpea,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0248,DEMO-F248,MH-NGP,Maharashtra,cotton,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0249,DEMO-F249,OD-BBS,Odisha,wheat,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0250,DEMO-F250,KL-TVM,Kerala,mothbeans,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0251,DEMO-F251,AP-GNT,Andhra Pradesh,mothbeans,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0252,DEMO-F252,PB-LDH,Punjab,rice,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0253,DEMO-F253,MP-BPL,Madhya Pradesh,cotton,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0254,DEMO-F254,UK-ALM,Uttarakhand,wheat,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0255,DEMO-F255,OD-BBS,Odisha,cotton,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0256,DEMO-F256,MP-BPL,Madhya Pradesh,chickpea,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0257,DEMO-F257,PB-LDH,Punjab,rice,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0258,DEMO-F258,RJ-JDH,Rajasthan,maize,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0259,DEMO-F259,KL-TVM,Kerala,mothbeans,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0260,DEMO-F260,MP-BPL,Madhya Pradesh,mothbeans,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0261,DEMO-F261,AP-GNT,Andhra Pradesh,maize,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0262,DEMO-F262,MH-NGP,Maharashtra,wheat,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0263,DEMO-F263,AP-GNT,Andhra Pradesh,wheat,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0264,DEMO-F264,TS-WGL,Telangana,maize,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0265,DEMO-F265,BR-PAT,Bihar,cotton,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0266,DEMO-F266,RJ-JDH,Rajasthan,maize,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0267,DEMO-F267,HP-SML,Himachal Pradesh,maize,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0268,DEMO-F268,RJ-JDH,Rajasthan,chickpea,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0269,DEMO-F269,BR-PAT,Bihar,maize,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0270,DEMO-F270,PB-LDH,Punjab,mothbeans,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0271,DEMO-F271,OD-BBS,Odisha,mothbeans,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0272,DEMO-F272,HP-SML,Himachal Pradesh,rice,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0273,DEMO-F273,UK-ALM,Uttarakhand,mothbeans,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0274,DEMO-F274,UK-ALM,Uttarakhand,cotton,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0275,DEMO-F275,HP-SML,Himachal Pradesh,mothbeans,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0276,DEMO-F276,KL-TVM,Kerala,rice,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0277,DEMO-F277,AP-GNT,Andhra Pradesh,cotton,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0278,DEMO-F278,TS-WGL,Telangana,cotton,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0279,DEMO-F279,AP-GNT,Andhra Pradesh,rice,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0280,DEMO-F280,PB-LDH,Punjab,cotton,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0281,DEMO-F281,HP-SML,Himachal Pradesh,cotton,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0282,DEMO-F282,HP-SML,Himachal Pradesh,cotton,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0283,DEMO-F283,HP-SML,Himachal Pradesh,chickpea,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0284,DEMO-F284,HP-SML,Himachal Pradesh,rice,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0285,DEMO-F285,MP-BPL,Madhya Pradesh,cotton,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0286,DEMO-F286,TS-WGL,Telangana,maize,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0287,DEMO-F287,UK-ALM,Uttarakhand,maize,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0288,DEMO-F288,AP-VSK,Andhra Pradesh,cotton,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0289,DEMO-F289,TS-WGL,Telangana,chickpea,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0290,DEMO-F290,HP-SML,Himachal Pradesh,mothbeans,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0291,DEMO-F291,BR-PAT,Bihar,mothbeans,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0292,DEMO-F292,UK-ALM,Uttarakhand,chickpea,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0293,DEMO-F293,TS-WGL,Telangana,rice,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0294,DEMO-F294,OD-BBS,Odisha,cotton,1,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0295,DEMO-F295,AP-GNT,Andhra Pradesh,maize,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0296,DEMO-F296,OD-BBS,Odisha,mothbeans,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0297,DEMO-F297,AP-VSK,Andhra Pradesh,cotton,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0298,DEMO-F298,BR-PAT,Bihar,mothbeans,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0299,DEMO-F299,HP-SML,Himachal Pradesh,wheat,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0300,DEMO-F000,BR-PAT,Bihar,mothbeans,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0301,DEMO-F001,MH-NGP,Maharashtra,wheat,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0302,DEMO-F002,TS-WGL,Telangana,chickpea,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0303,DEMO-F003,HP-SML,Himachal Pradesh,cotton,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0304,DEMO-F004,BR-PAT,Bihar,rice,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0305,DEMO-F005,UK-ALM,Uttarakhand,wheat,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0306,DEMO-F006,AP-VSK,Andhra Pradesh,wheat,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0307,DEMO-F007,OD-BBS,Odisha,rice,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0308,DEMO-F008,BR-PAT,Bihar,wheat,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0309,DEMO-F009,RJ-JDH,Rajasthan,rice,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0310,DEMO-F010,MP-BPL,Madhya Pradesh,maize,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0311,DEMO-F011,BR-PAT,Bihar,rice,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0312,DEMO-F012,PB-LDH,Punjab,maize,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0313,DEMO-F013,KL-TVM,Kerala,mothbeans,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0314,DEMO-F014,TS-WGL,Telangana,rice,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0315,DEMO-F015,PB-LDH,Punjab,chickpea,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0316,DEMO-F016,KL-TVM,Kerala,cotton,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0317,DEMO-F017,OD-BBS,Odisha,chickpea,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0318,DEMO-F018,KL-TVM,Kerala,wheat,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0319,DEMO-F019,RJ-JDH,Rajasthan,mothbeans,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0320,DEMO-F020,AP-VSK,Andhra Pradesh,rice,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0321,DEMO-F021,OD-BBS,Odisha,cotton,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0322,DEMO-F022,KL-TVM,Kerala,mothbeans,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0323,DEMO-F023,PB-LDH,Punjab,wheat,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0324,DEMO-F024,KL-TVM,Kerala,cotton,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0325,DEMO-F025,AP-VSK,Andhra Pradesh,rice,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0326,DEMO-F026,MH-NGP,Maharashtra,cotton,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0327,DEMO-F027,TS-WGL,Telangana,chickpea,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0328,DEMO-F028,BR-PAT,Bihar,chickpea,2,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0329,DEMO-F029,PB-LDH,Punjab,maize,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0330,DEMO-F030,RJ-JDH,Rajasthan,mothbeans,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0331,DEMO-F031,PB-LDH,Punjab,maize,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0332,DEMO-F032,AP-GNT,Andhra Pradesh,cotton,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0333,DEMO-F033,HP-SML,Himachal Pradesh,mothbeans,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0334,DEMO-F034,RJ-JDH,Rajasthan,chickpea,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0335,DEMO-F035,HP-SML,Himachal Pradesh,wheat,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0336,DEMO-F036,UK-ALM,Uttarakhand,maize,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0337,DEMO-F037,BR-PAT,Bihar,maize,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0338,DEMO-F038,TS-WGL,Telangana,maize,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0339,DEMO-F039,MP-BPL,Madhya Pradesh,rice,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0340,DEMO-F040,TS-WGL,Telangana,maize,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0341,DEMO-F041,PB-LDH,Punjab,cotton,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0342,DEMO-F042,MH-NGP,Maharashtra,maize,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0343,DEMO-F043,UK-ALM,Uttarakhand,mothbeans,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0344,DEMO-F044,PB-LDH,Punjab,wheat,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0345,DEMO-F045,RJ-JDH,Rajasthan,cotton,2,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0346,DEMO-F046,AP-VSK,Andhra Pradesh,mothbeans,3,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0347,DEMO-F047,UK-ALM,Uttarakhand,maize,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0348,DEMO-F048,RJ-JDH,Rajasthan,mothbeans,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0349,DEMO-F049,MH-NGP,Maharashtra,chickpea,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0350,DEMO-F050,MH-NGP,Maharashtra,rice,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0351,DEMO-F051,MP-BPL,Madhya Pradesh,maize,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0352,DEMO-F052,HP-SML,Himachal Pradesh,mothbeans,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0353,DEMO-F053,AP-GNT,Andhra Pradesh,maize,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0354,DEMO-F054,RJ-JDH,Rajasthan,wheat,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0355,DEMO-F055,BR-PAT,Bihar,wheat,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0356,DEMO-F056,TS-WGL,Telangana,mothbeans,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0357,DEMO-F057,BR-PAT,Bihar,maize,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0358,DEMO-F058,HP-SML,Himachal Pradesh,cotton,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0359,DEMO-F059,MP-BPL,Madhya Pradesh,cotton,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0360,DEMO-F060,RJ-JDH,Rajasthan,mothbeans,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0361,DEMO-F061,RJ-JDH,Rajasthan,rice,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0362,DEMO-F062,MP-BPL,Madhya Pradesh,maize,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0363,DEMO-F063,AP-GNT,Andhra Pradesh,maize,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0364,DEMO-F064,AP-VSK,Andhra Pradesh,maize,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0365,DEMO-F065,AP-VSK,Andhra Pradesh,mothbeans,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0366,DEMO-F066,KL-TVM,Kerala,mothbeans,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0367,DEMO-F067,UK-ALM,Uttarakhand,rice,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0368,DEMO-F068,UK-ALM,Uttarakhand,rice,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0369,DEMO-F069,PB-LDH,Punjab,chickpea,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0370,DEMO-F070,UK-ALM,Uttarakhand,chickpea,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0371,DEMO-F071,MH-NGP,Maharashtra,maize,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0372,DEMO-F072,RJ-JDH,Rajasthan,cotton,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0373,DEMO-F073,OD-BBS,Odisha,maize,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0374,DEMO-F074,TS-WGL,Telangana,cotton,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0375,DEMO-F075,MH-NGP,Maharashtra,cotton,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0376,DEMO-F076,HP-SML,Himachal Pradesh,rice,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0377,DEMO-F077,BR-PAT,Bihar,mothbeans,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0378,DEMO-F078,MH-NGP,Maharashtra,wheat,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0379,DEMO-F079,RJ-JDH,Rajasthan,rice,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0380,DEMO-F080,UK-ALM,Uttarakhand,cotton,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0381,DEMO-F081,RJ-JDH,Rajasthan,cotton,4,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0382,DEMO-F082,HP-SML,Himachal Pradesh,chickpea,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0383,DEMO-F083,MH-NGP,Maharashtra,rice,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0384,DEMO-F084,BR-PAT,Bihar,wheat,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0385,DEMO-F085,BR-PAT,Bihar,cotton,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0386,DEMO-F086,AP-VSK,Andhra Pradesh,maize,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0387,DEMO-F087,BR-PAT,Bihar,rice,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0388,DEMO-F088,TS-WGL,Telangana,mothbeans,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0389,DEMO-F089,OD-BBS,Odisha,cotton,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0390,DEMO-F090,HP-SML,Himachal Pradesh,chickpea,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0391,DEMO-F091,MH-NGP,Maharashtra,maize,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0392,DEMO-F092,RJ-JDH,Rajasthan,wheat,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0393,DEMO-F093,MP-BPL,Madhya Pradesh,cotton,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0394,DEMO-F094,BR-PAT,Bihar,cotton,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0395,DEMO-F095,BR-PAT,Bihar,rice,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0396,DEMO-F096,HP-SML,Himachal Pradesh,chickpea,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0397,DEMO-F097,AP-GNT,Andhra Pradesh,chickpea,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0398,DEMO-F098,OD-BBS,Odisha,chickpea,3,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0399,DEMO-F099,RJ-JDH,Rajasthan,cotton,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0400,DEMO-F100,TS-WGL,Telangana,cotton,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0401,DEMO-F101,TS-WGL,Telangana,maize,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0402,DEMO-F102,OD-BBS,Odisha,cotton,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0403,DEMO-F103,TS-WGL,Telangana,chickpea,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0404,DEMO-F104,KL-TVM,Kerala,cotton,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0405,DEMO-F105,KL-TVM,Kerala,chickpea,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0406,DEMO-F106,TS-WGL,Telangana,rice,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0407,DEMO-F107,AP-GNT,Andhra Pradesh,maize,2,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0408,DEMO-F108,BR-PAT,Bihar,cotton,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0409,DEMO-F109,RJ-JDH,Rajasthan,maize,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0410,DEMO-F110,HP-SML,Himachal Pradesh,cotton,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0411,DEMO-F111,UK-ALM,Uttarakhand,cotton,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0412,DEMO-F112,PB-LDH,Punjab,wheat,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0413,DEMO-F113,RJ-JDH,Rajasthan,chickpea,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0414,DEMO-F114,RJ-JDH,Rajasthan,mothbeans,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0415,DEMO-F115,MP-BPL,Madhya Pradesh,chickpea,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0416,DEMO-F116,BR-PAT,Bihar,chickpea,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0417,DEMO-F117,UK-ALM,Uttarakhand,rice,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0418,DEMO-F118,UK-ALM,Uttarakhand,rice,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0419,DEMO-F119,OD-BBS,Odisha,maize,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0420,DEMO-F120,BR-PAT,Bihar,mothbeans,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0421,DEMO-F121,RJ-JDH,Rajasthan,chickpea,2,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0422,DEMO-F122,MP-BPL,Madhya Pradesh,chickpea,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0423,DEMO-F123,UK-ALM,Uttarakhand,mothbeans,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0424,DEMO-F124,MP-BPL,Madhya Pradesh,wheat,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0425,DEMO-F125,OD-BBS,Odisha,chickpea,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0426,DEMO-F126,TS-WGL,Telangana,cotton,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0427,DEMO-F127,BR-PAT,Bihar,chickpea,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0428,DEMO-F128,TS-WGL,Telangana,chickpea,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0429,DEMO-F129,AP-GNT,Andhra Pradesh,maize,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0430,DEMO-F130,RJ-JDH,Rajasthan,cotton,2,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0431,DEMO-F131,KL-TVM,Kerala,wheat,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0432,DEMO-F132,PB-LDH,Punjab,maize,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0433,DEMO-F133,AP-VSK,Andhra Pradesh,rice,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0434,DEMO-F134,UK-ALM,Uttarakhand,rice,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0435,DEMO-F135,MP-BPL,Madhya Pradesh,wheat,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0436,DEMO-F136,MH-NGP,Maharashtra,mothbeans,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0437,DEMO-F137,PB-LDH,Punjab,wheat,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0438,DEMO-F138,AP-VSK,Andhra Pradesh,chickpea,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0439,DEMO-F139,UK-ALM,Uttarakhand,chickpea,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0440,DEMO-F140,MP-BPL,Madhya Pradesh,wheat,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0441,DEMO-F141,AP-GNT,Andhra Pradesh,maize,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0442,DEMO-F142,PB-LDH,Punjab,wheat,1,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0443,DEMO-F143,HP-SML,Himachal Pradesh,cotton,1,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0444,DEMO-F144,MH-NGP,Maharashtra,chickpea,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0445,DEMO-F145,OD-BBS,Odisha,wheat,1,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0446,DEMO-F146,RJ-JDH,Rajasthan,wheat,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0447,DEMO-F147,RJ-JDH,Rajasthan,mothbeans,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0448,DEMO-F148,OD-BBS,Odisha,rice,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0449,DEMO-F149,PB-LDH,Punjab,rice,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0450,DEMO-F150,MH-NGP,Maharashtra,chickpea,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0451,DEMO-F151,PB-LDH,Punjab,cotton,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0452,DEMO-F152,KL-TVM,Kerala,wheat,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0453,DEMO-F153,UK-ALM,Uttarakhand,chickpea,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0454,DEMO-F154,RJ-JDH,Rajasthan,maize,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0455,DEMO-F155,RJ-JDH,Rajasthan,rice,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0456,DEMO-F156,AP-GNT,Andhra Pradesh,chickpea,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0457,DEMO-F157,MP-BPL,Madhya Pradesh,rice,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0458,DEMO-F158,TS-WGL,Telangana,chickpea,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0459,DEMO-F159,OD-BBS,Odisha,wheat,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0460,DEMO-F160,MH-NGP,Maharashtra,cotton,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0461,DEMO-F161,BR-PAT,Bihar,wheat,1,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0462,DEMO-F162,OD-BBS,Odisha,mothbeans,4,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0463,DEMO-F163,UK-ALM,Uttarakhand,rice,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0464,DEMO-F164,RJ-JDH,Rajasthan,rice,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0465,DEMO-F165,PB-LDH,Punjab,maize,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0466,DEMO-F166,TS-WGL,Telangana,mothbeans,5,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0467,DEMO-F167,MP-BPL,Madhya Pradesh,maize,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0468,DEMO-F168,AP-GNT,Andhra Pradesh,chickpea,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0469,DEMO-F169,MH-NGP,Maharashtra,rice,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0470,DEMO-F170,KL-TVM,Kerala,cotton,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0471,DEMO-F171,BR-PAT,Bihar,rice,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0472,DEMO-F172,AP-GNT,Andhra Pradesh,mothbeans,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0473,DEMO-F173,TS-WGL,Telangana,maize,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0474,DEMO-F174,MP-BPL,Madhya Pradesh,maize,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0475,DEMO-F175,MH-NGP,Maharashtra,wheat,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0476,DEMO-F176,OD-BBS,Odisha,rice,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0477,DEMO-F177,UK-ALM,Uttarakhand,chickpea,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0478,DEMO-F178,MH-NGP,Maharashtra,rice,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0479,DEMO-F179,RJ-JDH,Rajasthan,mothbeans,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0480,DEMO-F180,RJ-JDH,Rajasthan,cotton,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0481,DEMO-F181,OD-BBS,Odisha,rice,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0482,DEMO-F182,RJ-JDH,Rajasthan,wheat,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0483,DEMO-F183,AP-GNT,Andhra Pradesh,rice,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0484,DEMO-F184,KL-TVM,Kerala,wheat,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0485,DEMO-F185,HP-SML,Himachal Pradesh,rice,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0486,DEMO-F186,OD-BBS,Odisha,cotton,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0487,DEMO-F187,MP-BPL,Madhya Pradesh,rice,2,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0488,DEMO-F188,PB-LDH,Punjab,wheat,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0489,DEMO-F189,MH-NGP,Maharashtra,chickpea,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0490,DEMO-F190,AP-GNT,Andhra Pradesh,maize,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0491,DEMO-F191,TS-WGL,Telangana,chickpea,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0492,DEMO-F192,HP-SML,Himachal Pradesh,maize,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0493,DEMO-F193,PB-LDH,Punjab,rice,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0494,DEMO-F194,MP-BPL,Madhya Pradesh,maize,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0495,DEMO-F195,AP-GNT,Andhra Pradesh,chickpea,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0496,DEMO-F196,AP-VSK,Andhra Pradesh,cotton,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0497,DEMO-F197,PB-LDH,Punjab,wheat,3,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0498,DEMO-F198,UK-ALM,Uttarakhand,cotton,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0499,DEMO-F199,AP-VSK,Andhra Pradesh,wheat,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0500,DEMO-F200,HP-SML,Himachal Pradesh,wheat,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0501,DEMO-F201,PB-LDH,Punjab,mothbeans,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0502,DEMO-F202,OD-BBS,Odisha,maize,2,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0503,DEMO-F203,PB-LDH,Punjab,wheat,3,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0504,DEMO-F204,PB-LDH,Punjab,mothbeans,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0505,DEMO-F205,KL-TVM,Kerala,cotton,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0506,DEMO-F206,AP-GNT,Andhra Pradesh,wheat,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0507,DEMO-F207,KL-TVM,Kerala,wheat,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0508,DEMO-F208,BR-PAT,Bihar,mothbeans,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0509,DEMO-F209,MH-NGP,Maharashtra,rice,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0510,DEMO-F210,OD-BBS,Odisha,maize,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0511,DEMO-F211,HP-SML,Himachal Pradesh,maize,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0512,DEMO-F212,KL-TVM,Kerala,wheat,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0513,DEMO-F213,RJ-JDH,Rajasthan,chickpea,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0514,DEMO-F214,MP-BPL,Madhya Pradesh,rice,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0515,DEMO-F215,MH-NGP,Maharashtra,rice,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0516,DEMO-F216,TS-WGL,Telangana,chickpea,1,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0517,DEMO-F217,UK-ALM,Uttarakhand,mothbeans,2,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0518,DEMO-F218,HP-SML,Himachal Pradesh,mothbeans,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0519,DEMO-F219,TS-WGL,Telangana,cotton,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0520,DEMO-F220,KL-TVM,Kerala,maize,4,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0521,DEMO-F221,HP-SML,Himachal Pradesh,rice,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0522,DEMO-F222,OD-BBS,Odisha,cotton,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0523,DEMO-F223,MP-BPL,Madhya Pradesh,wheat,2,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0524,DEMO-F224,KL-TVM,Kerala,maize,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0525,DEMO-F225,OD-BBS,Odisha,maize,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0526,DEMO-F226,AP-GNT,Andhra Pradesh,rice,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0527,DEMO-F227,RJ-JDH,Rajasthan,chickpea,5,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0528,DEMO-F228,MP-BPL,Madhya Pradesh,maize,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0529,DEMO-F229,BR-PAT,Bihar,mothbeans,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0530,DEMO-F230,UK-ALM,Uttarakhand,maize,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0531,DEMO-F231,AP-VSK,Andhra Pradesh,rice,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0532,DEMO-F232,MP-BPL,Madhya Pradesh,chickpea,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0533,DEMO-F233,HP-SML,Himachal Pradesh,wheat,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0534,DEMO-F234,BR-PAT,Bihar,cotton,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0535,DEMO-F235,PB-LDH,Punjab,chickpea,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0536,DEMO-F236,KL-TVM,Kerala,cotton,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0537,DEMO-F237,TS-WGL,Telangana,cotton,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0538,DEMO-F238,AP-VSK,Andhra Pradesh,rice,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0539,DEMO-F239,AP-VSK,Andhra Pradesh,chickpea,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0540,DEMO-F240,MP-BPL,Madhya Pradesh,maize,2,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0541,DEMO-F241,AP-VSK,Andhra Pradesh,chickpea,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0542,DEMO-F242,AP-VSK,Andhra Pradesh,mothbeans,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0543,DEMO-F243,TS-WGL,Telangana,wheat,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0544,DEMO-F244,KL-TVM,Kerala,chickpea,3,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0545,DEMO-F245,BR-PAT,Bihar,chickpea,5,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0546,DEMO-F246,AP-VSK,Andhra Pradesh,chickpea,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0547,DEMO-F247,HP-SML,Himachal Pradesh,chickpea,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0548,DEMO-F248,KL-TVM,Kerala,chickpea,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0549,DEMO-F249,MH-NGP,Maharashtra,chickpea,2,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0550,DEMO-F250,AP-GNT,Andhra Pradesh,cotton,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0551,DEMO-F251,TS-WGL,Telangana,chickpea,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0552,DEMO-F252,UK-ALM,Uttarakhand,mothbeans,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0553,DEMO-F253,BR-PAT,Bihar,cotton,5,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0554,DEMO-F254,HP-SML,Himachal Pradesh,wheat,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0555,DEMO-F255,RJ-JDH,Rajasthan,mothbeans,1,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0556,DEMO-F256,RJ-JDH,Rajasthan,mothbeans,3,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0557,DEMO-F257,AP-GNT,Andhra Pradesh,maize,3,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0558,DEMO-F258,HP-SML,Himachal Pradesh,maize,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0559,DEMO-F259,PB-LDH,Punjab,cotton,3,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0560,DEMO-F260,AP-VSK,Andhra Pradesh,rice,1,not_yet,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0561,DEMO-F261,AP-GNT,Andhra Pradesh,wheat,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0562,DEMO-F262,KL-TVM,Kerala,rice,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0563,DEMO-F263,MH-NGP,Maharashtra,mothbeans,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0564,DEMO-F264,HP-SML,Himachal Pradesh,maize,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0565,DEMO-F265,AP-VSK,Andhra Pradesh,chickpea,3,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0566,DEMO-F266,AP-VSK,Andhra Pradesh,cotton,5,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0567,DEMO-F267,TS-WGL,Telangana,maize,2,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0568,DEMO-F268,OD-BBS,Odisha,rice,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0569,DEMO-F269,TS-WGL,Telangana,rice,4,yes,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0570,DEMO-F270,BR-PAT,Bihar,maize,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0571,DEMO-F271,TS-WGL,Telangana,rice,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0572,DEMO-F272,TS-WGL,Telangana,maize,1,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0573,DEMO-F273,MP-BPL,Madhya Pradesh,mothbeans,1,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0574,DEMO-F274,PB-LDH,Punjab,wheat,4,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0575,DEMO-F275,AP-GNT,Andhra Pradesh,wheat,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0576,DEMO-F276,RJ-JDH,Rajasthan,mothbeans,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0577,DEMO-F277,AP-GNT,Andhra Pradesh,maize,3,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0578,DEMO-F278,UK-ALM,Uttarakhand,mothbeans,4,no,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0579,DEMO-F279,AP-GNT,Andhra Pradesh,wheat,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0580,DEMO-F280,UK-ALM,Uttarakhand,wheat,2,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0581,DEMO-F281,BR-PAT,Bihar,chickpea,1,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0582,DEMO-F282,RJ-JDH,Rajasthan,wheat,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0583,DEMO-F283,RJ-JDH,Rajasthan,mothbeans,4,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0584,DEMO-F284,MP-BPL,Madhya Pradesh,rice,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0585,DEMO-F285,TS-WGL,Telangana,cotton,2,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0586,DEMO-F286,KL-TVM,Kerala,rice,5,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0587,DEMO-F287,TS-WGL,Telangana,mothbeans,5,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0588,DEMO-F288,RJ-JDH,Rajasthan,wheat,5,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0589,DEMO-F289,KL-TVM,Kerala,mothbeans,1,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0590,DEMO-F290,MP-BPL,Madhya Pradesh,mothbeans,5,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0591,DEMO-F291,BR-PAT,Bihar,maize,4,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0592,DEMO-F292,UK-ALM,Uttarakhand,cotton,3,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0593,DEMO-F293,MH-NGP,Maharashtra,wheat,4,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0594,DEMO-F294,UK-ALM,Uttarakhand,maize,2,no,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0595,DEMO-F295,KL-TVM,Kerala,cotton,2,yes,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0596,DEMO-F296,TS-WGL,Telangana,chickpea,2,yes,demo_neutral,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0597,DEMO-F297,MH-NGP,Maharashtra,chickpea,2,not_yet,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0598,DEMO-F298,AP-GNT,Andhra Pradesh,chickpea,4,not_yet,demo_positive,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence
+DEMO-FB0599,DEMO-F299,BR-PAT,Bihar,chickpea,4,no,demo_negative,synthetic_demo_not_observed,SeedSelect deterministic simulation; not real agricultural evidence

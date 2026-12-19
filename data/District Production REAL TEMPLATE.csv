@@ -1,0 +1,1009 @@
+state,district,year,season,crop,area_ha,production_tonnes,yield_tonnes_per_ha,source,data_status
+Andhra Pradesh,Guntur,2018,Kharif,rice,3442.22,15589.1,4.529,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Rabi,rice,3000.98,1939.23,0.646,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Kharif,rice,1558.78,2994.5,1.921,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Rabi,rice,4920.69,18675.37,3.795,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Kharif,rice,2197.44,4438.23,2.02,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Rabi,rice,4812.34,18871.52,3.921,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Kharif,rice,1105.04,2853.83,2.583,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Rabi,rice,1206.71,5977.47,4.954,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Kharif,rice,2903.1,2248.41,0.774,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Rabi,rice,1624.95,4621.37,2.844,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Kharif,rice,2613.46,3695.01,1.414,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Rabi,rice,3457.93,5094.18,1.473,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Kharif,rice,4916.54,20614.35,4.193,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Rabi,rice,2291.92,4780.26,2.086,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Kharif,maize,965.58,760.31,0.787,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Rabi,maize,3798.0,17015.7,4.48,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Kharif,maize,2546.47,11505.67,4.518,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Rabi,maize,4751.33,14803.61,3.116,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Kharif,maize,1346.13,5597.81,4.158,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Rabi,maize,1172.59,5481.59,4.675,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Kharif,maize,1034.72,2103.2,2.033,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Rabi,maize,692.07,1178.16,1.702,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Kharif,maize,2570.24,5618.9,2.186,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Rabi,maize,3180.82,6627.09,2.083,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Kharif,maize,2890.53,9525.36,3.295,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Rabi,maize,4635.42,20663.43,4.458,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Kharif,maize,1397.38,3586.52,2.567,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Rabi,maize,587.18,835.39,1.423,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Kharif,chickpea,1540.85,7380.6,4.79,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Rabi,chickpea,3803.77,17210.16,4.525,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Kharif,chickpea,1563.3,6801.35,4.351,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Rabi,chickpea,3882.76,4150.75,1.069,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Kharif,chickpea,1675.76,6153.44,3.672,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Rabi,chickpea,1698.17,2645.44,1.558,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Kharif,chickpea,4957.86,13024.25,2.627,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Rabi,chickpea,1806.29,3687.46,2.041,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Kharif,chickpea,3129.28,10536.18,3.367,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Rabi,chickpea,4340.54,14859.32,3.423,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Kharif,chickpea,4692.87,14276.49,3.042,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Rabi,chickpea,2517.71,10104.03,4.013,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Kharif,chickpea,1145.12,3800.25,3.319,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Rabi,chickpea,2061.95,2095.9,1.016,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Kharif,cotton,1658.1,5486.86,3.309,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Rabi,cotton,4714.87,13857.86,2.939,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Kharif,cotton,2123.48,9591.33,4.517,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Rabi,cotton,1076.12,832.11,0.773,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Kharif,cotton,1683.44,1349.19,0.801,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Rabi,cotton,2155.7,3253.24,1.509,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Kharif,cotton,1019.02,1310.13,1.286,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Rabi,cotton,1319.5,3805.73,2.884,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Kharif,cotton,108.36,350.91,3.238,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Rabi,cotton,3549.47,13091.33,3.688,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Kharif,cotton,2587.95,6561.63,2.535,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Rabi,cotton,3048.81,5412.43,1.775,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Kharif,cotton,661.11,1810.11,2.738,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Rabi,cotton,4349.02,11465.29,2.636,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Kharif,wheat,1469.95,2016.79,1.372,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Rabi,wheat,424.12,1973.75,4.654,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Kharif,wheat,1705.82,7730.0,4.532,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Rabi,wheat,4730.7,11566.91,2.445,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Kharif,wheat,2168.04,4016.68,1.853,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Rabi,wheat,3226.38,4464.72,1.384,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Kharif,wheat,1755.85,3080.71,1.755,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Rabi,wheat,1934.57,1436.4,0.742,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Kharif,wheat,2692.02,2210.8,0.821,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Rabi,wheat,3939.7,9191.96,2.333,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Kharif,wheat,3706.69,3704.94,1.0,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Rabi,wheat,2935.68,3757.2,1.28,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Kharif,wheat,2940.44,6892.58,2.344,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Rabi,wheat,3267.98,2671.11,0.817,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Kharif,mothbeans,4518.81,11833.29,2.619,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2018,Rabi,mothbeans,3397.48,5370.38,1.581,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Kharif,mothbeans,3643.5,17211.59,4.724,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2019,Rabi,mothbeans,4787.46,19474.2,4.068,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Kharif,mothbeans,2060.96,2564.47,1.244,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2020,Rabi,mothbeans,1402.93,5416.38,3.861,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Kharif,mothbeans,1487.21,2517.38,1.693,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2021,Rabi,mothbeans,1442.05,2705.82,1.876,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Kharif,mothbeans,2769.89,9975.5,3.601,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2022,Rabi,mothbeans,2007.63,4368.83,2.176,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Kharif,mothbeans,4170.85,5473.48,1.312,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2023,Rabi,mothbeans,3092.67,9140.29,2.955,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Kharif,mothbeans,2353.31,10707.24,4.55,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Guntur,2024,Rabi,mothbeans,157.16,643.12,4.092,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Kharif,rice,2098.31,8795.42,4.192,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Rabi,rice,2315.75,2862.02,1.236,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Kharif,rice,2867.95,13987.38,4.877,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Rabi,rice,628.93,2811.36,4.47,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Kharif,rice,3152.36,13181.57,4.181,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Rabi,rice,4141.46,3995.49,0.965,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Kharif,rice,2047.43,6214.39,3.035,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Rabi,rice,4106.87,7312.39,1.781,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Kharif,rice,4822.95,2875.9,0.596,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Rabi,rice,2902.14,9825.26,3.386,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Kharif,rice,2920.7,1970.82,0.675,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Rabi,rice,2324.65,2988.18,1.285,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Kharif,rice,2765.82,5761.46,2.083,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Rabi,rice,4147.86,2878.26,0.694,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Kharif,maize,2191.71,9534.49,4.35,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Rabi,maize,3311.67,4007.18,1.21,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Kharif,maize,4059.23,7889.34,1.944,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Rabi,maize,2657.67,8234.03,3.098,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Kharif,maize,678.32,2335.27,3.443,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Rabi,maize,3451.65,11452.92,3.318,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Kharif,maize,3416.05,5142.91,1.506,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Rabi,maize,1228.53,1897.04,1.544,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Kharif,maize,1392.24,2877.9,2.067,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Rabi,maize,1325.49,6427.28,4.849,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Kharif,maize,509.71,2193.44,4.303,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Rabi,maize,1848.21,5904.47,3.195,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Kharif,maize,1652.58,7518.24,4.549,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Rabi,maize,424.57,686.01,1.616,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Kharif,chickpea,4808.9,9839.71,2.046,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Rabi,chickpea,1332.35,2351.87,1.765,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Kharif,chickpea,663.16,1301.41,1.962,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Rabi,chickpea,1660.2,2794.48,1.683,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Kharif,chickpea,498.87,1563.79,3.135,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Rabi,chickpea,3464.81,12583.9,3.632,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Kharif,chickpea,891.11,3009.5,3.377,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Rabi,chickpea,4457.07,21834.88,4.899,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Kharif,chickpea,4480.92,4617.8,1.031,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Rabi,chickpea,4773.59,9025.29,1.891,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Kharif,chickpea,245.89,510.36,2.076,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Rabi,chickpea,1605.64,5635.48,3.51,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Kharif,chickpea,4920.97,18424.89,3.744,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Rabi,chickpea,3421.47,4035.04,1.179,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Kharif,cotton,3626.04,5987.05,1.651,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Rabi,cotton,1466.39,3508.01,2.392,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Kharif,cotton,4476.86,6260.31,1.398,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Rabi,cotton,4472.14,11999.4,2.683,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Kharif,cotton,437.68,1531.18,3.498,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Rabi,cotton,3389.14,16412.48,4.843,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Kharif,cotton,1666.98,1423.35,0.854,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Rabi,cotton,2274.79,3856.2,1.695,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Kharif,cotton,2780.95,8384.86,3.015,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Rabi,cotton,1779.51,8514.7,4.785,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Kharif,cotton,951.05,1330.06,1.399,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Rabi,cotton,1987.29,5725.12,2.881,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Kharif,cotton,2726.28,9941.36,3.646,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Rabi,cotton,525.11,2490.08,4.742,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Kharif,wheat,370.0,1232.43,3.331,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Rabi,wheat,2674.86,4121.75,1.541,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Kharif,wheat,1950.36,5183.21,2.658,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Rabi,wheat,365.76,753.63,2.06,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Kharif,wheat,2140.67,5702.02,2.664,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Rabi,wheat,2464.74,12030.65,4.881,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Kharif,wheat,4424.63,16046.28,3.627,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Rabi,wheat,4885.69,9340.72,1.912,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Kharif,wheat,1585.28,4020.48,2.536,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Rabi,wheat,3437.7,12542.5,3.649,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Kharif,wheat,3297.04,4238.0,1.285,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Rabi,wheat,1167.91,2148.93,1.84,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Kharif,wheat,2229.17,4622.49,2.074,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Rabi,wheat,3367.83,11691.72,3.472,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Kharif,mothbeans,1661.56,6360.4,3.828,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2018,Rabi,mothbeans,1901.33,1063.04,0.559,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Kharif,mothbeans,3301.03,13294.82,4.027,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2019,Rabi,mothbeans,3422.22,4331.64,1.266,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Kharif,mothbeans,2209.86,9015.98,4.08,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2020,Rabi,mothbeans,459.64,2179.73,4.742,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Kharif,mothbeans,296.12,373.21,1.26,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2021,Rabi,mothbeans,3104.49,8002.77,2.578,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Kharif,mothbeans,3042.25,7557.26,2.484,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2022,Rabi,mothbeans,4183.41,20246.1,4.84,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Kharif,mothbeans,3876.62,12159.86,3.137,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2023,Rabi,mothbeans,1959.52,6485.14,3.31,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Kharif,mothbeans,3989.89,16050.68,4.023,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Andhra Pradesh,Visakhapatnam,2024,Rabi,mothbeans,140.08,506.85,3.618,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Kharif,rice,1092.77,3116.95,2.852,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Rabi,rice,3752.73,18034.95,4.806,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Kharif,rice,276.52,527.44,1.907,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Rabi,rice,401.59,1584.84,3.946,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Kharif,rice,943.64,917.05,0.972,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Rabi,rice,572.88,2100.8,3.667,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Kharif,rice,541.67,1333.61,2.462,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Rabi,rice,885.01,2923.9,3.304,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Kharif,rice,806.8,1187.56,1.472,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Rabi,rice,4299.76,2050.87,0.477,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Kharif,rice,270.12,1020.07,3.776,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Rabi,rice,1137.87,1669.2,1.467,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Kharif,rice,138.03,379.54,2.75,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Rabi,rice,2040.9,8640.09,4.233,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Kharif,maize,608.22,3036.17,4.992,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Rabi,maize,371.52,525.33,1.414,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Kharif,maize,785.62,3120.95,3.973,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Rabi,maize,1490.18,755.61,0.507,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Kharif,maize,2699.77,4044.02,1.498,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Rabi,maize,3135.62,7697.73,2.455,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Kharif,maize,520.03,2361.39,4.541,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Rabi,maize,1210.89,528.44,0.436,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Kharif,maize,2953.95,12426.99,4.207,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Rabi,maize,2514.5,10831.36,4.308,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Kharif,maize,460.86,789.08,1.712,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Rabi,maize,3244.63,12837.32,3.956,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Kharif,maize,484.11,1556.31,3.215,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Rabi,maize,3871.12,3802.39,0.982,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Kharif,chickpea,823.09,2250.87,2.735,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Rabi,chickpea,2219.71,5230.58,2.356,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Kharif,chickpea,4350.86,3052.4,0.702,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Rabi,chickpea,3705.08,15423.48,4.163,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Kharif,chickpea,1983.75,7114.83,3.587,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Rabi,chickpea,2975.79,4816.37,1.619,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Kharif,chickpea,2608.35,1737.32,0.666,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Rabi,chickpea,4067.31,2673.15,0.657,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Kharif,chickpea,1527.34,3488.02,2.284,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Rabi,chickpea,2547.6,7265.15,2.852,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Kharif,chickpea,3057.0,14113.79,4.617,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Rabi,chickpea,2440.02,8298.52,3.401,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Kharif,chickpea,537.08,2294.0,4.271,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Rabi,chickpea,1755.76,5475.16,3.118,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Kharif,cotton,4905.97,19058.16,3.885,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Rabi,cotton,2085.61,5164.96,2.476,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Kharif,cotton,813.91,2689.33,3.304,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Rabi,cotton,2809.02,8783.75,3.127,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Kharif,cotton,1411.13,5175.75,3.668,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Rabi,cotton,1562.76,3839.25,2.457,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Kharif,cotton,831.46,3067.58,3.689,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Rabi,cotton,961.28,2981.44,3.102,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Kharif,cotton,4144.52,12905.15,3.114,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Rabi,cotton,3064.19,13626.71,4.447,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Kharif,cotton,4986.81,6468.7,1.297,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Rabi,cotton,2434.13,5032.65,2.068,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Kharif,cotton,441.98,922.66,2.088,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Rabi,cotton,3527.58,15227.11,4.317,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Kharif,wheat,4129.34,2035.49,0.493,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Rabi,wheat,2035.53,9696.53,4.764,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Kharif,wheat,2811.41,13800.99,4.909,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Rabi,wheat,1786.57,4000.58,2.239,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Kharif,wheat,2332.55,10085.95,4.324,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Rabi,wheat,1521.27,3668.78,2.412,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Kharif,wheat,3949.4,7587.21,1.921,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Rabi,wheat,2098.09,9337.91,4.451,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Kharif,wheat,1826.27,5327.44,2.917,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Rabi,wheat,431.68,2060.53,4.773,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Kharif,wheat,3343.34,16144.77,4.829,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Rabi,wheat,4079.32,15957.42,3.912,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Kharif,wheat,762.08,2010.64,2.638,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Rabi,wheat,175.14,522.47,2.983,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Kharif,mothbeans,4789.07,10426.92,2.177,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2018,Rabi,mothbeans,1805.1,3095.93,1.715,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Kharif,mothbeans,2919.27,13315.56,4.561,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2019,Rabi,mothbeans,2984.74,11546.26,3.868,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Kharif,mothbeans,1904.14,4004.68,2.103,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2020,Rabi,mothbeans,1261.54,1066.32,0.845,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Kharif,mothbeans,4194.51,15703.38,3.744,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2021,Rabi,mothbeans,743.79,2137.76,2.874,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Kharif,mothbeans,3163.12,13850.3,4.379,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2022,Rabi,mothbeans,790.46,727.61,0.92,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Kharif,mothbeans,1362.02,2040.72,1.498,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2023,Rabi,mothbeans,821.18,3642.48,4.436,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Kharif,mothbeans,4967.63,16955.8,3.413,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Telangana,Warangal,2024,Rabi,mothbeans,3810.27,10718.43,2.813,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Kharif,rice,3160.54,13631.35,4.313,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Rabi,rice,4440.9,8437.92,1.9,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Kharif,rice,4007.59,1898.91,0.474,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Rabi,rice,696.53,1218.1,1.749,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Kharif,rice,2516.62,3697.93,1.469,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Rabi,rice,4366.57,12630.0,2.892,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Kharif,rice,2125.76,8614.13,4.052,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Rabi,rice,3557.11,13757.76,3.868,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Kharif,rice,1686.18,3107.28,1.843,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Rabi,rice,1570.18,6337.62,4.036,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Kharif,rice,1971.15,1902.11,0.965,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Rabi,rice,2557.84,3501.96,1.369,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Kharif,rice,2927.2,8239.41,2.815,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Rabi,rice,1429.91,6661.42,4.659,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Kharif,maize,2257.7,6429.76,2.848,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Rabi,maize,3599.56,11998.27,3.333,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Kharif,maize,295.82,789.18,2.668,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Rabi,maize,4521.16,20297.08,4.489,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Kharif,maize,732.6,1295.68,1.769,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Rabi,maize,1447.88,6679.52,4.613,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Kharif,maize,4844.56,11716.12,2.418,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Rabi,maize,3507.93,4097.48,1.168,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Kharif,maize,3333.21,2068.36,0.621,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Rabi,maize,483.51,1069.02,2.211,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Kharif,maize,4298.89,1973.41,0.459,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Rabi,maize,1719.47,5705.74,3.318,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Kharif,maize,1602.34,693.47,0.433,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Rabi,maize,2701.39,2611.27,0.967,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Kharif,chickpea,1644.83,7461.82,4.537,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Rabi,chickpea,3007.48,11328.76,3.767,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Kharif,chickpea,877.98,3372.28,3.841,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Rabi,chickpea,928.88,4117.02,4.432,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Kharif,chickpea,3480.56,12130.25,3.485,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Rabi,chickpea,1178.99,2812.86,2.386,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Kharif,chickpea,294.57,586.63,1.991,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Rabi,chickpea,211.55,90.33,0.427,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Kharif,chickpea,986.14,3465.28,3.514,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Rabi,chickpea,1243.58,5647.15,4.541,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Kharif,chickpea,2808.71,6923.39,2.465,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Rabi,chickpea,2175.39,5359.95,2.464,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Kharif,chickpea,1129.3,2625.07,2.325,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Rabi,chickpea,167.87,387.88,2.311,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Kharif,cotton,1970.97,1175.67,0.596,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Rabi,cotton,3081.16,12372.29,4.015,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Kharif,cotton,1035.64,2610.27,2.52,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Rabi,cotton,4575.17,20762.73,4.538,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Kharif,cotton,1372.67,1940.0,1.413,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Rabi,cotton,1173.82,3650.18,3.11,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Kharif,cotton,4214.05,6405.83,1.52,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Rabi,cotton,3249.0,11910.42,3.666,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Kharif,cotton,757.74,614.28,0.811,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Rabi,cotton,534.02,1320.32,2.472,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Kharif,cotton,1358.03,2771.53,2.041,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Rabi,cotton,4879.28,9221.99,1.89,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Kharif,cotton,1711.51,6512.25,3.805,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Rabi,cotton,4713.0,15873.03,3.368,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Kharif,wheat,3870.34,5608.55,1.449,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Rabi,wheat,1018.1,5079.2,4.989,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Kharif,wheat,4831.11,9578.97,1.983,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Rabi,wheat,4040.27,6859.13,1.698,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Kharif,wheat,364.3,1308.61,3.592,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Rabi,wheat,2738.34,1757.03,0.642,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Kharif,wheat,2174.95,6731.62,3.095,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Rabi,wheat,2033.85,1220.79,0.6,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Kharif,wheat,4689.83,21894.98,4.669,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Rabi,wheat,4445.22,16040.52,3.608,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Kharif,wheat,4534.14,19657.52,4.335,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Rabi,wheat,2768.02,7626.56,2.755,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Kharif,wheat,3126.93,5329.44,1.704,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Rabi,wheat,682.14,3188.18,4.674,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Kharif,mothbeans,2508.47,1992.9,0.794,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2018,Rabi,mothbeans,4733.52,19495.26,4.119,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Kharif,mothbeans,3267.41,16204.64,4.959,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2019,Rabi,mothbeans,4123.03,3157.76,0.766,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Kharif,mothbeans,3629.25,3447.19,0.95,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2020,Rabi,mothbeans,3895.36,6392.94,1.641,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Kharif,mothbeans,1808.97,7648.31,4.228,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2021,Rabi,mothbeans,744.22,3528.42,4.741,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Kharif,mothbeans,721.55,372.57,0.516,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2022,Rabi,mothbeans,225.44,929.98,4.125,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Kharif,mothbeans,2450.86,6707.66,2.737,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2023,Rabi,mothbeans,4189.18,11562.89,2.76,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Kharif,mothbeans,4788.96,2003.36,0.418,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Maharashtra,Nagpur,2024,Rabi,mothbeans,896.45,3608.39,4.025,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Kharif,rice,4585.5,16728.39,3.648,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Rabi,rice,1560.92,6659.87,4.267,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Kharif,rice,1178.14,2848.47,2.418,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Rabi,rice,3943.32,8910.19,2.26,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Kharif,rice,4141.58,13151.91,3.176,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Rabi,rice,4321.94,6398.93,1.481,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Kharif,rice,3214.11,11078.37,3.447,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Rabi,rice,2131.18,5095.24,2.391,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Kharif,rice,4594.78,6520.89,1.419,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Rabi,rice,568.79,1577.5,2.773,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Kharif,rice,4413.29,21590.8,4.892,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Rabi,rice,4499.7,17764.46,3.948,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Kharif,rice,632.96,2061.54,3.257,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Rabi,rice,3289.57,8804.9,2.677,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Kharif,maize,4226.61,20793.11,4.92,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Rabi,maize,4864.74,2402.15,0.494,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Kharif,maize,275.87,178.04,0.645,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Rabi,maize,1631.07,6246.25,3.83,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Kharif,maize,2916.18,7686.79,2.636,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Rabi,maize,3700.33,5849.54,1.581,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Kharif,maize,4957.68,7626.53,1.538,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Rabi,maize,1923.67,8310.31,4.32,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Kharif,maize,3962.09,4366.76,1.102,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Rabi,maize,403.24,1374.58,3.409,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Kharif,maize,3508.05,15807.08,4.506,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Rabi,maize,246.93,1085.54,4.396,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Kharif,maize,1753.48,3620.57,2.065,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Rabi,maize,3258.9,14195.11,4.356,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Kharif,chickpea,2125.02,915.57,0.431,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Rabi,chickpea,3275.41,9650.61,2.946,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Kharif,chickpea,4860.19,13748.65,2.829,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Rabi,chickpea,3188.79,14091.05,4.419,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Kharif,chickpea,1423.35,662.49,0.465,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Rabi,chickpea,3771.14,13355.52,3.542,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Kharif,chickpea,4415.94,6500.69,1.472,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Rabi,chickpea,2206.26,1375.35,0.623,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Kharif,chickpea,3592.56,4590.37,1.278,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Rabi,chickpea,2814.66,7659.97,2.721,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Kharif,chickpea,2102.47,1311.71,0.624,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Rabi,chickpea,3069.69,8450.87,2.753,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Kharif,chickpea,1286.87,4433.98,3.446,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Rabi,chickpea,4861.89,22760.05,4.681,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Kharif,cotton,4453.65,17180.67,3.858,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Rabi,cotton,4023.51,14805.92,3.68,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Kharif,cotton,2106.88,2667.32,1.266,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Rabi,cotton,3809.73,12325.13,3.235,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Kharif,cotton,4057.2,19420.24,4.787,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Rabi,cotton,2028.24,9244.32,4.558,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Kharif,cotton,437.9,689.87,1.575,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Rabi,cotton,2389.85,11282.6,4.721,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Kharif,cotton,4866.01,13383.1,2.75,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Rabi,cotton,2956.23,7294.61,2.468,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Kharif,cotton,4474.8,19360.53,4.327,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Rabi,cotton,1340.73,951.14,0.709,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Kharif,cotton,458.72,2084.02,4.543,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Rabi,cotton,3666.0,4366.68,1.191,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Kharif,wheat,3542.57,8087.44,2.283,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Rabi,wheat,2962.61,9341.5,3.153,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Kharif,wheat,3441.03,5854.82,1.701,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Rabi,wheat,4632.79,20564.58,4.439,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Kharif,wheat,159.92,568.96,3.558,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Rabi,wheat,2746.97,7508.82,2.733,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Kharif,wheat,651.46,1873.41,2.876,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Rabi,wheat,3711.33,1733.32,0.467,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Kharif,wheat,2176.88,7089.71,3.257,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Rabi,wheat,827.93,4095.55,4.947,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Kharif,wheat,3471.64,12316.68,3.548,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Rabi,wheat,2312.96,1826.53,0.79,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Kharif,wheat,4522.22,2981.61,0.659,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Rabi,wheat,3913.64,4604.37,1.176,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Kharif,mothbeans,3620.97,9591.77,2.649,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2018,Rabi,mothbeans,2323.53,11606.23,4.995,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Kharif,mothbeans,4987.35,3246.48,0.651,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2019,Rabi,mothbeans,4492.88,1913.69,0.426,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Kharif,mothbeans,3044.35,12705.2,4.173,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2020,Rabi,mothbeans,1676.07,6081.87,3.629,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Kharif,mothbeans,3065.36,7702.41,2.513,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2021,Rabi,mothbeans,4270.24,15131.88,3.544,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Kharif,mothbeans,3997.49,2999.83,0.75,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2022,Rabi,mothbeans,1115.79,3525.44,3.16,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Kharif,mothbeans,4140.61,16344.16,3.947,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2023,Rabi,mothbeans,2394.18,9995.86,4.175,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Kharif,mothbeans,4443.57,13894.65,3.127,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Madhya Pradesh,Bhopal,2024,Rabi,mothbeans,833.1,2654.91,3.187,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Kharif,rice,1637.41,3350.19,2.046,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Rabi,rice,4478.72,22091.27,4.932,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Kharif,rice,3577.79,6590.47,1.842,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Rabi,rice,1471.51,873.98,0.594,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Kharif,rice,392.71,292.0,0.744,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Rabi,rice,3414.36,4356.96,1.276,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Kharif,rice,500.78,2482.05,4.956,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Rabi,rice,3598.71,11411.97,3.171,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Kharif,rice,2781.85,13363.59,4.804,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Rabi,rice,3114.95,1763.85,0.566,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Kharif,rice,2988.08,7114.8,2.381,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Rabi,rice,4995.78,13151.33,2.632,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Kharif,rice,3936.8,16395.16,4.165,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Rabi,rice,354.07,1710.98,4.832,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Kharif,maize,2645.91,11154.87,4.216,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Rabi,maize,3240.67,8018.59,2.474,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Kharif,maize,1442.09,1823.85,1.265,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Rabi,maize,3589.43,2716.62,0.757,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Kharif,maize,1292.57,3641.11,2.817,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Rabi,maize,1176.89,3447.18,2.929,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Kharif,maize,1869.65,3063.45,1.639,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Rabi,maize,3607.68,5468.35,1.516,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Kharif,maize,1066.11,1258.53,1.18,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Rabi,maize,1093.3,500.62,0.458,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Kharif,maize,3605.41,10819.92,3.001,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Rabi,maize,333.93,874.88,2.62,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Kharif,maize,4191.46,10918.68,2.605,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Rabi,maize,4999.33,4353.88,0.871,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Kharif,chickpea,3108.02,8768.61,2.821,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Rabi,chickpea,2970.03,8267.22,2.784,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Kharif,chickpea,2855.72,13092.95,4.585,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Rabi,chickpea,1885.4,6478.1,3.436,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Kharif,chickpea,1187.81,2416.19,2.034,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Rabi,chickpea,2734.18,10007.58,3.66,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Kharif,chickpea,4575.86,16643.59,3.637,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Rabi,chickpea,3477.76,8232.75,2.367,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Kharif,chickpea,1260.5,4621.22,3.666,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Rabi,chickpea,1931.32,8543.68,4.424,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Kharif,chickpea,4322.37,3288.74,0.761,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Rabi,chickpea,288.29,726.29,2.519,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Kharif,chickpea,1199.18,1800.56,1.501,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Rabi,chickpea,2112.2,8437.69,3.995,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Kharif,cotton,909.92,4348.96,4.779,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Rabi,cotton,3069.16,12033.96,3.921,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Kharif,cotton,874.77,953.56,1.09,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Rabi,cotton,1650.12,7451.99,4.516,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Kharif,cotton,4200.83,6820.49,1.624,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Rabi,cotton,2139.64,5774.94,2.699,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Kharif,cotton,1690.69,8065.64,4.771,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Rabi,cotton,3428.94,8173.86,2.384,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Kharif,cotton,138.31,92.14,0.666,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Rabi,cotton,2785.15,10793.5,3.875,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Kharif,cotton,3120.89,12896.54,4.132,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Rabi,cotton,3892.51,15941.59,4.095,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Kharif,cotton,3084.8,13474.16,4.368,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Rabi,cotton,1752.55,1941.83,1.108,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Kharif,wheat,4022.6,7126.87,1.772,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Rabi,wheat,1227.21,3632.9,2.96,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Kharif,wheat,2852.01,2128.49,0.746,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Rabi,wheat,3159.25,4574.51,1.448,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Kharif,wheat,752.92,3642.43,4.838,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Rabi,wheat,1529.04,3506.35,2.293,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Kharif,wheat,801.6,3811.37,4.755,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Rabi,wheat,176.41,78.18,0.443,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Kharif,wheat,2088.08,1997.12,0.956,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Rabi,wheat,1053.59,1815.37,1.723,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Kharif,wheat,2398.83,10780.2,4.494,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Rabi,wheat,2168.87,8740.95,4.03,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Kharif,wheat,4807.25,20586.65,4.282,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Rabi,wheat,4280.44,17445.98,4.076,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Kharif,mothbeans,661.59,784.62,1.186,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2018,Rabi,mothbeans,1443.93,5059.52,3.504,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Kharif,mothbeans,2153.07,5838.75,2.712,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2019,Rabi,mothbeans,4082.34,2251.87,0.552,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Kharif,mothbeans,4341.92,13007.86,2.996,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2020,Rabi,mothbeans,2998.29,5067.64,1.69,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Kharif,mothbeans,907.83,2751.77,3.031,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2021,Rabi,mothbeans,4226.99,16385.2,3.876,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Kharif,mothbeans,4018.51,7844.62,1.952,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2022,Rabi,mothbeans,3181.0,9544.88,3.001,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Kharif,mothbeans,535.17,1540.98,2.879,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2023,Rabi,mothbeans,107.87,408.1,3.783,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Kharif,mothbeans,4455.86,19977.58,4.483,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Rajasthan,Jodhpur,2024,Rabi,mothbeans,1687.0,5413.09,3.209,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Kharif,rice,3756.01,12567.31,3.346,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Rabi,rice,167.28,470.68,2.814,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Kharif,rice,2623.09,10816.57,4.124,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Rabi,rice,4039.77,13858.58,3.431,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Kharif,rice,859.78,2556.89,2.974,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Rabi,rice,4441.64,5105.28,1.149,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Kharif,rice,4301.38,3359.67,0.781,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Rabi,rice,4819.96,23324.41,4.839,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Kharif,rice,4921.6,9681.22,1.967,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Rabi,rice,4282.36,8476.5,1.979,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Kharif,rice,594.6,1417.16,2.383,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Rabi,rice,4030.34,2065.18,0.512,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Kharif,rice,2261.05,7174.72,3.173,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Rabi,rice,4096.4,6338.15,1.547,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Kharif,maize,637.69,849.69,1.332,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Rabi,maize,3100.0,10053.42,3.243,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Kharif,maize,1863.77,5181.07,2.78,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Rabi,maize,1927.7,1575.71,0.817,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Kharif,maize,540.92,1481.0,2.738,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Rabi,maize,4655.31,11232.05,2.413,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Kharif,maize,2656.84,10945.38,4.12,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Rabi,maize,2770.8,1802.91,0.651,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Kharif,maize,1942.86,976.1,0.502,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Rabi,maize,4606.18,22602.33,4.907,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Kharif,maize,1195.13,3473.04,2.906,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Rabi,maize,473.15,670.32,1.417,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Kharif,maize,529.28,221.32,0.418,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Rabi,maize,3300.75,7944.59,2.407,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Kharif,chickpea,3506.94,17045.68,4.861,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Rabi,chickpea,4489.43,2540.65,0.566,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Kharif,chickpea,2103.67,9894.27,4.703,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Rabi,chickpea,4815.62,17955.27,3.729,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Kharif,chickpea,1340.06,3190.94,2.381,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Rabi,chickpea,1482.67,2324.47,1.568,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Kharif,chickpea,1367.52,4881.86,3.57,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Rabi,chickpea,3550.49,10723.84,3.02,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Kharif,chickpea,4708.85,18366.69,3.9,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Rabi,chickpea,2159.96,9043.33,4.187,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Kharif,chickpea,1287.41,2975.5,2.311,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Rabi,chickpea,358.45,1652.1,4.609,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Kharif,chickpea,1452.28,1267.92,0.873,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Rabi,chickpea,3886.5,18446.57,4.746,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Kharif,cotton,4211.12,7947.19,1.887,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Rabi,cotton,4988.96,8326.25,1.669,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Kharif,cotton,1228.63,1625.72,1.323,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Rabi,cotton,173.14,531.95,3.072,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Kharif,cotton,3702.59,11844.6,3.199,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Rabi,cotton,2709.98,9080.26,3.351,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Kharif,cotton,4368.86,7949.98,1.82,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Rabi,cotton,2432.47,11073.52,4.552,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Kharif,cotton,1429.8,882.71,0.617,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Rabi,cotton,1731.25,5979.69,3.454,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Kharif,cotton,409.7,534.05,1.304,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Rabi,cotton,2212.23,4702.2,2.126,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Kharif,cotton,4619.78,13105.05,2.837,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Rabi,cotton,4452.89,9977.54,2.241,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Kharif,wheat,2956.09,8861.14,2.998,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Rabi,wheat,887.82,415.73,0.468,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Kharif,wheat,1417.37,902.89,0.637,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Rabi,wheat,3753.83,16100.57,4.289,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Kharif,wheat,1769.54,2135.78,1.207,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Rabi,wheat,832.58,2283.77,2.743,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Kharif,wheat,2268.86,10757.45,4.741,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Rabi,wheat,4547.01,21669.32,4.766,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Kharif,wheat,3298.94,14199.97,4.304,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Rabi,wheat,4055.39,7181.77,1.771,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Kharif,wheat,3116.8,8505.92,2.729,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Rabi,wheat,2890.34,6998.1,2.421,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Kharif,wheat,1322.09,5366.69,4.059,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Rabi,wheat,855.52,1404.9,1.642,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Kharif,mothbeans,4096.52,18554.22,4.529,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2018,Rabi,mothbeans,4683.28,22427.97,4.789,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Kharif,mothbeans,809.77,2333.63,2.882,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2019,Rabi,mothbeans,977.92,2579.41,2.638,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Kharif,mothbeans,3718.38,18168.41,4.886,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2020,Rabi,mothbeans,4847.67,14820.48,3.057,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Kharif,mothbeans,2021.53,4150.46,2.053,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2021,Rabi,mothbeans,2778.91,2612.19,0.94,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Kharif,mothbeans,1949.56,1977.85,1.015,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2022,Rabi,mothbeans,402.54,1940.1,4.82,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Kharif,mothbeans,1656.05,4265.45,2.576,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2023,Rabi,mothbeans,3510.61,9637.75,2.745,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Kharif,mothbeans,4507.38,20662.29,4.584,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Uttarakhand,Almora,2024,Rabi,mothbeans,1461.73,3465.53,2.371,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Kharif,rice,1081.01,5062.52,4.683,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Rabi,rice,394.87,1622.75,4.11,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Kharif,rice,4172.13,18532.03,4.442,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Rabi,rice,3284.91,9108.29,2.773,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Kharif,rice,3057.43,3913.49,1.28,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Rabi,rice,959.95,3882.95,4.045,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Kharif,rice,2770.7,12988.74,4.688,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Rabi,rice,1411.29,2398.53,1.7,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Kharif,rice,2600.81,1984.34,0.763,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Rabi,rice,3738.55,4364.89,1.168,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Kharif,rice,2855.39,2438.78,0.854,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Rabi,rice,2104.77,6251.0,2.97,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Kharif,rice,2698.15,13182.99,4.886,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Rabi,rice,3384.29,9653.55,2.852,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Kharif,maize,3301.87,12553.27,3.802,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Rabi,maize,4778.01,5148.77,1.078,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Kharif,maize,3599.28,1652.15,0.459,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Rabi,maize,131.09,482.82,3.683,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Kharif,maize,2815.87,11483.54,4.078,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Rabi,maize,1950.49,2150.03,1.102,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Kharif,maize,3252.81,9093.24,2.796,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Rabi,maize,1562.18,3971.19,2.542,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Kharif,maize,2787.07,3758.02,1.348,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Rabi,maize,3695.49,11804.23,3.194,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Kharif,maize,423.01,1143.14,2.702,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Rabi,maize,1422.17,6383.08,4.488,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Kharif,maize,2307.91,2448.11,1.061,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Rabi,maize,3362.64,5431.82,1.615,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Kharif,chickpea,4800.83,2698.83,0.562,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Rabi,chickpea,743.11,3691.23,4.967,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Kharif,chickpea,4746.01,3230.93,0.681,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Rabi,chickpea,1957.06,9250.76,4.727,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Kharif,chickpea,1426.75,6211.22,4.353,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Rabi,chickpea,2653.75,10920.85,4.115,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Kharif,chickpea,3351.42,13742.04,4.1,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Rabi,chickpea,1787.49,8810.88,4.929,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Kharif,chickpea,2038.14,1173.16,0.576,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Rabi,chickpea,3863.22,5413.18,1.401,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Kharif,chickpea,554.26,1968.44,3.551,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Rabi,chickpea,3920.6,12987.89,3.313,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Kharif,chickpea,1301.91,1776.8,1.365,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Rabi,chickpea,1634.5,5826.79,3.565,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Kharif,cotton,390.41,1702.64,4.361,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Rabi,cotton,4818.55,21543.29,4.471,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Kharif,cotton,2175.0,6144.2,2.825,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Rabi,cotton,2618.99,8241.63,3.147,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Kharif,cotton,4288.64,18790.22,4.381,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Rabi,cotton,1623.43,1478.06,0.91,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Kharif,cotton,2823.69,1630.32,0.577,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Rabi,cotton,3419.87,12583.48,3.68,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Kharif,cotton,3389.74,5386.76,1.589,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Rabi,cotton,3738.16,6529.7,1.747,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Kharif,cotton,2179.56,7881.25,3.616,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Rabi,cotton,1620.66,7261.8,4.481,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Kharif,cotton,1697.58,7394.93,4.356,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Rabi,cotton,4707.04,9992.09,2.123,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Kharif,wheat,352.46,552.59,1.568,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Rabi,wheat,3874.16,3246.43,0.838,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Kharif,wheat,4389.76,13842.58,3.153,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Rabi,wheat,4005.32,15588.35,3.892,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Kharif,wheat,3789.76,1941.95,0.512,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Rabi,wheat,3720.76,13087.29,3.517,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Kharif,wheat,3048.46,13236.84,4.342,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Rabi,wheat,2692.03,8140.37,3.024,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Kharif,wheat,2637.13,10085.6,3.824,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Rabi,wheat,4659.9,14707.49,3.156,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Kharif,wheat,1831.9,5043.74,2.753,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Rabi,wheat,4734.07,5887.9,1.244,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Kharif,wheat,4541.03,19189.28,4.226,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Rabi,wheat,1905.74,8456.18,4.437,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Kharif,mothbeans,3770.35,17957.14,4.763,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2018,Rabi,mothbeans,2591.79,9581.77,3.697,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Kharif,mothbeans,1830.98,3955.82,2.16,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2019,Rabi,mothbeans,982.95,2995.11,3.047,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Kharif,mothbeans,118.54,548.34,4.626,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2020,Rabi,mothbeans,1724.31,5626.21,3.263,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Kharif,mothbeans,4873.37,11332.3,2.325,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2021,Rabi,mothbeans,450.21,957.4,2.127,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Kharif,mothbeans,4904.19,23569.87,4.806,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2022,Rabi,mothbeans,3443.18,12144.37,3.527,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Kharif,mothbeans,2467.62,6717.47,2.722,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2023,Rabi,mothbeans,2810.19,6248.82,2.224,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Kharif,mothbeans,4103.22,18786.33,4.578,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Himachal Pradesh,Shimla,2024,Rabi,mothbeans,4327.21,7359.4,1.701,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Kharif,rice,1085.68,5306.95,4.888,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Rabi,rice,869.25,1840.37,2.117,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Kharif,rice,346.47,473.2,1.366,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Rabi,rice,2193.65,1495.02,0.682,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Kharif,rice,2913.09,6933.7,2.38,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Rabi,rice,2211.27,8642.3,3.908,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Kharif,rice,2037.14,1455.97,0.715,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Rabi,rice,3448.56,12438.96,3.607,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Kharif,rice,2617.74,1113.23,0.425,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Rabi,rice,4749.12,8541.77,1.799,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Kharif,rice,1599.76,2000.25,1.25,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Rabi,rice,3220.32,10106.71,3.138,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Kharif,rice,4453.57,14593.16,3.277,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Rabi,rice,1430.83,5737.92,4.01,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Kharif,maize,1520.02,6873.87,4.522,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Rabi,maize,620.62,1459.7,2.352,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Kharif,maize,4901.41,18998.72,3.876,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Rabi,maize,1787.88,6844.25,3.828,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Kharif,maize,174.06,83.89,0.482,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Rabi,maize,2084.12,10021.67,4.809,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Kharif,maize,2878.12,2487.38,0.864,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Rabi,maize,2930.32,13334.15,4.55,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Kharif,maize,2913.77,4960.37,1.702,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Rabi,maize,4868.51,23023.97,4.729,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Kharif,maize,2409.63,10246.38,4.252,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Rabi,maize,1604.1,2269.5,1.415,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Kharif,maize,2312.79,10392.5,4.493,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Rabi,maize,3850.9,19180.5,4.981,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Kharif,chickpea,3961.4,15906.03,4.015,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Rabi,chickpea,4245.72,2559.58,0.603,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Kharif,chickpea,3596.59,2735.26,0.761,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Rabi,chickpea,2544.12,6610.04,2.598,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Kharif,chickpea,3793.22,17924.03,4.725,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Rabi,chickpea,944.3,4428.17,4.689,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Kharif,chickpea,3577.83,11508.42,3.217,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Rabi,chickpea,3722.25,5239.17,1.408,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Kharif,chickpea,402.49,557.81,1.386,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Rabi,chickpea,1830.56,4346.0,2.374,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Kharif,chickpea,690.74,2678.64,3.878,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Rabi,chickpea,2804.15,9648.96,3.441,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Kharif,chickpea,517.39,1397.85,2.702,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Rabi,chickpea,4386.08,19113.06,4.358,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Kharif,cotton,3535.89,11269.95,3.187,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Rabi,cotton,4630.2,4133.1,0.893,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Kharif,cotton,298.9,1119.27,3.745,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Rabi,cotton,1833.91,1854.56,1.011,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Kharif,cotton,4689.03,2309.81,0.493,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Rabi,cotton,3969.41,8944.0,2.253,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Kharif,cotton,1963.44,4512.03,2.298,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Rabi,cotton,1813.05,1627.98,0.898,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Kharif,cotton,3576.85,9938.57,2.779,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Rabi,cotton,2045.63,5836.21,2.853,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Kharif,cotton,2448.55,3746.08,1.53,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Rabi,cotton,860.97,3511.71,4.079,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Kharif,cotton,3601.59,4627.51,1.285,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Rabi,cotton,697.82,2044.13,2.929,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Kharif,wheat,3297.1,10197.43,3.093,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Rabi,wheat,1443.74,5438.06,3.767,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Kharif,wheat,1137.8,3137.65,2.758,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Rabi,wheat,1031.81,2075.02,2.011,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Kharif,wheat,2544.29,7717.49,3.033,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Rabi,wheat,630.23,1286.29,2.041,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Kharif,wheat,2734.74,11128.26,4.069,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Rabi,wheat,1366.46,5514.5,4.036,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Kharif,wheat,4826.89,16300.09,3.377,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Rabi,wheat,3718.24,15201.89,4.088,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Kharif,wheat,4344.94,3690.7,0.849,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Rabi,wheat,1646.23,4492.72,2.729,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Kharif,wheat,1741.32,2465.01,1.416,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Rabi,wheat,4581.36,18054.91,3.941,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Kharif,mothbeans,1194.05,1801.66,1.509,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2018,Rabi,mothbeans,3198.99,8143.03,2.546,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Kharif,mothbeans,1607.92,6818.76,4.241,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2019,Rabi,mothbeans,4675.34,9666.45,2.068,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Kharif,mothbeans,3264.58,6342.01,1.943,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2020,Rabi,mothbeans,4778.1,10807.93,2.262,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Kharif,mothbeans,1116.55,2494.69,2.234,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2021,Rabi,mothbeans,1660.05,4552.53,2.742,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Kharif,mothbeans,557.23,1807.15,3.243,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2022,Rabi,mothbeans,3891.94,6266.32,1.61,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Kharif,mothbeans,1328.06,2572.93,1.937,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2023,Rabi,mothbeans,2614.83,2285.02,0.874,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Kharif,mothbeans,2807.54,9653.61,3.438,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Kerala,Thiruvananthapuram,2024,Rabi,mothbeans,4897.42,23701.71,4.84,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Kharif,rice,1657.38,5744.53,3.466,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Rabi,rice,3690.56,15604.67,4.228,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Kharif,rice,520.19,518.16,0.996,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Rabi,rice,1561.89,2546.89,1.631,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Kharif,rice,3933.58,16323.54,4.15,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Rabi,rice,2391.54,6188.95,2.588,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Kharif,rice,2641.75,1444.79,0.547,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Rabi,rice,2047.49,1680.84,0.821,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Kharif,rice,752.65,2672.94,3.551,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Rabi,rice,2767.21,6648.35,2.403,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Kharif,rice,3819.02,11735.87,3.073,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Rabi,rice,1387.05,4786.38,3.451,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Kharif,rice,1507.43,1372.28,0.91,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Rabi,rice,4781.3,20244.56,4.234,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Kharif,maize,2782.15,2338.35,0.84,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Rabi,maize,2184.55,6659.9,3.049,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Kharif,maize,1728.82,2224.78,1.287,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Rabi,maize,2585.75,11582.81,4.479,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Kharif,maize,1655.97,7306.15,4.412,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Rabi,maize,1961.3,3321.73,1.694,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Kharif,maize,4335.73,3605.49,0.832,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Rabi,maize,3845.39,9953.55,2.588,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Kharif,maize,488.78,1711.29,3.501,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Rabi,maize,1913.53,7427.94,3.882,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Kharif,maize,2620.67,10752.61,4.103,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Rabi,maize,216.18,568.89,2.632,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Kharif,maize,2550.18,11052.58,4.334,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Rabi,maize,4305.53,11225.76,2.607,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Kharif,chickpea,1451.24,3519.36,2.425,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Rabi,chickpea,3653.42,2755.32,0.754,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Kharif,chickpea,4889.04,16298.39,3.334,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Rabi,chickpea,2190.42,6862.39,3.133,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Kharif,chickpea,4478.09,10078.72,2.251,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Rabi,chickpea,1209.48,4200.2,3.473,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Kharif,chickpea,369.26,785.97,2.129,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Rabi,chickpea,1121.24,4326.93,3.859,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Kharif,chickpea,4308.74,17683.34,4.104,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Rabi,chickpea,601.83,634.79,1.055,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Kharif,chickpea,4657.44,15161.18,3.255,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Rabi,chickpea,1443.05,4550.13,3.153,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Kharif,chickpea,3674.36,12849.3,3.497,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Rabi,chickpea,1899.09,6161.33,3.244,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Kharif,cotton,531.29,2446.82,4.605,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Rabi,cotton,4023.93,17921.27,4.454,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Kharif,cotton,1376.27,2053.83,1.492,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Rabi,cotton,2849.17,6057.46,2.126,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Kharif,cotton,1070.29,4354.21,4.068,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Rabi,cotton,520.05,271.36,0.522,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Kharif,cotton,4160.75,5838.42,1.403,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Rabi,cotton,4395.37,13035.21,2.966,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Kharif,cotton,3055.5,1513.59,0.495,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Rabi,cotton,2263.54,10421.55,4.604,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Kharif,cotton,3751.03,5941.63,1.584,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Rabi,cotton,299.44,315.43,1.053,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Kharif,cotton,3991.77,10668.21,2.673,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Rabi,cotton,2485.49,10808.77,4.349,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Kharif,wheat,2331.84,5717.31,2.452,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Rabi,wheat,412.74,1662.72,4.028,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Kharif,wheat,2280.09,10781.22,4.728,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Rabi,wheat,1203.84,1530.83,1.272,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Kharif,wheat,115.83,413.79,3.572,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Rabi,wheat,2738.57,4662.16,1.702,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Kharif,wheat,1721.12,3087.36,1.794,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Rabi,wheat,1978.99,3582.22,1.81,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Kharif,wheat,2237.87,9603.96,4.292,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Rabi,wheat,2701.28,10730.98,3.973,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Kharif,wheat,2904.96,4859.47,1.673,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Rabi,wheat,4849.28,6042.76,1.246,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Kharif,wheat,4753.92,22372.39,4.706,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Rabi,wheat,1003.4,1149.33,1.145,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Kharif,mothbeans,1533.69,4897.89,3.194,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2018,Rabi,mothbeans,2205.44,9518.32,4.316,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Kharif,mothbeans,4904.58,11963.5,2.439,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2019,Rabi,mothbeans,170.39,833.97,4.894,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Kharif,mothbeans,2162.54,5861.0,2.71,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2020,Rabi,mothbeans,3171.19,12399.05,3.91,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Kharif,mothbeans,2456.68,1420.84,0.578,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2021,Rabi,mothbeans,3149.2,7766.51,2.466,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Kharif,mothbeans,2754.14,4578.93,1.663,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2022,Rabi,mothbeans,122.4,122.91,1.004,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Kharif,mothbeans,2947.54,9933.15,3.37,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2023,Rabi,mothbeans,709.38,1710.07,2.411,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Kharif,mothbeans,3181.46,7508.58,2.36,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Odisha,Bhubaneswar,2024,Rabi,mothbeans,3523.48,16550.09,4.697,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Kharif,rice,1698.77,6876.73,4.048,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Rabi,rice,1262.79,3861.83,3.058,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Kharif,rice,4384.78,19462.03,4.439,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Rabi,rice,2142.56,8993.45,4.198,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Kharif,rice,2410.97,8141.62,3.377,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Rabi,rice,2705.99,8056.52,2.977,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Kharif,rice,431.62,1856.94,4.302,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Rabi,rice,1610.02,1441.0,0.895,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Kharif,rice,1870.23,1443.21,0.772,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Rabi,rice,232.61,493.52,2.122,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Kharif,rice,2537.95,11533.8,4.545,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Rabi,rice,1998.83,8228.1,4.116,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Kharif,rice,3154.57,8004.1,2.537,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Rabi,rice,332.7,1437.29,4.32,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Kharif,maize,3125.69,4371.93,1.399,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Rabi,maize,1457.95,5575.66,3.824,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Kharif,maize,4105.94,15361.44,3.741,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Rabi,maize,1119.32,825.69,0.738,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Kharif,maize,2242.97,6462.91,2.881,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Rabi,maize,2747.56,8064.8,2.935,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Kharif,maize,3576.17,10772.25,3.012,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Rabi,maize,1260.73,733.88,0.582,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Kharif,maize,2452.02,3117.2,1.271,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Rabi,maize,2104.21,3054.9,1.452,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Kharif,maize,2467.2,3638.96,1.475,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Rabi,maize,1574.18,2007.48,1.275,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Kharif,maize,3016.5,10698.95,3.547,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Rabi,maize,2739.52,13667.46,4.989,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Kharif,chickpea,2187.53,2726.33,1.246,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Rabi,chickpea,4142.26,10307.2,2.488,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Kharif,chickpea,1962.09,5643.02,2.876,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Rabi,chickpea,762.67,3506.5,4.598,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Kharif,chickpea,4130.01,19286.97,4.67,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Rabi,chickpea,2428.14,4675.07,1.925,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Kharif,chickpea,787.53,2723.81,3.459,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Rabi,chickpea,1252.94,2251.09,1.797,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Kharif,chickpea,171.62,828.02,4.825,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Rabi,chickpea,4232.09,15627.99,3.693,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Kharif,chickpea,3808.21,16089.93,4.225,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Rabi,chickpea,1183.05,3017.8,2.551,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Kharif,chickpea,2246.66,1346.78,0.599,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Rabi,chickpea,3105.77,3098.33,0.998,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Kharif,cotton,2899.41,11145.53,3.844,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Rabi,cotton,595.52,714.19,1.199,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Kharif,cotton,4366.84,16334.28,3.741,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Rabi,cotton,3937.69,4382.9,1.113,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Kharif,cotton,3457.55,3570.1,1.033,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Rabi,cotton,2141.93,1264.26,0.59,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Kharif,cotton,1704.03,8267.4,4.852,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Rabi,cotton,3508.92,2006.75,0.572,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Kharif,cotton,3859.8,8450.05,2.189,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Rabi,cotton,1526.56,1957.63,1.282,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Kharif,cotton,2163.07,3439.09,1.59,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Rabi,cotton,4604.61,16691.73,3.625,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Kharif,cotton,4571.84,2565.66,0.561,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Rabi,cotton,308.8,1015.41,3.288,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Kharif,wheat,3116.63,11543.67,3.704,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Rabi,wheat,2875.0,1615.54,0.562,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Kharif,wheat,3472.45,14637.21,4.215,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Rabi,wheat,3538.44,14775.77,4.176,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Kharif,wheat,2272.38,1997.76,0.879,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Rabi,wheat,4498.5,17618.76,3.917,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Kharif,wheat,2732.62,2873.13,1.051,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Rabi,wheat,933.08,1202.68,1.289,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Kharif,wheat,853.99,3564.63,4.174,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Rabi,wheat,2285.35,3973.77,1.739,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Kharif,wheat,1744.87,2851.4,1.634,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Rabi,wheat,2698.71,6625.43,2.455,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Kharif,wheat,4505.54,5403.21,1.199,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Rabi,wheat,4297.1,7904.34,1.839,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Kharif,mothbeans,4886.93,17478.76,3.577,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2018,Rabi,mothbeans,4642.57,21111.09,4.547,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Kharif,mothbeans,2490.35,5906.76,2.372,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2019,Rabi,mothbeans,954.53,1902.78,1.993,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Kharif,mothbeans,1582.9,3173.94,2.005,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2020,Rabi,mothbeans,972.91,1333.97,1.371,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Kharif,mothbeans,4065.06,16469.65,4.052,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2021,Rabi,mothbeans,4321.34,5303.22,1.227,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Kharif,mothbeans,4766.65,7389.03,1.55,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2022,Rabi,mothbeans,1051.25,1060.25,1.009,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Kharif,mothbeans,768.48,1269.21,1.652,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2023,Rabi,mothbeans,4905.34,18217.77,3.714,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Kharif,mothbeans,2715.77,5426.06,1.998,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Bihar,Patna,2024,Rabi,mothbeans,2993.22,7668.61,2.562,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Kharif,rice,4481.87,7355.14,1.641,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Rabi,rice,1028.72,1714.95,1.667,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Kharif,rice,3767.67,11120.12,2.951,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Rabi,rice,3642.44,9703.14,2.664,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Kharif,rice,2092.74,3286.51,1.57,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Rabi,rice,4050.15,8216.94,2.029,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Kharif,rice,302.0,535.27,1.772,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Rabi,rice,867.17,2574.7,2.969,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Kharif,rice,2548.55,6640.81,2.606,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Rabi,rice,1331.41,1157.67,0.87,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Kharif,rice,690.33,1404.69,2.035,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Rabi,rice,3174.57,1519.81,0.479,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Kharif,rice,136.31,136.55,1.002,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Rabi,rice,2584.55,4992.26,1.932,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Kharif,maize,2272.31,4110.66,1.809,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Rabi,maize,3464.55,6221.1,1.796,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Kharif,maize,1108.0,4334.49,3.912,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Rabi,maize,4829.04,14406.8,2.983,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Kharif,maize,381.79,1560.36,4.087,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Rabi,maize,2200.7,7892.68,3.586,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Kharif,maize,2957.9,7995.28,2.703,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Rabi,maize,1903.19,2578.32,1.355,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Kharif,maize,1987.97,2269.76,1.142,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Rabi,maize,3392.7,2732.1,0.805,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Kharif,maize,3605.66,14684.1,4.073,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Rabi,maize,3110.88,13034.29,4.19,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Kharif,maize,1785.8,4820.04,2.699,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Rabi,maize,2563.27,8538.69,3.331,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Kharif,chickpea,2403.9,1620.83,0.674,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Rabi,chickpea,2623.32,1380.74,0.526,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Kharif,chickpea,2238.44,1228.23,0.549,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Rabi,chickpea,2459.55,5187.27,2.109,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Kharif,chickpea,2596.59,7373.74,2.84,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Rabi,chickpea,3989.31,18889.12,4.735,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Kharif,chickpea,1311.42,6027.89,4.596,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Rabi,chickpea,1941.7,2242.05,1.155,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Kharif,chickpea,3049.17,6715.84,2.203,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Rabi,chickpea,1670.3,5460.25,3.269,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Kharif,chickpea,3508.9,8618.82,2.456,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Rabi,chickpea,1459.8,5863.42,4.017,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Kharif,chickpea,3270.96,10785.62,3.297,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Rabi,chickpea,4603.62,22947.07,4.985,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Kharif,cotton,327.36,514.19,1.571,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Rabi,cotton,4072.12,3513.5,0.863,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Kharif,cotton,238.34,457.0,1.917,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Rabi,cotton,3959.61,9062.82,2.289,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Kharif,cotton,1148.13,1358.55,1.183,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Rabi,cotton,2798.96,5646.76,2.017,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Kharif,cotton,3183.98,12884.49,4.047,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Rabi,cotton,119.5,226.13,1.892,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Kharif,cotton,2776.78,9745.04,3.509,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Rabi,cotton,1590.09,4101.65,2.58,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Kharif,cotton,616.64,522.58,0.847,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Rabi,cotton,4318.92,12437.3,2.88,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Kharif,cotton,2368.23,5711.81,2.412,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Rabi,cotton,4770.89,11179.6,2.343,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Kharif,wheat,1376.63,1156.67,0.84,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Rabi,wheat,4037.63,19163.02,4.746,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Kharif,wheat,4653.27,5487.92,1.179,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Rabi,wheat,3256.01,9270.08,2.847,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Kharif,wheat,2099.23,8701.06,4.145,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Rabi,wheat,4504.98,4619.39,1.025,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Kharif,wheat,125.55,163.03,1.299,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Rabi,wheat,4066.82,18766.73,4.615,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Kharif,wheat,3434.17,1651.44,0.481,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Rabi,wheat,2934.27,6844.53,2.333,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Kharif,wheat,3928.09,15170.69,3.862,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Rabi,wheat,1073.92,1993.47,1.856,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Kharif,wheat,1158.49,3278.77,2.83,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Rabi,wheat,501.05,1569.59,3.133,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Kharif,mothbeans,2445.46,7284.74,2.979,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2018,Rabi,mothbeans,4208.18,11120.66,2.643,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Kharif,mothbeans,3956.56,18608.92,4.703,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2019,Rabi,mothbeans,546.03,411.68,0.754,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Kharif,mothbeans,1003.98,3759.76,3.745,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2020,Rabi,mothbeans,3218.48,10211.57,3.173,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Kharif,mothbeans,3399.07,8524.31,2.508,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2021,Rabi,mothbeans,1523.59,1907.54,1.252,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Kharif,mothbeans,4703.49,7249.0,1.541,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2022,Rabi,mothbeans,1771.6,6586.66,3.718,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Kharif,mothbeans,3779.03,10690.46,2.829,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2023,Rabi,mothbeans,2637.27,12782.49,4.847,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Kharif,mothbeans,2366.19,10729.15,4.534,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed
+Punjab,Ludhiana,2024,Rabi,mothbeans,4934.55,3409.83,0.691,SeedSelect generated schema example; not observed or verified agricultural evidence,synthetic_demo_not_observed

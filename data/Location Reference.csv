@@ -1,0 +1,13 @@
+location_id,state,city,latitude,longitude,country,data_status
+AP-GNT,Andhra Pradesh,Guntur,16.3067,80.4365,India,approximate_city_centre_not_field
+AP-VSK,Andhra Pradesh,Visakhapatnam,17.6868,83.2185,India,approximate_city_centre_not_field
+TS-WGL,Telangana,Warangal,17.9689,79.5941,India,approximate_city_centre_not_field
+MH-NGP,Maharashtra,Nagpur,21.1458,79.0882,India,approximate_city_centre_not_field
+MP-BPL,Madhya Pradesh,Bhopal,23.2599,77.4126,India,approximate_city_centre_not_field
+RJ-JDH,Rajasthan,Jodhpur,26.2389,73.0243,India,approximate_city_centre_not_field
+UK-ALM,Uttarakhand,Almora,29.5971,79.6591,India,approximate_city_centre_not_field
+HP-SML,Himachal Pradesh,Shimla,31.1048,77.1734,India,approximate_city_centre_not_field
+KL-TVM,Kerala,Thiruvananthapuram,8.5241,76.9366,India,approximate_city_centre_not_field
+OD-BBS,Odisha,Bhubaneswar,20.2961,85.8245,India,approximate_city_centre_not_field
+BR-PAT,Bihar,Patna,25.5941,85.1376,India,approximate_city_centre_not_field
+PB-LDH,Punjab,Ludhiana,30.901,75.8573,India,approximate_city_centre_not_field

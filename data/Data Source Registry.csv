@@ -1,0 +1,12 @@
+requirement,provider,source_url,access,limitation
+Historical weather,Open-Meteo Historical Weather API,https://open-meteo.com/en/docs/historical-weather-api,No key for eligible non-commercial use,Modelled reanalysis; not direct station observations
+Forecast,Open-Meteo Forecast API,https://open-meteo.com/en/docs,No key for eligible non-commercial use,"Short-term forecasts, not seasonal climate guarantees"
+Mandi prices,Government OGD daily mandi prices,https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi,Download CSV or use own registered API key if resource active,Current snapshot; prices are not demand
+Mandi API,Government OGD API details,https://data.gov.in/apis/9ef84268-d588-465a-a308-a864a43d0070,Availability uncertain; download CSV if inaccessible,Never paste a public third-party secret
+District area and production,Government OGD district crop production,https://data.gov.in/catalog/district-wise-season-wise-crop-production-statistics-0,Download from official catalog,Aggregate production records; not individual crop failure outcomes
+District yield queries,Directorate of Economics and Statistics,https://data.desagri.gov.in/website/apy-query-report-web,Interactive reports,"Verify year, units, crop and district before adapting"
+Arid soil candidate,ICAR Kharif Agro-Advisory 2022,https://icar.org.in/sites/default/files/2022-09/Kharif-agro-advisory-2022.pdf#page=41,Public report,Soil label is inferred from regional conditions
+Mountain soil candidate,ICAR Kharif Agro-Advisory 2025,https://icar.org.in/sites/default/files/Circulars/ICAR-En-Kharif-Agro-Advisories-for-Farmers-2025.pdf#page=282,Public report,Use local altitude and season advice
+Seed variety reference,ICAR Annual Report 2025-26,https://icar.org.in/sites/default/files/2026-11/ICAR%20Annual%20Report%202025-26%20English.pdf#page=28,Public report,Area of adoption and conditions; soil matching is inferred
+Farmer experience and feedback,Consenting farmers / agricultural extension,,Collect pseudonymous observations,No verified individual-farm dataset with crop outcomes provided
+Historical demand,Local mandi buyers / sales orders / survey,,Collect dated quantity requested and sold,"Arrivals measure supply, prices do not measure actual buyer demand"
