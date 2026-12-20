@@ -1,165 +1,334 @@
 # SeedSelect
 ## Crop Variety Recommendation for Region and Season
 
-A local, light-themed Flask prototype integrating soil image inference, crop classification, region/season seed references, live weather, historical trends, consented farmer records and explainable preference ranking.
+SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning for crop recommendation, and seed variety references for Indian regions and growing seasons. It also provides weather insights, market and yield analytics, and farmer history and feedback management.
 
-### Current evaluation (from your uploaded executed Colab notebook)
+## Features
 
-| Model | Test accuracy | Macro F1 | Test rows |
-|---|---:|---:|---:|
-| Seven-class soil CNN | 93.77% | 89.62% | 803 |
-| Black-soil vs other binary CNN | 99.25% | 99.00% | 803 |
-| Extra Trees crop classifier | 99.39% | 99.39% | 330 |
-| Neural crop classifier | 97.88% | 97.88% | 330 |
+- Seven-class soil image classification: Alluvial, Arid, Black, Laterite, Mountain, Red and Yellow.
+- Binary classification: Black soil versus other soil classes.
+- Crop recommendation using measured NPK, temperature, humidity, pH and rainfall.
+- Region-, season- and soil-specific seed variety recommendations.
+- Seven-day weather forecast and historical rainfall comparisons.
+- Government mandi prices and observed market, demand and yield data imports.
+- Farmer harvest history, feedback, experience-based preference ranking and CSV exports.
+- Model health and evaluation metrics dashboard.
 
-These are acceptable academic prototype results, not a validation of the final combined agronomic recommendation. The soil dataset had unknown augmentation-parent IDs and no independent original-photo holdout. The 7-class balanced accuracy was 89.49%. Mountain, arid and laterite were weaker classes. Do not claim 95% soil accuracy or real-farm precision from these results.
+## Model performance (V3)
 
-**Your uploaded "Seed Select Complete.zip" was the old training package, not the trained artifact archive.** It did not contain trained soil model binaries. This release includes a genuinely recreated ExtraTrees crop model trained on the supplied 2,200-row CSV using the same stratified split and validation selection: held-out accuracy 99.39%. The model is stored as a local cache; if your installed scikit-learn version is incompatible, the app retrains locally from the supplied CSV. No fake soil predictions are generated.
+| Model | Test accuracy | Balanced accuracy | Macro F1 | Test samples |
+| --- | ---: | ---: | ---: | ---: |
+| Soil multiclass CNN | 96.09% | 91.90% | 92.81% | 793 |
+| Soil binary CNN | 99.37% | 99.42% | 99.20% | 793 |
+| ExtraTrees crop classifier | 99.39% | 99.39% | 99.39% | 330 |
+| Neural crop classifier | 98.48% | 98.48% | 98.48% | 330 |
+| Soil multiclass TFLite | 96.09% | 91.90% | 92.81% | 793 |
 
-## 1. Setup on Windows (Python 3.11 or 3.12 recommended)
+These are the reported V3 held-out test metrics imported by the application. Soil evaluation is provisional because the original image augmentation families are unknown, and perceptual hashing was used to approximate groups. Crop results come from a stratified held-out CSV split; independent field validation has not been performed. These results are not a guarantee of crop yield or real-world suitability.
 
-1. Download and extract **SeedSelect_Flask_Complete.zip**.
-2. Open the extracted `SeedSelect_Flask` folder in File Explorer. It must contain `app.py`.
-3. Open PowerShell in that folder (click the Explorer address bar, type powershell, Enter).
-4. Run these commands one by one:
+## Technology stack
+
+- Frontend: HTML5, CSS3, JavaScript
+- Backend: Python, Flask
+- Machine learning: scikit-learn, ExtraTrees
+- Deep learning: TensorFlow/Keras (training); LiteRT/TensorFlow Lite (local inference)
+- Data processing: pandas and NumPy
+- Local data storage: SQLite and CSV
+- External data: Open-Meteo and Data.gov.in
+
+## Project structure
+
+```text
+SeedSelect/
+├── app.py
+├── predictors.py
+├── services.py
+├── seedselect_runtime.py
+├── install_models.py
+├── requirements.txt
+├── requirements-soil.txt
+├── .env.example
+├── .gitignore
+├── templates/
+│   └── index.html
+├── static/
+│   ├── styles.css
+│   └── app.js
+├── data/
+│   ├── Crop Recommendation.csv
+│   ├── Variety Reference Extended.csv
+│   ├── Location Reference.csv
+│   ├── Notebook Reported Metrics.csv
+│   └── Other required reference and schema CSV files
+├── models/                              # Installed separately
+├── storage/                             # Local runtime files and records
+├── tests/                               # If included in your release
+├── SeedSelect_Trained_Artifacts_V3.zip  # Download separately
+└── README.md
+```
+
+Optional setup/start batch scripts can be retained if present. The original training image dataset is not needed to run inference with the exported soil models.
+
+## 1. Clone or download the project on another laptop
+
+Install Python (Windows, 64-bit; Python 3.11 or 3.12 recommended), Git and optionally Visual Studio Code.
+
+- Python: https://www.python.org/downloads/
+- Git: https://git-scm.com/downloads
+- VS Code: https://code.visualstudio.com/download
+
+During Python installation, enable the PATH option if offered.
+
+Open PowerShell and run (replace YOUR_USERNAME with the repository owner's GitHub username):
 
 ```powershell
+git clone https://github.com/YOUR_USERNAME/SeedSelect.git
+cd SeedSelect
+```
+
+For a private repository, the other laptop must authenticate with a GitHub account that has access. Alternatively, download the repository ZIP from GitHub, extract it, and open the folder that directly contains app.py.
+
+Verify the working directory:
+
+```powershell
+Get-ChildItem
 python --version
+```
+
+## 2. Create a fresh Python environment
+
+Do not copy the .venv folder from another computer. Create a new environment on each laptop.
+
+```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m pip install -r requirements-soil.txt
 ```
 
-If your default Python is not 3.11 or 3.12, try `py -3.11 -m venv .venv` or `py -3.12 -m venv .venv` instead of the second command. You do not need PowerShell activation. The core app can run without LiteRT; only image classification requires it. LiteRT is much lighter than full TensorFlow and is the recommended runtime for your exported float32 .tflite models. If installation is blocked by Windows application control, ask the laptop administrator to permit the legitimate Python environment and dependencies; do not bypass security controls.
+If the installed Python version is unsuitable, use `py -3.11 -m venv .venv` or `py -3.12 -m venv .venv` after installing that version. Activation is not necessary when invoking the virtual environment's Python directly.
 
-Optional convenience: double-click setup.bat instead.
+The second requirements file installs the soil inference runtime. If it cannot be installed, the core app can still be used with manual soil selection, provided the core requirements install successfully.
 
-## 2. Install the actual Colab models
+## 3. Install the V3 trained model artifacts
 
-Open Google Drive, go to My Drive / SeedSelect. Your last notebook cell printed:
-```
-Saved: /content/drive/MyDrive/SeedSelect/SeedSelect_Trained_Artifacts.zip
-```
-Download that exact ZIP, which is distinct from the original training ZIP. **Copy the ZIP next to app.py.** Do not copy the original dataset ZIP as a model archive.
+Download your own trusted **SeedSelect_Trained_Artifacts_V3.zip** from Google Drive or another private file-sharing location. Copy it into the cloned project folder, next to app.py. The model ZIP is not the original training dataset ZIP.
 
-Run:
+The included updated app.py automatically checks the V3 archive first when no model metadata has been installed. Simply start the application as described below. If you have already installed a different version, do not overwrite it accidentally: back up the current models folder and use the model installer to install your intended archive.
+
+For a manual installation using the same installer function as the updated app.py, run from the project root:
+
 ```powershell
-.\.venv\Scripts\python.exe install_models.py
+.\.venv\Scripts\python.exe -c "from pathlib import Path; from install_models import install; install(Path('SeedSelect_Trained_Artifacts_V3.zip').resolve())"
 ```
 
-Expected: "Installed ... model artifacts from your trusted ZIP."
+Confirm that the installation produced the required model files:
 
-Or copy your own files directly into models/:
+```powershell
+Get-ChildItem .\models
+```
+
+Expected artifacts include:
+
 - soil_multiclass.tflite
 - soil_binary.tflite
 - model_metadata.json
-- crop_recommender.joblib (optional; fallback is supplied)
-- model_metrics.csv (optional for displayed measured results)
-- crop_training_feature_ranges.csv (optional)
-- crop_neural.tflite / .keras / .h5 and other exports, if desired for preservation
+- model_metrics.csv (for imported performance metrics)
+- crop_recommender.joblib (where included; the app can recreate its crop model from the supplied CSV if needed)
+- Other optional trained exports such as .keras and .h5 files
 
-The installer also preserves Keras/H5 files, but the local Flask image predictor uses TFLite to avoid TensorFlow DLL problems. Only install your own trusted archive; joblib and Keras files from unknown sources can be unsafe. The ZIP importer extracts only a known filename allowlist. If your existing artifact archive already has the required files, no retraining is needed.
+Only load your own trusted artifacts, especially serialized joblib models. The model archive and installed models are intentionally excluded from the recommended GitHub upload to keep the repository lightweight. Provide the same V3 archive to every laptop that needs image inference. You do not need to train the models again merely to transfer the project.
 
-If the model ZIP is missing, continue with manual soil selection; the app explicitly reports that image-classification is unavailable.
+## 4. Configure the optional Mandi API key
 
-## 3. Configure optional market API key
+If the project contains .env.example:
 
 ```powershell
 Copy-Item .env.example .env
 notepad .env
 ```
 
-Enter:
+If not, run `notepad .env` and create the file. Set the values:
+
 ```dotenv
-DATA_GOV_IN_API_KEY=YOUR_OWN_ACTUAL_KEY
+DATA_GOV_IN_API_KEY=YOUR_OWN_API_KEY
 MARKET_RESOURCE_ID=9ef84268-d588-465a-a308-a864a43d0070
 PORT=5000
 ```
 
-Replace only YOUR_OWN_ACTUAL_KEY. Do not use quotes unless necessary. No key is required to train the crop model or use Open-Meteo. The Data.gov.in resource has been reported as unavailable; even a valid key may not return data. In that case use the Market & yield tab to import observed government CSV records. The app does not substitute generated data silently. Keep .env private. Restart the app after changes.
+Replace the placeholder with your own key. Keep .env private and never commit it to GitHub. The crop recommendation and soil inference functions do not require a Mandi API key. Internet access is required for live weather and market requests; availability also depends on the external providers.
 
-Weather reference: https://open-meteo.com/en/docs
-Historical weather reference: https://open-meteo.com/en/docs/historical-weather-api
-Mandi dataset: https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi
-Mandi API details: https://data.gov.in/apis/9ef84268-d588-465a-a308-a864a43d0070
-Production statistics: https://data.gov.in/catalog/district-wise-season-wise-crop-production-statistics-0
-LiteRT runtime: https://developers.google.com/edge/litert
+If Mandi prices are unavailable, use the Market & yield page to import observed CSV data using the provided schema. The updated application does not offer synthetic market demo results.
 
-## 4. Run the application
+## 5. Start the Flask application
 
-From the project folder:
+Run:
+
 ```powershell
 .\.venv\Scripts\python.exe app.py
 ```
-Open http://127.0.0.1:5000 in Chrome or Edge. If the port is occupied, change PORT=5001 in .env and restart. Or double-click start.bat. Keep the terminal running; Ctrl+C stops the server.
 
-## 5. Complete functional workflow
+Open in Chrome or Edge:
 
-### Recommend tab
-1. Select the farm's state and actual growing season.
-2. Optionally enter a pseudonymous farmer ID to link prior experience.
-3. Upload a soil photo and click Classify soil image (actual TFLite model required).
-4. Check the displayed predicted soil, 7-class scores and binary black-soil indicator. Low model score or conflicting binary prediction requires manual review. Choose confirmed actual soil if needed.
-5. Enter measured N, P, K, pH, temperature, humidity and rainfall on the same basis as your crop CSV. The source CSV's precise NPK units and rainfall aggregation period are undocumented, so check these before field use. Do not guess values from image colour. Do not use forecast daily rainfall as seasonal rainfall.
-6. Generate recommendations: ExtraTrees top five crop scores + separate public/inherited seed variety candidates filtered by soil, state and season.
-7. Candidate sorting is transparent: public reference tier first; optional prior farmer history and adoptive feedback preference (at least 2 observations, ordinal +/- preference); numeric crop score next. There is no invented combined success probability.
-8. If no regional cultivar match exists the app asks for local agricultural extension review; it does not invent a matching variety. The 770 unverified synthetic reference rows are excluded.
+**http://127.0.0.1:5000/**
 
-### Weather & risk tab
-- Select an approximate city reference or enter actual farm coordinates; click Get live forecast.
-- The app requests 7 days of forecast and 3 complete historical years from Open-Meteo. No key required for eligible noncommercial use; results depend on internet and provider availability.
-- It shows monthly historical rainfall and alerts for forecast extreme temperatures/rainfall relative to same-month historical percentiles.
-- These are climate anomaly indicators, not a validated crop-failure probability. Missing data is displayed as unavailable rather than "safe".
+Keep the PowerShell window running. Press Ctrl+C to stop the application.
 
-### Market & yield tab
-- Filter state, crop and optional exact district/city.
-- Click Fetch government mandi prices after configuring your own key.
-- Download the blank normalized CSV schema and enter/import actual observations. Standard Government mandi price columns are accepted. Demand requires genuine buyer-requested, arrival, and sales amounts separately. Production requires crop/year/season/area/production.
-- Import replaces the previous user-imported file for that category; the app treats the submitted data as user-provided, not independently verified.
-- Choose historical price trend, demand trend, or production/yield trend. Toggle synthetic demonstration data only intentionally, for UI demonstrations. All demo data is labelled.
-- A market price or arrivals alone do not measure actual demand. Genuine buyer requests and sales are necessary.
+If port 5000 is in use, set `PORT=5001` in .env, restart, and open http://127.0.0.1:5001/.
 
-### Farmer records tab
-- Record actual previous crop, year, soil, season, area, harvest and outcome with consent and a pseudonymous ID.
-- Record feedback, adoption, rating and any actual observed harvest outcome. Data remains in local SQLite storage.
-- Prior seasons for the same farmer/state/soil/season support an experience ranking. Adopted feedback on the same crop/variety adds a simple ordinal preference. It is not a retrained deep learning model.
-- View saved records and export history/feedback CSV. Actual new harvest observations are required for future reviewed retraining; the provided synthetic datasets are not used for claims of accuracy.
+The Flask development server warning is normal for local testing. This application listens on localhost by default; the other laptop runs its own instance rather than accessing your laptop's localhost address.
 
-### Model health tab
-- Verify installed model files, LiteRT, market key configuration, farmer record counts and reported metrics.
-- Prior notebook scores are clearly distinguished from locally recreated crop model metrics or actual imported artifacts.
-- The supplied metrics CSV records the original completed notebook, but does not contain any trained image weights.
+## 6. How to use SeedSelect
 
-## 6. Folder layout
+### Crop and seed recommendation
+
+1. Select the state and season.
+2. Upload a soil photograph and classify it, or manually select the known soil type.
+3. Enter N, P, K, temperature, humidity, pH and rainfall using the training-data units and comparable rainfall period.
+4. Click Generate recommendations.
+5. Review predicted crops, candidate varieties, scores and previous farmer outcomes.
+
+For a software demonstration only, you can enter the following sample input values:
+
+| Input | Example |
+| --- | --- |
+| State | Andhra Pradesh |
+| Season | Kharif |
+| Soil | Alluvial |
+| Nitrogen | 90 |
+| Phosphorus | 42 |
+| Potassium | 43 |
+| Temperature | 25 |
+| Humidity | 80 |
+| pH | 6.5 |
+| Rainfall | 200 |
+
+Use measured local values for actual decisions. A soil photo does not measure NPK, pH or rainfall. The crop classifier scores and region-specific seed variety matches are separate outputs.
+
+### Weather and risk
+
+Select a location or enter farm coordinates, then request the seven-day forecast. Historical rainfall and weather risk indicators provide context, not a calibrated crop-failure probability.
+
+### Market and yield
+
+Select state, crop and optional district. Request government mandi prices or import observed CSV records. Use market history, demand and production analyses when corresponding data is available.
+
+### Farmer records
+
+Use a pseudonymous farmer ID, provide consent, save actual harvest records and feedback, and export records as CSV. Feedback affects preference ranking; it does not automatically retrain the model. Records are stored locally, not automatically shared between laptops.
+
+### Model health
+
+Click Refresh model status or open http://127.0.0.1:5000/api/status.
+
+Check:
+- soil_files_present = true
+- soil_runtime_present = true
+- soil_ready_for_attempt = true
+- imported_metrics contains the V3 results
+
+The initial crop_loaded = false is normal. Submit a numeric recommendation first; refresh model status to check whether the crop model loaded successfully. File detection alone does not prove live soil inference works: test with a soil image.
+
+## 7. Upload the project to GitHub
+
+### Prepare your repository
+
+1. Create a new repository named **SeedSelect** on GitHub. Start with an empty repository (do not initialize it with another README if pushing this existing project).
+2. Choose a private repository if the project data or models are not licensed for public redistribution. Check permissions before publishing datasets, trained weights or third-party assets.
+3. Place this README.md and the recommended .gitignore at the same folder level as app.py.
+4. Review the contents of the data folder. Keep the runtime CSV files needed by the project, but exclude any private farmer records or material you cannot redistribute. Supply restricted required data privately to authorized collaborators.
+
+A recommended .gitignore is supplied alongside this README. If you already have one, merge its exclusions rather than deleting useful existing rules.
+
+### Push from PowerShell
+
+Open the project folder in VS Code and open a terminal. If this is a new local Git repository:
+
+```powershell
+git init
+git add .
+git status --short
 ```
-SeedSelect_Flask/
-  app.py
-  predictors.py
-  services.py
-  seedselect_runtime.py
-  install_models.py
-  requirements.txt
-  requirements-soil.txt
-  .env.example
-  setup.bat
-  start.bat
-  templates/index.html
-  static/styles.css
-  static/app.js
-  data/                 original and labelled demo CSVs, prior notebook metrics
-  models/               actual trained Colab models go here
-  storage/              crop fallback cache, user data, imported CSVs
-  tests/test_app.py
-  README.md
+
+Review the staged file list BEFORE committing. Make sure .env, .venv, private records, trained archive and generated model files are not staged. If a sensitive file was previously tracked, ignoring it is not enough: remove it from tracking, assess whether it was already exposed, and rotate any exposed secrets.
+
+For a first commit, configure Git identity if prompted:
+
+```powershell
+git config user.name "YOUR_NAME"
+git config user.email "YOUR_GITHUB_EMAIL"
 ```
 
-## 7. Testing / limitations
+Commit and push:
 
-- Tested Flask routes for actual crop prediction, regional candidate matching, consent requirements, history/feedback re-ranking, CSV imports/exports, missing-model handling, and weather/mandi integrations with mocked responses.
-- Recreated ExtraTrees selected on validation macro F1: 99.39% on 330 test rows. No true field-level evaluation was available.
-- Verified the actual image preprocessing function. Actual TFLite model inference cannot be tested until you provide your trained artifact ZIP; the missing model is clearly flagged.
-- Live Open-Meteo end-to-end check returned 7 forecast days and 12 historical monthly summaries for the Guntur reference location. Government mandi was tested with mocked responses only; a real key and available endpoint are necessary.
-- Browser-rendered UI inspection could not be completed in this environment because Chromium was unavailable and its download was blocked. Flask route tests and JavaScript syntax checks passed. No private API key is included.
-- The interface is local-only by default, not a deployed multi-user service. If you expose it on a network, first implement authentication, privacy, production HTTPS and appropriate database/user isolation. Do not store names, phone numbers, or other unnecessary personal information.
-- Running tests: ` .\.venv\Scripts\python.exe tests\test_app.py ` from the project directory. Tests are intended for the package's default state and mock provider responses. The project does not include a venv.
-- Any trained model score, crop recommendation or analysis is decision support. Seek current district-specific agricultural advice before planting.
+```powershell
+git commit -m "Add SeedSelect crop recommendation project"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/SeedSelect.git
+git push -u origin main
+```
+
+Replace YOUR_USERNAME with your own GitHub username. Complete GitHub authentication if prompted.
+
+If a repository already has a remote, use `git remote -v` to check it. Do not add a second origin or force-push. For later updates to the existing repository:
+
+```powershell
+git add .
+git status --short
+git commit -m "Update SeedSelect dashboard and model integration"
+git push
+```
+
+Keep the V3 archive separately and share it with authorized users. The cloned project should recreate its model and storage folders when the application/installer initializes them. Do not upload the old virtual environment.
+
+## 8. Troubleshooting
+
+| Issue | Solution |
+| --- | --- |
+| ModuleNotFoundError | Run pip install using .venv's Python and the supplied requirements files. |
+| Failed to fetch | Keep Flask running; open /api/status directly, then reload the dashboard. |
+| TemplateSyntaxError | Use the updated templates/index.html and preserve Jinja expressions such as s == 'Andhra Pradesh'. |
+| crop_loaded is false | Submit a numeric recommendation with all seven feature values. |
+| Soil model unavailable | Copy and install the V3 trained archive and verify the LiteRT dependency. |
+| LiteRT / DLL error | Check the Python version and installation. Ask your administrator to approve legitimate dependencies if Windows Application Control blocks them. |
+| Mandi API unavailable | Check .env, the API key and provider availability; import an observed CSV if required. |
+| Port already in use | Change PORT in .env, restart and open the corresponding localhost URL. |
+| Missing required CSV | Restore the original licensed runtime/reference CSV in the data folder. |
+
+Test the LiteRT import:
+
+```powershell
+.\.venv\Scripts\python.exe -c "from ai_edge_litert.interpreter import Interpreter; print('LiteRT import successful')"
+```
+
+List Flask routes:
+
+```powershell
+.\.venv\Scripts\python.exe -m flask --app app routes
+```
+
+Test the running status endpoint from a second terminal:
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:5000/api/status | ConvertTo-Json -Depth 10
+```
+
+If the project contains tests/test_app.py, run it after backing up any local records and reviewing the test configuration:
+
+```powershell
+.\.venv\Scripts\python.exe tests/test_app.py
+```
+
+## 9. Data sources and references
+
+- Open-Meteo: https://open-meteo.com/en/docs
+- Historical weather: https://open-meteo.com/en/docs/historical-weather-api
+- Government mandi prices: https://data.gov.in/
+- LiteRT: https://developers.google.com/edge/litert
+- Soil image, crop recommendation and regional variety datasets: retain original dataset attributions and applicable licenses in the repository.
+
+## 10. Academic and deployment notes
+
+SeedSelect is an academic decision-support prototype. The reported V3 accuracy values are test metrics, not independent real-world validation. Verify recommended cultivars with local agricultural experts. Imported farmer and market records are user-reported and should be checked.
+
+The Flask application is designed for local execution. A public or multi-user deployment would require authentication, user isolation, appropriate privacy safeguards and a production server.
+

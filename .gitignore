@@ -8,3 +8,4 @@ storage/*
 models/*
 !models/README.txt
 SeedSelect_Trained_Artifacts.zip
+SeedSelect_Trained_Artifacts_V3.zip

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:44:43.411Z",
-  "generatedAtEpochMs": 1797702283411,
+  "generatedAt": "2026-12-20T15:57:35.401Z",
+  "generatedAtEpochMs": 1797782255401,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -14,21 +14,22 @@
   "workspace": {
     "name": "Seed Select Flask",
     "root": "d:\\Engineering Projects\\Seed Select Crop Recomendation System\\Seed Select Flask\\Seed Select Flask",
-    "activeFile": "app.py",
-    "refreshReason": "startup",
+    "activeFile": "README.md",
+    "refreshReason": "tracked-change",
     "outputFiles": {
       "markdown": "graphify-out/WORKSPACE_MEMORY.md",
       "markdownMirror": "workspacememory.md",
       "structuredManifest": "workspace.json"
     },
     "suggestedStartingPoints": [
+      "README.md",
+      "templates/index.html",
       "app.py",
       ".env",
       ".gitignore",
       ".venv/Lib/site-packages/flask/sansio/README.md",
       ".venv/Lib/site-packages/sklearn/externals/array_api_compat/README.md",
-      ".venv/Lib/site-packages/sklearn/externals/array_api_extra/README.md",
-      "README.md"
+      ".venv/Lib/site-packages/sklearn/externals/array_api_extra/README.md"
     ],
     "stats": {
       "totalFiles": 7881,
@@ -47305,7 +47306,7 @@
           "isKeyFile": false
         },
         {
-          "path": "SeedSelect_Trained_Artifacts.zip",
+          "path": "SeedSelect_Trained_Artifacts_V3.zip",
           "topLevelArea": "[root]",
           "extension": ".zip",
           "isKeyFile": false
@@ -47402,17 +47403,41 @@
     "error": "package.json was not found."
   },
   "currentStack": {
-    "lastActivityAt": "2026-12-19T17:36:51.563Z",
-    "trackedChangeCount": 3,
-    "trackedFileSnapshotCount": 1,
+    "lastActivityAt": "2026-12-20T15:57:32.880Z",
+    "trackedChangeCount": 21,
+    "trackedFileSnapshotCount": 4,
     "changeTypeCounts": {
-      "save": 3,
+      "save": 21,
       "create": 0,
       "delete": 0,
       "rename": 0
     }
   },
   "trackedSnapshots": [
+    {
+      "filePath": "README.md",
+      "updatedAt": 1797782252880,
+      "lineCount": 335,
+      "charCount": 14812,
+      "hash": "0b6710a7ace1",
+      "preview": "# SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning f..."
+    },
+    {
+      "filePath": "templates/index.html",
+      "updatedAt": 1797782005287,
+      "lineCount": 154,
+      "charCount": 15441,
+      "hash": "e4f880b0c6f5",
+      "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=\"{{ token }}\"> / <title>SeedSelect · Cro..."
+    },
+    {
+      "filePath": "app.py",
+      "updatedAt": 1797781994691,
+      "lineCount": 302,
+      "charCount": 10506,
+      "hash": "bf106a52c3b7",
+      "preview": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / from werkzeug.exceptions import HT..."
+    },
     {
       "filePath": ".env",
       "updatedAt": 1797701811563,
@@ -47425,119 +47450,502 @@
   "recentChanges": [
     {
       "type": "save",
-      "path": ".env",
+      "path": "README.md",
       "toPath": "",
-      "summary": "Line 2: inserted 1 line.",
-      "recordedAt": "2026-12-19T17:36:51.563Z",
-      "recordedAtEpochMs": 1797701811563,
+      "summary": "Line 335: removed 6 lines.",
+      "recordedAt": "2026-12-20T15:57:32.880Z",
+      "recordedAtEpochMs": 1797782252880,
       "before": {
         "kind": "text",
-        "lineCount": 6,
-        "charCount": 197,
-        "hash": "302d3f75dcf6",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY= / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a308-a864a43d0070 / PORT=5000",
-        "updatedAt": 1797701811563
+        "lineCount": 340,
+        "charCount": 14908,
+        "hash": "7619637b5d31",
+        "preview": "# SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning f...",
+        "updatedAt": 1797782252879
       },
       "after": {
         "kind": "text",
-        "lineCount": 6,
-        "charCount": 237,
-        "hash": "cc743e7a9f10",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=kbqQRTP6Hq9RTQqwNpjCjPwPm8KCW7f9pKThLpmd / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a3...",
-        "updatedAt": 1797701811563
+        "lineCount": 335,
+        "charCount": 14812,
+        "hash": "0b6710a7ace1",
+        "preview": "# SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning f...",
+        "updatedAt": 1797782252880
       },
       "diff": {
-        "lineStart": 2,
-        "removedLines": 0,
-        "addedLines": 1,
-        "summary": "Line 2: inserted 1 line.",
-        "beforeFragment": "",
-        "afterFragment": "kbqQRTP6Hq9RTQqwNpjCjPwPm8KCW7f9pKThLpmd"
-      }
-    },
-    {
-      "type": "save",
-      "path": ".env",
-      "toPath": "",
-      "summary": "Line 2: removed 1 line.",
-      "recordedAt": "2026-12-19T17:36:48.085Z",
-      "recordedAtEpochMs": 1797701808085,
-      "before": {
-        "kind": "text",
-        "lineCount": 6,
-        "charCount": 230,
-        "hash": "e7ef8c948a0e",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=.\\.venv\\Scripts\\python.exe app.py / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a308-a864...",
-        "updatedAt": 1797701808085
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 6,
-        "charCount": 197,
-        "hash": "302d3f75dcf6",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY= / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a308-a864a43d0070 / PORT=5000",
-        "updatedAt": 1797701808085
-      },
-      "diff": {
-        "lineStart": 2,
-        "removedLines": 1,
+        "lineStart": 335,
+        "removedLines": 6,
         "addedLines": 0,
-        "summary": "Line 2: removed 1 line.",
-        "beforeFragment": ".\\.venv\\Scripts\\python.exe app.py",
+        "summary": "Line 335: removed 6 lines.",
+        "beforeFragment": "## Author / **Addagarla Tanuja** / SeedSelect — Crop Variety Recommendation for Region and Season",
         "afterFragment": ""
       }
     },
     {
       "type": "save",
-      "path": ".env",
+      "path": "README.md",
       "toPath": "",
-      "summary": "Line 2: inserted 1 line.",
-      "recordedAt": "2026-12-19T17:36:46.628Z",
-      "recordedAtEpochMs": 1797701806628,
+      "summary": "Line 4: replaced 162 lines with 336 lines.",
+      "recordedAt": "2026-12-20T15:57:12.844Z",
+      "recordedAtEpochMs": 1797782232844,
       "before": {
         "kind": "text",
-        "lineCount": 6,
-        "charCount": 197,
-        "hash": "302d3f75dcf6",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY= / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a308-a864a43d0070 / PORT=5000",
-        "updatedAt": 1797701806628
+        "lineCount": 166,
+        "charCount": 11516,
+        "hash": "3da59c0b438c",
+        "preview": "# SeedSelect / ## Crop Variety Recommendation for Region and Season / A local, light-themed Flask prototype integrating soil image inference, crop classification, region/season seed references, live weather, historica...",
+        "updatedAt": 1797782232844
       },
       "after": {
         "kind": "text",
-        "lineCount": 6,
-        "charCount": 230,
-        "hash": "e7ef8c948a0e",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=.\\.venv\\Scripts\\python.exe app.py / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a308-a864...",
-        "updatedAt": 1797701806628
+        "lineCount": 340,
+        "charCount": 14908,
+        "hash": "7619637b5d31",
+        "preview": "# SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning f...",
+        "updatedAt": 1797782232844
       },
       "diff": {
-        "lineStart": 2,
+        "lineStart": 4,
+        "removedLines": 162,
+        "addedLines": 336,
+        "summary": "Line 4: replaced 162 lines with 336 lines.",
+        "beforeFragment": "A local, light-themed Flask prototype integrating soil image inference, crop classification, region/season seed references, live weather, historical trends, consented farmer rec...",
+        "afterFragment": "SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning for crop recommendation, and se..."
+      }
+    },
+    {
+      "type": "save",
+      "path": "templates/index.html",
+      "toPath": "",
+      "summary": "Line 1: inserted 154 lines.",
+      "recordedAt": "2026-12-20T15:53:25.287Z",
+      "recordedAtEpochMs": 1797782005287,
+      "before": {
+        "kind": "text",
+        "lineCount": 0,
+        "charCount": 0,
+        "hash": "empty",
+        "preview": "",
+        "updatedAt": 1797782005287
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 154,
+        "charCount": 15441,
+        "hash": "e4f880b0c6f5",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=\"{{ token }}\"> / <title>SeedSelect · Cro...",
+        "updatedAt": 1797782005287
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 0,
+        "addedLines": 154,
+        "summary": "Line 1: inserted 154 lines.",
+        "beforeFragment": "",
+        "afterFragment": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=..."
+      }
+    },
+    {
+      "type": "save",
+      "path": "app.py",
+      "toPath": "",
+      "summary": "Line 1: inserted 302 lines.",
+      "recordedAt": "2026-12-20T15:53:14.691Z",
+      "recordedAtEpochMs": 1797781994691,
+      "before": {
+        "kind": "text",
+        "lineCount": 0,
+        "charCount": 0,
+        "hash": "empty",
+        "preview": "",
+        "updatedAt": 1797781994691
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 302,
+        "charCount": 10506,
+        "hash": "bf106a52c3b7",
+        "preview": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / from werkzeug.exceptions import HT...",
+        "updatedAt": 1797781994691
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 0,
+        "addedLines": 302,
+        "summary": "Line 1: inserted 302 lines.",
+        "beforeFragment": "",
+        "afterFragment": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dot..."
+      }
+    },
+    {
+      "type": "save",
+      "path": "app.py",
+      "toPath": "",
+      "summary": "Line 1: removed 302 lines.",
+      "recordedAt": "2026-12-20T15:53:08.590Z",
+      "recordedAtEpochMs": 1797781988590,
+      "before": {
+        "kind": "text",
+        "lineCount": 302,
+        "charCount": 10506,
+        "hash": "bf106a52c3b7",
+        "preview": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / from werkzeug.exceptions import HT...",
+        "updatedAt": 1797781988590
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 0,
+        "charCount": 0,
+        "hash": "empty",
+        "preview": "",
+        "updatedAt": 1797781988590
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 302,
+        "addedLines": 0,
+        "summary": "Line 1: removed 302 lines.",
+        "beforeFragment": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dot...",
+        "afterFragment": ""
+      }
+    },
+    {
+      "type": "save",
+      "path": "templates/index.html",
+      "toPath": "",
+      "summary": "Line 1: removed 302 lines.",
+      "recordedAt": "2026-12-20T15:53:00.473Z",
+      "recordedAtEpochMs": 1797781980473,
+      "before": {
+        "kind": "text",
+        "lineCount": 302,
+        "charCount": 10506,
+        "hash": "bf106a52c3b7",
+        "preview": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / from werkzeug.exceptions import HT...",
+        "updatedAt": 1797781980473
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 0,
+        "charCount": 0,
+        "hash": "empty",
+        "preview": "",
+        "updatedAt": 1797781980473
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 302,
+        "addedLines": 0,
+        "summary": "Line 1: removed 302 lines.",
+        "beforeFragment": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dot...",
+        "afterFragment": ""
+      }
+    },
+    {
+      "type": "save",
+      "path": "app.py",
+      "toPath": "",
+      "summary": "Line 1: replaced 158 lines with 301 lines.",
+      "recordedAt": "2026-12-20T15:52:55.789Z",
+      "recordedAtEpochMs": 1797781975789,
+      "before": {
+        "kind": "text",
+        "lineCount": 159,
+        "charCount": 9705,
+        "hash": "adb9e93dc396",
+        "preview": "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /...",
+        "updatedAt": 1797781975788
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 302,
+        "charCount": 10506,
+        "hash": "bf106a52c3b7",
+        "preview": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / from werkzeug.exceptions import HT...",
+        "updatedAt": 1797781975788
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 158,
+        "addedLines": 301,
+        "summary": "Line 1: replaced 158 lines with 301 lines.",
+        "beforeFragment": "io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response /...",
+        "afterFragment": "os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / f..."
+      }
+    },
+    {
+      "type": "save",
+      "path": "templates/index.html",
+      "toPath": "",
+      "summary": "Line 1: replaced 153 lines with 301 lines.",
+      "recordedAt": "2026-12-20T15:52:15.636Z",
+      "recordedAtEpochMs": 1797781935636,
+      "before": {
+        "kind": "text",
+        "lineCount": 154,
+        "charCount": 15441,
+        "hash": "e4f880b0c6f5",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=\"{{ token }}\"> / <title>SeedSelect · Cro...",
+        "updatedAt": 1797781935636
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 302,
+        "charCount": 10506,
+        "hash": "bf106a52c3b7",
+        "preview": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / from werkzeug.exceptions import HT...",
+        "updatedAt": 1797781935636
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 153,
+        "addedLines": 301,
+        "summary": "Line 1: replaced 153 lines with 301 lines.",
+        "beforeFragment": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=...",
+        "afterFragment": "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dot..."
+      }
+    },
+    {
+      "type": "save",
+      "path": "templates/index.html",
+      "toPath": "",
+      "summary": "Line 25: replaced 124 lines with 124 lines.",
+      "recordedAt": "2026-12-20T15:52:08.478Z",
+      "recordedAtEpochMs": 1797781928478,
+      "before": {
+        "kind": "text",
+        "lineCount": 154,
+        "charCount": 16714,
+        "hash": "b3e4b772a870",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=\"{{ token }}\"> / <title>SeedSelect · Cro...",
+        "updatedAt": 1797781928478
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 154,
+        "charCount": 15441,
+        "hash": "e4f880b0c6f5",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=\"{{ token }}\"> / <title>SeedSelect · Cro...",
+        "updatedAt": 1797781928478
+      },
+      "diff": {
+        "lineStart": 25,
+        "removedLines": 124,
+        "addedLines": 124,
+        "summary": "Line 25: replaced 124 lines with 124 lines.",
+        "beforeFragment": "Use a soil photograph and measured land conditions, then compare source-backed seed variety candidates for your region and season.</p></div> / <div class=\"columns\"> / <div class...",
+        "afterFragment": "Classify your soil, enter field conditions and find suitable crop and seed varieties.</p></div> / <div class=\"columns\"> / <div class=\"panel\"> / <h3>Field details</h3> / <form id..."
+      }
+    },
+    {
+      "type": "save",
+      "path": "templates/index.html",
+      "toPath": "",
+      "summary": "Line 150: inserted 1 line.",
+      "recordedAt": "2026-12-20T15:44:00.193Z",
+      "recordedAtEpochMs": 1797781440193,
+      "before": {
+        "kind": "text",
+        "lineCount": 154,
+        "charCount": 16713,
+        "hash": "8b6fd2725c1c",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=\"{{ token }}\"> / <title>SeedSelect · Cro...",
+        "updatedAt": 1797781440193
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 154,
+        "charCount": 16714,
+        "hash": "b3e4b772a870",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=\"{{ token }}\"> / <title>SeedSelect · Cro...",
+        "updatedAt": 1797781440193
+      },
+      "diff": {
+        "lineStart": 150,
         "removedLines": 0,
         "addedLines": 1,
-        "summary": "Line 2: inserted 1 line.",
+        "summary": "Line 150: inserted 1 line.",
         "beforeFragment": "",
-        "afterFragment": ".\\.venv\\Scripts\\python.exe app.py"
+        "afterFragment": ""
+      }
+    },
+    {
+      "type": "save",
+      "path": "templates/index.html",
+      "toPath": "",
+      "summary": "Line 3: replaced 706 lines with 151 lines.",
+      "recordedAt": "2026-12-20T15:43:32.027Z",
+      "recordedAtEpochMs": 1797781412027,
+      "before": {
+        "kind": "text",
+        "lineCount": 709,
+        "charCount": 26397,
+        "hash": "9a64601ec2b6",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\" /> / <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> / <meta name=\"seedselect-token\" content=\"{{ token }}\" /> / <title>SeedSel...",
+        "updatedAt": 1797781412027
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 154,
+        "charCount": 16713,
+        "hash": "8b6fd2725c1c",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=\"{{ token }}\"> / <title>SeedSelect · Cro...",
+        "updatedAt": 1797781412027
+      },
+      "diff": {
+        "lineStart": 3,
+        "removedLines": 706,
+        "addedLines": 151,
+        "summary": "Line 3: replaced 706 lines with 151 lines.",
+        "beforeFragment": "<head> / <meta charset=\"utf-8\" /> / <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> / <meta name=\"seedselect-token\" content=\"{{ token }}\" /> / <title>Seed...",
+        "afterFragment": "<head> / <meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> / <meta name=\"seedselect-token\" content=\"{{ token }}\"> / <title>SeedSelect ·..."
+      }
+    },
+    {
+      "type": "save",
+      "path": "templates/index.html",
+      "toPath": "",
+      "summary": "",
+      "recordedAt": "2026-12-20T15:43:08.807Z",
+      "recordedAtEpochMs": 1797781388807,
+      "before": null,
+      "after": null,
+      "diff": null
+    },
+    {
+      "type": "save",
+      "path": "app.py",
+      "toPath": "",
+      "summary": "Line 44: replaced 5 lines with 9 lines.",
+      "recordedAt": "2026-12-20T15:41:51.315Z",
+      "recordedAtEpochMs": 1797781311315,
+      "before": {
+        "kind": "text",
+        "lineCount": 155,
+        "charCount": 9779,
+        "hash": "1ac25c6ddb80",
+        "preview": "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /...",
+        "updatedAt": 1797781311315
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 159,
+        "charCount": 9705,
+        "hash": "adb9e93dc396",
+        "preview": "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /...",
+        "updatedAt": 1797781311315
+      },
+      "diff": {
+        "lineStart": 44,
+        "removedLines": 5,
+        "addedLines": 9,
+        "summary": "Line 44: replaced 5 lines with 9 lines.",
+        "beforeFragment": "unexpected(e): / from werkzeug.exceptions import HTTPException / if isinstance(e,HTTPException):return e / app.logger.error('Request failed: %s',type(e).__name__) / return jsoni...",
+        "afterFragment": "handle_error(e): / import traceback / traceback.print_exc() / return jsonify({ / \"error\": str(e), / \"error_type\": type(e).__name__, / \"traceback\": traceback.format_exc() / }),"
+      }
+    },
+    {
+      "type": "save",
+      "path": "templates/index.html",
+      "toPath": "",
+      "summary": "Line 434: inserted 6 lines.",
+      "recordedAt": "2026-12-20T15:39:38.515Z",
+      "recordedAtEpochMs": 1797781178515,
+      "before": {
+        "kind": "text",
+        "lineCount": 703,
+        "charCount": 26014,
+        "hash": "08a75e409e88",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\" /> / <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> / <meta name=\"seedselect-token\" content=\"{{ token }}\" /> / <title>SeedSel...",
+        "updatedAt": 1797781178515
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 708,
+        "charCount": 26287,
+        "hash": "c204898dabac",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\" /> / <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> / <meta name=\"seedselect-token\" content=\"{{ token }}\" /> / <title>SeedSel...",
+        "updatedAt": 1797781178515
+      },
+      "diff": {
+        "lineStart": 434,
+        "removedLines": 0,
+        "addedLines": 6,
+        "summary": "Line 434: inserted 6 lines.",
+        "beforeFragment": "",
+        "afterFragment": "<p class=\"help\"> / Import replaces the previous file of that category. Use the / downloadable schema. Standard AGMARKNET price headers are accepted; / actual data is still user-..."
+      }
+    },
+    {
+      "type": "save",
+      "path": "templates/index.html",
+      "toPath": "",
+      "summary": "Line 434: removed 6 lines.",
+      "recordedAt": "2026-12-20T15:37:32.356Z",
+      "recordedAtEpochMs": 1797781052356,
+      "before": {
+        "kind": "text",
+        "lineCount": 708,
+        "charCount": 26287,
+        "hash": "c204898dabac",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\" /> / <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> / <meta name=\"seedselect-token\" content=\"{{ token }}\" /> / <title>SeedSel...",
+        "updatedAt": 1797781052355
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 703,
+        "charCount": 26014,
+        "hash": "08a75e409e88",
+        "preview": "<!doctype html> / <html lang=\"en\"> / <head> / <meta charset=\"utf-8\" /> / <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> / <meta name=\"seedselect-token\" content=\"{{ token }}\" /> / <title>SeedSel...",
+        "updatedAt": 1797781052356
+      },
+      "diff": {
+        "lineStart": 434,
+        "removedLines": 6,
+        "addedLines": 0,
+        "summary": "Line 434: removed 6 lines.",
+        "beforeFragment": "<p class=\"help\"> / Import replaces the previous file of that category. Use the / downloadable schema. Standard AGMARKNET price headers are accepted; / actual data is still user-...",
+        "afterFragment": ""
       }
     }
   ],
   "hotFiles": [
     {
+      "filePath": "templates/index.html",
+      "count": 12
+    },
+    {
+      "filePath": "app.py",
+      "count": 4
+    },
+    {
       "filePath": ".env",
       "count": 3
+    },
+    {
+      "filePath": "README.md",
+      "count": 2
     }
   ],
   "git": {
-    "available": false,
-    "branch": "",
-    "headSummary": "",
-    "statusSummary": "",
-    "changedFileCount": 0,
-    "statusLines": [],
-    "error": "fatal: not a git repository (or any of the parent directories): .git"
+    "available": true,
+    "branch": "main",
+    "headSummary": "2026-12-19 9ccfbbd first commit",
+    "statusSummary": "6 modifieds, 1 untracked",
+    "changedFileCount": 7,
+    "statusLines": [
+      "M README.md",
+      "M app.py",
+      "M graphify-out/WORKSPACE_MEMORY.md",
+      "M templates/index.html",
+      "M workspace.json",
+      "M workspacememory.md",
+      "?? SeedSelect_Trained_Artifacts_V3.zip"
+    ],
+    "error": ""
   },
   "github": {
-    "available": false,
-    "summary": "Could not determine the GitHub repository from origin remote: fatal: not a git repository (or any of the parent directories): .git"
+    "available": true,
+    "summary": "GitHub Repository: Praneeth3105/Seed-Select-Crop-Recommendation-System\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 9ccfbbd by Praneeth3105 on 2026-12-19\n  first commit\n\nURL: https://github.com/Praneeth3105/Seed-Select-Crop-Recommendation-System"
   },
   "graphify": {
     "reportAvailable": false,
