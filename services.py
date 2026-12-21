@@ -179,7 +179,7 @@ class SourceService:
                       'max_price_inr_per_quintal':r.get('max_price'),'modal_price_inr_per_quintal':r.get('modal_price')})
                 return {'status':'live' if out else 'no_records','rows':out[:100],'note':'Data.gov.in live response; check arrival date, units and commodity. Result limited to first 500 state records.'}
             except Exception:
-                return {'status':'unavailable','rows':[],'note':'Mandi API did not return usable data. Verify your key and resource, or import an official CSV.'}
+                return {'status':'unavailable','rows':[],'note':'Live market prices are unavailable. Check the API configuration or import an official market CSV.'}
         return self.cached(('mandi',state,crop,district or ''),600,fetch)
 
 IMPORTS={
@@ -248,4 +248,4 @@ def analytics(kind,state,crop,demo=False,district=None):
         s['value']=s.production_tonnes/s.area_ha.replace(0,np.nan)
         series=s.reset_index().rename(columns={'year':'period'})
         note='Aggregate production divided by cultivated area (tonnes/ha); not field outcome or risk.'
-    return {'rows':records(f.tail(100)), 'series':records(series),'status':'demo' if demo else 'user_imported','note':('SYNTHETIC DEMONSTRATION ONLY. ' if demo else 'User-imported records, not independently verified. ')+note}
+    return {'rows':records(f.tail(100)), 'series':records(series),'status':'demo' if demo else 'user_imported','note':('Simulated demonstration data. ' if demo else 'User-imported observations (source verification remains with the user). ')+note}

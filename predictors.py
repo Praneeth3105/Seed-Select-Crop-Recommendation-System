@@ -1,4 +1,6 @@
-import json, threading, warnings, io, os
+import json, threading, warnings, io, os, hashlib
+from urllib.parse import urlsplit
+import requests
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -22,6 +24,7 @@ class Predictor:
         self.crop_model=None;self.crop_origin=None;self.crop_stamp=None
         self.runners={};self.training_metrics=None
         self.ranges=None
+        self.cloud_hashes={}
     def metadata(self):
         p=MODELS/'model_metadata.json'
         if not p.exists():return {}
@@ -33,17 +36,67 @@ class Predictor:
             if m.get('binary_positive_class')!='Black soil':raise ValueError('Unexpected binary positive label')
             return m
         except Exception as e:raise ModelUnavailable('Invalid model_metadata.json: '+str(e)) from e
+    def cloud_config(self):
+        url=os.getenv('SOIL_CLOUD_URL','').strip().rstrip('/')
+        key=os.getenv('SOIL_CLOUD_API_KEY','').strip()
+        if not url:return None
+        parts=urlsplit(url)
+        if parts.scheme!='https' or not parts.hostname or parts.username or parts.password or parts.query or parts.fragment or parts.path:
+            raise ModelUnavailable('SOIL_CLOUD_URL must be an HTTPS service root (e.g. https://your-service.onrender.com).')
+        if len(key)<32:raise ModelUnavailable('Set the same SOIL_CLOUD_API_KEY secret in local .env and your cloud service.')
+        return url,key
+    def _cloud_predict(self,name,arr,path,config):
+        url,key=config
+        if arr.shape!=(1,224,224,3) or not np.isfinite(arr).all() or np.any(arr<0) or np.any(arr>255) or np.any(arr!=np.floor(arr)):
+            raise ModelUnavailable('Unexpected preprocessed RGB image format.')
+        stamp=(path.stat().st_mtime_ns,path.stat().st_size)
+        with self.lock:
+            cached=self.cloud_hashes.get(name)
+            if not cached or cached[0]!=stamp:
+                with path.open('rb') as f: digest=hashlib.file_digest(f,'sha256').hexdigest()
+                self.cloud_hashes[name]=(stamp,digest)
+            else:digest=cached[1]
+        try:
+            r=requests.post(url+'/predict/'+name,
+                data=np.asarray(arr,dtype=np.uint8,order='C').tobytes(),
+                headers={'Authorization':'Bearer '+key,'Content-Type':'application/octet-stream','X-SeedSelect-Model-SHA256':digest},
+                timeout=(10,150),allow_redirects=False)
+        except requests.RequestException as e:
+            raise ModelUnavailable('Cloud soil service unavailable. Check your connection and deployment status; a sleeping service may need time to start.') from e
+        if r.status_code==401 or r.status_code==403:raise ModelUnavailable('Cloud soil API key does not match. Check the local and cloud secrets.')
+        if r.status_code==409:raise ModelUnavailable('Cloud and local soil model versions differ. Deploy the same V3 artifacts.')
+        if r.status_code!=200:raise ModelUnavailable(f'Cloud soil service returned HTTP {r.status_code}. Check deployment logs and health.')
+        try:
+            data=r.json()
+            if data.get('model_sha256')!=digest:raise ValueError('Model hash mismatch')
+            values=np.asarray(data['probabilities'],dtype=float)
+            expected=7 if name=='soil_multiclass' else 1
+            if values.shape!=(expected,) or not np.isfinite(values).all() or np.any(values<0) or np.any(values>1.0001):
+                raise ValueError('Invalid probabilities')
+            return values
+        except (ValueError,TypeError,KeyError,AttributeError) as e:
+            raise ModelUnavailable('Cloud response failed model-version or probability validation.') from e
+
     def _tflite(self,name,arr):
         path=MODELS/(name+'.tflite')
         if not path.exists():raise ModelUnavailable('Missing '+path.name+'. Install your Colab artifact ZIP.')
+        config=self.cloud_config()
+        if config:return self._cloud_predict(name,arr,path,config)
         stamp=(path.stat().st_mtime_ns,path.stat().st_size)
         with self.lock:
             if name not in self.runners or self.runners[name][0]!=stamp:
                 try:
                     from ai_edge_litert.interpreter import Interpreter
-                except ImportError:
-                    try:from tensorflow.lite import Interpreter
-                    except ImportError:raise ModelUnavailable('Install requirements-soil.txt (LiteRT) before soil prediction.')
+                except ImportError as lite_error:
+                    if 'application control policy' in str(lite_error).lower():
+                        raise ModelUnavailable('Windows Application Control blocked LiteRT. Use an authorized runtime or cloud host.') from lite_error
+                    try:
+                        import tensorflow as tf
+                        Interpreter=tf.lite.Interpreter
+                    except (ImportError,AttributeError,OSError) as tf_error:
+                        if 'application control policy' in str(tf_error).lower():
+                            raise ModelUnavailable('Windows Application Control blocked the ML runtime. Use an authorized runtime or cloud host.') from tf_error
+                        raise ModelUnavailable('Soil runtime could not be imported. Test LiteRT in the project Python environment.') from lite_error
                 try:
                     runner=Interpreter(model_path=str(path),num_threads=2)
                     runner.allocate_tensors()
@@ -85,7 +138,7 @@ class Predictor:
         return {'soil':SOILS[k],'score':float(probs[k]),'probabilities':dict(zip(SOILS,map(float,probs))),
                 'black_score':binary,'binary_note':binary_note,'disagreement':disagreement,
                 'needs_review':float(probs[k])<.7 or disagreement,
-                'note':'Model score is not calibrated field certainty. Independent original-photo evaluation remains pending.'}
+                'note':'Photo-based soil classification. Confirm field properties with soil testing; evaluation scope is shown under Model health.'}
     def _train(self):
         source=DATA/'Crop Recommendation.csv'
         d=pd.read_csv(source)[FEATURES+['label']].copy()
@@ -102,7 +155,7 @@ class Predictor:
             model.fit(xtr,ytr);scores[name]=f1_score(yv,model.predict(xv),average='macro')
         selected=max(scores,key=scores.get);model=candidates[selected]
         self.training_metrics={'model':selected,'test_accuracy':accuracy_score(yt,model.predict(xt)),'test_rows':len(yt),'validation_macro_f1':scores[selected],
-                               'scope':'Locally recreated on original numeric CSV; no external field validation'}
+                               'scope':'Held-out crop dataset evaluation; field validation is separate'}
         self.ranges=xtr.agg(['min','max']).T
         STORAGE.mkdir(exist_ok=True)
         p=STORAGE/'crop_local.joblib'; tmp=p.with_suffix('.tmp');joblib.dump(model,tmp,compress=3);tmp.replace(p)
@@ -128,7 +181,7 @@ class Predictor:
                     if not meta:raise ValueError('Missing model metadata')
                     self.crop_model=self._load_model(export)
                     if list(self.crop_model.classes_)!=meta.get('crop_labels'):raise ValueError('Crop label mismatch')
-                    self.crop_origin='Your trusted Colab ExtraTrees export'
+                    self.crop_origin='Trained Colab crop model'
                     r=MODELS/'crop_training_feature_ranges.csv'
                     self.ranges=pd.read_csv(r,index_col=0) if r.exists() else None
                     return self.crop_model
@@ -142,7 +195,7 @@ class Predictor:
                 self.ranges=pd.read_csv(STORAGE/'crop_local_ranges.csv',index_col=0)
             except Exception:
                 self.crop_model=self._train()
-            self.crop_origin='Recreated locally from your original crop CSV (same stratified split/model selection)'
+            self.crop_origin='Locally trained crop dataset model'
             return self.crop_model
     def crop(self,row):
         numbers={}
@@ -168,7 +221,8 @@ class Predictor:
             from importlib.util import find_spec
             lite=bool(find_spec('ai_edge_litert') or find_spec('tensorflow'))
         except Exception:lite=False
-        return {'soil_files_present':installed,'soil_runtime_present':lite,'soil_ready_for_attempt':installed and lite,
+        cloud=bool(os.getenv('SOIL_CLOUD_URL','').strip() and os.getenv('SOIL_CLOUD_API_KEY','').strip())
+        return {'soil_files_present':installed,'soil_runtime_present':lite,'soil_ready_for_attempt':installed and (lite or cloud), 'soil_cloud_configured':cloud,
                 'binary_file_present':(MODELS/'soil_binary.tflite').exists(),
                 'crop_loaded':self.crop_model is not None,'crop_origin':self.crop_origin or 'Loads on first recommendation',
                 'crop_metrics':self.training_metrics}

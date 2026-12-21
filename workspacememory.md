@@ -1,6 +1,6 @@
 # Workspace Memory
 This file is maintained automatically by Code Janitor so Claude, Codex, Bob, and any other AI agent can reuse repo context without rescanning everything from scratch.
-Generated: 2026-12-20T15:57:35.401Z
+Generated: 2026-12-21T04:18:59.394Z
 Workspace: Seed Select Flask
 Workspace root: d:\Engineering Projects\Seed Select Crop Recomendation System\Seed Select Flask\Seed Select Flask
 Refresh reason: tracked-change
@@ -16,39 +16,96 @@ Structured manifest: workspace.json
 - Audience: any AI agent working in this repository can treat this file as the current handoff ledger.
 - Graphify report: not available yet
 - Graphify graph: not available yet
-- Last activity: 2026-12-20T15:57:32.880Z
+- Last activity: 2026-12-21T04:18:57.177Z
 ## Workspace Focus
-- Active file in focus: README.md
-- Hottest files right now: templates/index.html (12), app.py (4), .env (3), README.md (2)
-- Suggested starting points: README.md, templates/index.html, app.py, .env, .gitignore, .venv/Lib/site-packages/flask/sansio/README.md
+- Active file in focus: app.py
+- Hottest files right now: templates/index.html (12), app.py (8), requirements.txt (4), .env (3)
+- Suggested starting points: app.py, templates/index.html, requirements.txt, .env, README.md, .gitignore
 ## Current Workspace
-- Active file: README.md
-- Tracked files in snapshot: 7881
-- Top-level areas: .venv (7825), data (17), [root] (15), models (15), storage (5), static (2), templates (1), tests (1)
-- Primary file types: .py (5102), [no extension] (813), .pyi (357), .pyd (270), .lib (135), .mat (110), .a (109), .gz (97)
-- Key files: .gitignore, .venv/Lib/site-packages/flask/sansio/README.md, .venv/Lib/site-packages/sklearn/externals/array_api_compat/README.md, .venv/Lib/site-packages/sklearn/externals/array_api_extra/README.md, README.md
+- Active file: app.py
+- Tracked files in snapshot: 7889
+- Top-level areas: .venv (7825), [root] (17), data (17), models (15), cloud_server_template (6), storage (5), static (2), templates (1)
+- Primary file types: .py (5104), [no extension] (816), .pyi (357), .pyd (270), .lib (135), .mat (110), .a (109), .gz (97)
+- Key files: .gitignore, .venv/Lib/site-packages/flask/sansio/README.md, .venv/Lib/site-packages/sklearn/externals/array_api_compat/README.md, .venv/Lib/site-packages/sklearn/externals/array_api_extra/README.md, README.md, cloud_server_template/.gitignore, cloud_server_template/README.md
 ## Package Snapshot
 - Package metadata unavailable: package.json was not found.
 ## Current Stack
-- Logged change events: 21
-- Change mix: save (21)
-- Remembered file snapshots: 4
-- Working tree summary: 6 modifieds, 1 untracked
+- Logged change events: 29
+- Change mix: save (29)
+- Remembered file snapshots: 5
+- Working tree summary: 9 modifieds, 3 untrackeds
 ## Tracked Snapshots
+- app.py | 155 lines | 9799 chars | hash 03c11ddc2162
+  Last snapshot: 2026-12-21T04:18:57.177Z
+  Preview: "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /..."
+- requirements.txt | 10 lines | 169 chars | hash 79f30c01f863
+  Last snapshot: 2026-12-21T04:16:39.344Z
+  Preview: "Flask>=3.1,<4 / numpy>=1.26,<3 / pandas>=2.2,<4 / scikit-learn>=1.5,<2 / joblib>=1.4,<2 / Pillow>=10.4,<14 / opencv-python-headless>=4.10,<6 / requests>=2.32,<3 / python-dotenv>=1.0,<2"
 - README.md | 335 lines | 14812 chars | hash 0b6710a7ace1
   Last snapshot: 2026-12-20T15:57:32.880Z
   Preview: "# SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning f..."
 - templates/index.html | 154 lines | 15441 chars | hash e4f880b0c6f5
   Last snapshot: 2026-12-20T15:53:25.287Z
   Preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"> / <meta name="seedselect-token" content="{{ token }}"> / <title>SeedSelect · Cro..."
-- app.py | 302 lines | 10506 chars | hash bf106a52c3b7
-  Last snapshot: 2026-12-20T15:53:14.691Z
-  Preview: "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / from werkzeug.exceptions import HT..."
 - .env | 6 lines | 237 chars | hash cc743e7a9f10
   Last snapshot: 2026-12-19T17:36:51.563Z
   Preview: "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=kbqQRTP6Hq9RTQqwNpjCjPwPm8KCW7f9pKThLpmd / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a3..."
 
 ## Recent Changes
+### 2026-12-21T04:18:57.177Z | saved | app.py
+- Summary: Line 1: replaced 1105 lines with 154 lines.
+- Before: 1106 lines | 21,649 chars | hash f2dc0bc1e04a | preview: "import io / import os / import json / import csv / import secrets / import hmac / import logging / from datetime import date / from pathlib import Path / import pandas as pd / from flask import ( / Flask, / render_tem..."
+- After: 155 lines | 9,799 chars | hash 03c11ddc2162 | preview: "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /..."
+- Previous fragment: "import io / import os / import json / import csv / import secrets / import hmac / import logging / from datetime import date / from pathlib import Path / import pandas as pd / f..."
+- Current fragment: "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Resp..."
+
+### 2026-12-21T04:18:48.083Z | saved | app.py
+- Summary: Line 2: replaced 381 lines with 1102 lines.
+- Before: 385 lines | 8,341 chars | hash 0a161b7364d2 | preview: "import os / import hmac / import json / import hashlib / import threading / import logging / from pathlib import Path / import numpy as np / from flask import Flask, request, jsonify / from ai_edge_litert.interpreter..."
+- After: 1106 lines | 21,649 chars | hash f2dc0bc1e04a | preview: "import io / import os / import json / import csv / import secrets / import hmac / import logging / from datetime import date / from pathlib import Path / import pandas as pd / from flask import ( / Flask, / render_tem..."
+- Previous fragment: "os / import hmac / import json / import hashlib / import threading / import logging / from pathlib import Path / import numpy as np / from flask import Flask, request, jsonify /..."
+- Current fragment: "io / import os / import json / import csv / import secrets / import hmac / import logging / from datetime import date / from pathlib import Path / import pandas as pd / from fla..."
+
+### 2026-12-21T04:16:39.344Z | saved | requirements.txt
+- Summary: Line 1: replaced 4 lines with 10 lines.
+- Before: 4 lines | 63 chars | hash 3996f8eda4a8 | preview: "Flask==3.1.0 / gunicorn==23.0.0 / numpy>=1.26.4,<2.3 / ai-edge-litert"
+- After: 10 lines | 169 chars | hash 79f30c01f863 | preview: "Flask>=3.1,<4 / numpy>=1.26,<3 / pandas>=2.2,<4 / scikit-learn>=1.5,<2 / joblib>=1.4,<2 / Pillow>=10.4,<14 / opencv-python-headless>=4.10,<6 / requests>=2.32,<3 / python-dotenv>=1.0,<2"
+- Previous fragment: "==3.1.0 / gunicorn==23.0.0 / numpy>=1.26.4,<2.3 / ai-edge-litert"
+- Current fragment: ">=3.1,<4 / numpy>=1.26,<3 / pandas>=2.2,<4 / scikit-learn>=1.5,<2 / joblib>=1.4,<2 / Pillow>=10.4,<14 / opencv-python-headless>=4.10,<6 / requests>=2.32,<3 / python-dotenv>=1.0,<2"
+
+### 2026-12-21T04:15:15.208Z | saved | requirements.txt
+- Summary: Line 4: removed 1 line.
+- Before: 4 lines | 123 chars | hash 891ad70197ec | preview: "Flask==3.1.0 / gunicorn==23.0.0 / numpy>=1.26.4,<2.3 / ai-edge-litertpython -c "import secrets; print(secrets.token_urlsafe(48))""
+- After: 4 lines | 63 chars | hash 3996f8eda4a8 | preview: "Flask==3.1.0 / gunicorn==23.0.0 / numpy>=1.26.4,<2.3 / ai-edge-litert"
+- Previous fragment: "python -c "import secrets; print(secrets.token_urlsafe(48))""
+
+### 2026-12-21T04:15:13.239Z | saved | requirements.txt
+- Summary: Line 4: inserted 1 line.
+- Before: 4 lines | 63 chars | hash 3996f8eda4a8 | preview: "Flask==3.1.0 / gunicorn==23.0.0 / numpy>=1.26.4,<2.3 / ai-edge-litert"
+- After: 4 lines | 123 chars | hash 891ad70197ec | preview: "Flask==3.1.0 / gunicorn==23.0.0 / numpy>=1.26.4,<2.3 / ai-edge-litertpython -c "import secrets; print(secrets.token_urlsafe(48))""
+- Current fragment: "python -c "import secrets; print(secrets.token_urlsafe(48))""
+
+### 2026-12-21T04:15:06.724Z | saved | requirements.txt
+- Summary: Line 1: replaced 10 lines with 4 lines.
+- Before: 10 lines | 169 chars | hash 79f30c01f863 | preview: "Flask>=3.1,<4 / numpy>=1.26,<3 / pandas>=2.2,<4 / scikit-learn>=1.5,<2 / joblib>=1.4,<2 / Pillow>=10.4,<14 / opencv-python-headless>=4.10,<6 / requests>=2.32,<3 / python-dotenv>=1.0,<2"
+- After: 4 lines | 63 chars | hash 3996f8eda4a8 | preview: "Flask==3.1.0 / gunicorn==23.0.0 / numpy>=1.26.4,<2.3 / ai-edge-litert"
+- Previous fragment: ">=3.1,<4 / numpy>=1.26,<3 / pandas>=2.2,<4 / scikit-learn>=1.5,<2 / joblib>=1.4,<2 / Pillow>=10.4,<14 / opencv-python-headless>=4.10,<6 / requests>=2.32,<3 / python-dotenv>=1.0,<2"
+- Current fragment: "==3.1.0 / gunicorn==23.0.0 / numpy>=1.26.4,<2.3 / ai-edge-litert"
+
+### 2026-12-21T04:14:50.394Z | saved | app.py
+- Summary: Line 2: replaced 1102 lines with 381 lines.
+- Before: 1106 lines | 21,649 chars | hash f2dc0bc1e04a | preview: "import io / import os / import json / import csv / import secrets / import hmac / import logging / from datetime import date / from pathlib import Path / import pandas as pd / from flask import ( / Flask, / render_tem..."
+- After: 385 lines | 8,341 chars | hash 0a161b7364d2 | preview: "import os / import hmac / import json / import hashlib / import threading / import logging / from pathlib import Path / import numpy as np / from flask import Flask, request, jsonify / from ai_edge_litert.interpreter..."
+- Previous fragment: "io / import os / import json / import csv / import secrets / import hmac / import logging / from datetime import date / from pathlib import Path / import pandas as pd / from fla..."
+- Current fragment: "os / import hmac / import json / import hashlib / import threading / import logging / from pathlib import Path / import numpy as np / from flask import Flask, request, jsonify /..."
+
+### 2026-12-21T04:09:37.874Z | saved | app.py
+- Summary: Line 1: replaced 154 lines with 1105 lines.
+- Before: 155 lines | 9,799 chars | hash 03c11ddc2162 | preview: "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /..."
+- After: 1106 lines | 21,649 chars | hash f2dc0bc1e04a | preview: "import io / import os / import json / import csv / import secrets / import hmac / import logging / from datetime import date / from pathlib import Path / import pandas as pd / from flask import ( / Flask, / render_tem..."
+- Previous fragment: "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Resp..."
+- Current fragment: "import io / import os / import json / import csv / import secrets / import hmac / import logging / from datetime import date / from pathlib import Path / import pandas as pd / f..."
+
 ### 2026-12-20T15:57:32.880Z | saved | README.md
 - Summary: Line 335: removed 6 lines.
 - Before: 340 lines | 14,908 chars | hash 7619637b5d31 | preview: "# SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning f..."
@@ -93,71 +150,30 @@ Structured manifest: workspace.json
 - Previous fragment: "io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response /..."
 - Current fragment: "os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / f..."
 
-### 2026-12-20T15:52:15.636Z | saved | templates/index.html
-- Summary: Line 1: replaced 153 lines with 301 lines.
-- Before: 154 lines | 15,441 chars | hash e4f880b0c6f5 | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"> / <meta name="seedselect-token" content="{{ token }}"> / <title>SeedSelect · Cro..."
-- After: 302 lines | 10,506 chars | hash bf106a52c3b7 | preview: "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv / from werkzeug.exceptions import HT..."
-- Previous fragment: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"> / <meta name="seedselect-token" content=..."
-- Current fragment: "import os / import secrets / from datetime import date / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dot..."
-
-### 2026-12-20T15:52:08.478Z | saved | templates/index.html
-- Summary: Line 25: replaced 124 lines with 124 lines.
-- Before: 154 lines | 16,714 chars | hash b3e4b772a870 | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"> / <meta name="seedselect-token" content="{{ token }}"> / <title>SeedSelect · Cro..."
-- After: 154 lines | 15,441 chars | hash e4f880b0c6f5 | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"> / <meta name="seedselect-token" content="{{ token }}"> / <title>SeedSelect · Cro..."
-- Previous fragment: "Use a soil photograph and measured land conditions, then compare source-backed seed variety candidates for your region and season.</p></div> / <div class="columns"> / <div class..."
-- Current fragment: "Classify your soil, enter field conditions and find suitable crop and seed varieties.</p></div> / <div class="columns"> / <div class="panel"> / <h3>Field details</h3> / <form id..."
-
-### 2026-12-20T15:44:00.193Z | saved | templates/index.html
-- Summary: Line 150: inserted 1 line.
-- Before: 154 lines | 16,713 chars | hash 8b6fd2725c1c | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"> / <meta name="seedselect-token" content="{{ token }}"> / <title>SeedSelect · Cro..."
-- After: 154 lines | 16,714 chars | hash b3e4b772a870 | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"> / <meta name="seedselect-token" content="{{ token }}"> / <title>SeedSelect · Cro..."
-
-### 2026-12-20T15:43:32.027Z | saved | templates/index.html
-- Summary: Line 3: replaced 706 lines with 151 lines.
-- Before: 709 lines | 26,397 chars | hash 9a64601ec2b6 | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8" /> / <meta name="viewport" content="width=device-width, initial-scale=1" /> / <meta name="seedselect-token" content="{{ token }}" /> / <title>SeedSel..."
-- After: 154 lines | 16,713 chars | hash 8b6fd2725c1c | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"> / <meta name="seedselect-token" content="{{ token }}"> / <title>SeedSelect · Cro..."
-- Previous fragment: "<head> / <meta charset="utf-8" /> / <meta name="viewport" content="width=device-width, initial-scale=1" /> / <meta name="seedselect-token" content="{{ token }}" /> / <title>Seed..."
-- Current fragment: "<head> / <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"> / <meta name="seedselect-token" content="{{ token }}"> / <title>SeedSelect ·..."
-
-### 2026-12-20T15:43:08.807Z | saved | templates/index.html
-
-### 2026-12-20T15:41:51.315Z | saved | app.py
-- Summary: Line 44: replaced 5 lines with 9 lines.
-- Before: 155 lines | 9,779 chars | hash 1ac25c6ddb80 | preview: "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /..."
-- After: 159 lines | 9,705 chars | hash adb9e93dc396 | preview: "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /..."
-- Previous fragment: "unexpected(e): / from werkzeug.exceptions import HTTPException / if isinstance(e,HTTPException):return e / app.logger.error('Request failed: %s',type(e).__name__) / return jsoni..."
-- Current fragment: "handle_error(e): / import traceback / traceback.print_exc() / return jsonify({ / "error": str(e), / "error_type": type(e).__name__, / "traceback": traceback.format_exc() / }),"
-
-### 2026-12-20T15:39:38.515Z | saved | templates/index.html
-- Summary: Line 434: inserted 6 lines.
-- Before: 703 lines | 26,014 chars | hash 08a75e409e88 | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8" /> / <meta name="viewport" content="width=device-width, initial-scale=1" /> / <meta name="seedselect-token" content="{{ token }}" /> / <title>SeedSel..."
-- After: 708 lines | 26,287 chars | hash c204898dabac | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8" /> / <meta name="viewport" content="width=device-width, initial-scale=1" /> / <meta name="seedselect-token" content="{{ token }}" /> / <title>SeedSel..."
-- Current fragment: "<p class="help"> / Import replaces the previous file of that category. Use the / downloadable schema. Standard AGMARKNET price headers are accepted; / actual data is still user-..."
-
-### 2026-12-20T15:37:32.356Z | saved | templates/index.html
-- Summary: Line 434: removed 6 lines.
-- Before: 708 lines | 26,287 chars | hash c204898dabac | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8" /> / <meta name="viewport" content="width=device-width, initial-scale=1" /> / <meta name="seedselect-token" content="{{ token }}" /> / <title>SeedSel..."
-- After: 703 lines | 26,014 chars | hash 08a75e409e88 | preview: "<!doctype html> / <html lang="en"> / <head> / <meta charset="utf-8" /> / <meta name="viewport" content="width=device-width, initial-scale=1" /> / <meta name="seedselect-token" content="{{ token }}" /> / <title>SeedSel..."
-- Previous fragment: "<p class="help"> / Import replaces the previous file of that category. Use the / downloadable schema. Standard AGMARKNET price headers are accepted; / actual data is still user-..."
-
 
 ## Hot Files
 - templates/index.html (12 tracked changes)
-- app.py (4 tracked changes)
+- app.py (8 tracked changes)
+- requirements.txt (4 tracked changes)
 - .env (3 tracked changes)
 - README.md (2 tracked changes)
 
 ## Git Snapshot
 - Branch: main
-- HEAD: 2026-12-19 9ccfbbd first commit
-- Working tree summary: 6 modifieds, 1 untracked
-- M README.md
+- HEAD: 2026-12-21 2301fb4 Initial project commit
+- Working tree summary: 9 modifieds, 3 untrackeds
 - M app.py
 - M graphify-out/WORKSPACE_MEMORY.md
+- M predictors.py
+- M services.py
+- M static/app.js
+- M static/styles.css
 - M templates/index.html
 - M workspace.json
 - M workspacememory.md
-- ?? SeedSelect_Trained_Artifacts_V3.zip
+- ?? PATCH_README.txt
+- ?? cloud_server_template/
+- ?? prepare_cloud.py
 
 ## GitHub Snapshot
 GitHub Repository: Praneeth3105/Seed-Select-Crop-Recommendation-System
@@ -165,8 +181,8 @@ Visibility: public | Default branch: main
 Stars: 0 | Forks: 0 | Open issues: 0
 
 Latest commit on main:
-- 9ccfbbd by Praneeth3105 on 2026-12-19
-  first commit
+- 2301fb4 by Praneeth3105 on 2026-12-20
+  Initial project commit
 
 URL: https://github.com/Praneeth3105/Seed-Select-Crop-Recommendation-System
 

@@ -97,25 +97,25 @@ $('recommendForm').addEventListener('submit',async e=>{
   e.preventDefault();await busy($('recommendBtn'),'Generating…',async()=>{
     const f=readForm(e.target), features={};
     if($('numericEnabled').checked)for(const key of ['N','P','K','temperature','humidity','ph','rainfall'])features[key]=f[key];
-    message('cropResult','Computing recommendations…','empty');message('varietyResult','Checking source-backed seed matches…','empty');message('experienceResult','Checking prior records…','empty');
+    message('cropResult','Computing recommendations…','empty');message('varietyResult','Matching seed varieties for your location…','empty');message('experienceResult','Checking prior records…','empty');
     try{
       const d=await api('/api/recommend',{state:f.state,season:f.season,soil:f.soil,soil_source:soilSource,farmer_id:f.farmer_id,features,use_experience:$('experienceEnabled').checked});
       const cr=$('cropResult');reset(cr);
-      if(d.numeric_predictions.length){bars(cr,d.numeric_predictions.map(p=>({label:p.crop,score:p.score})));textP(cr,d.numeric_model);textP(cr,'Model scores are not calibrated field-suitability probabilities.');}
-      else textP(cr,'Numeric prediction disabled. Candidates below use regional reference matching only.');
+      if(d.numeric_predictions.length){bars(cr,d.numeric_predictions.map(p=>({label:p.crop,score:p.score})));textP(cr,d.numeric_model);textP(cr,'Model scores rank crop candidates; confirm field suitability locally.');}
+      else textP(cr,'Numeric prediction is off. Showing region and season matches.');
       d.warnings.forEach(w=>textP(cr,w,'notice'));
       const vr=$('varietyResult');reset(vr);
       textP(vr,d.soil+' · '+d.state+' · '+d.season);
       textP(vr,d.coverage_note,'notice');
-      if(d.experience_ranking)textP(vr,'Ranking: public reference tier first, then prior history/feedback preference when at least two observations exist, then numeric crop score.');
+      if(d.experience_ranking)textP(vr,'Ranking combines regional guidance, recorded farmer experience (when available), and crop model scores.');
       for(const item of d.varieties){
         const c=make('div',undefined,'variety');c.append(make('strong',item.crop_variety+' · '+item.crop));
-        c.append(make('p',item.data_status==='source_backed_region_soil_inferred'?'Public regional reference; field suitability inferred':'Inherited curated reference; manual verification needed','tag neutral'));
+        c.append(make('p',item.data_status==='source_backed_region_soil_inferred'?'Regional advisory':'Curated guidance · local review','tag neutral'));
         if(item.crop_model_score!=null)textP(c,'Numeric crop model score: '+pct(item.crop_model_score));
-        textP(c,item.recommendation_basis);textP(c,item.validation_note);
+        const details=make('details',undefined,'source-details');details.append(make('summary','Recommendation basis & source'));textP(details,item.recommendation_basis);textP(details,item.validation_note);
         if(item.past_experience)textP(c,'Your prior records: '+item.past_experience.number_of_seasons+' seasons; median yield '+fmt(item.past_experience.median_yield_kg_ha)+' kg/ha.');
         if(item.prior_feedback)textP(c,'Prior adopted feedback: '+item.prior_feedback.feedback_count+' ratings, mean '+fmt(item.prior_feedback.mean_rating)+'/5.');
-        if(item.source_url&&/^https?:\/\//i.test(item.source_url)){const a=make('a','View reference ↗');a.href=item.source_url;a.target='_blank';a.rel='noopener noreferrer';c.append(a);}vr.append(c);
+        if(item.source_url&&/^https?:\/\//i.test(item.source_url)){const a=make('a','View source ↗');a.href=item.source_url;a.target='_blank';a.rel='noopener noreferrer';details.append(a);}c.append(details);vr.append(c);
       }
       const ex=$('experienceResult');reset(ex);
       if(d.experience.length)table(ex,d.experience,[['crop','Crop'],['number_of_seasons','Past seasons'],['median_yield_kg_ha','Median kg/ha'],['past_failure_fraction','Past failure fraction',pct]]);
@@ -164,7 +164,7 @@ $('marketForm').addEventListener('submit',async e=>{
     message('marketChart','Loading data…','empty');message('marketRecords','Loading data…','empty');$('marketTag').textContent='Updating';
     try{
       const f=readForm(e.target);const d=await api('/api/analytics',{...f,demo:$('demoToggle').checked});message('marketMessage',d.note,d.status==='demo'?'notice':'result');
-      $('marketTag').textContent=d.status==='demo'?'Synthetic demo':d.status==='user_imported'?'User-imported records':'Unavailable';$('marketTag').className='tag '+(d.status==='demo'?'warn':'neutral');
+      $('marketTag').textContent=d.status==='demo'?'Simulated demo':d.status==='user_imported'?'User-imported records':'Unavailable';$('marketTag').className='tag '+(d.status==='demo'?'warn':'neutral');
       const c=$('marketChart');reset(c);
       let keys=[{key:'value',label:f.kind==='market'?'Median modal price':f.kind==='production'?'Yield':'Buyer demand'}], unit=f.kind==='market'?'INR/quintal':f.kind==='production'?'tonnes/ha':'kg';
       if(f.kind==='demand')keys.push({key:'market_arrivals_kg',label:'Market arrivals'},{key:'quantity_sold_kg',label:'Sold'});
@@ -204,15 +204,15 @@ for(const [id,kind] of [['downloadHistory','history'],['downloadFeedback','feedb
 async function loadStatus(){
   try{
     const d=await api('/api/status',null,'GET');const banner=$('modelBanner');
-    banner.textContent=d.soil_ready_for_attempt?'Soil model files and LiteRT runtime detected. Upload an image to verify inference.':'Soil model not ready. Install your Colab artifacts and LiteRT; manual soil selection and other features are available.';
+    banner.textContent=d.soil_cloud_configured?(d.soil_files_present?'Cloud soil inference configured. Uploaded soil photos are preprocessed locally and pixels are sent to your HTTPS service.':'Cloud configured. Install the matching soil model artifacts locally.'):d.soil_ready_for_attempt?'Soil model files and runtime package detected. Upload a soil photo to classify.':'Soil model not ready. Install your Colab artifacts and LiteRT; manual soil selection and other features are available.';
     banner.className='banner'+(d.soil_ready_for_attempt?'':' caution');
     const md=$('modelDetails');reset(md,'status-list');
-    const rows=[['Multi-class soil model',d.soil_files_present?'Files detected':'Artifact required'],['LiteRT / TensorFlow',d.soil_runtime_present?'Runtime available':'Install requirements-soil.txt'],['Binary soil model',d.binary_file_present?'File detected':'Artifact required'],['Crop ML model',d.crop_origin],['Market API key',d.market_key_configured?'Configured (availability not verified)':'Not configured'],['Farmer records',d.real_history_records+' harvests · '+d.real_feedback_records+' feedback']];
+    const rows=[['Multi-class soil model',d.soil_files_present?'Files detected':'Artifact required'],['Soil inference',d.soil_cloud_configured?'Cloud API configured':d.soil_runtime_present?'Local package detected':'Install requirements-soil.txt'],['Binary soil model',d.binary_file_present?'File detected':'Artifact required'],['Crop ML model',d.crop_origin],['Market API key',d.market_key_configured?'Configured (availability not verified)':'Not configured'],['Farmer records',d.real_history_records+' harvests · '+d.real_feedback_records+' feedback']];
     for(const [name,value] of rows){const c=make('div',undefined,'status-item');c.append(make('span',name),make('strong',value));md.append(c);}
     const met=$('metricsTable');reset(met);
     if(d.imported_metrics.length)table(met,d.imported_metrics,[['model','Model'],['test_rows','Test rows'],['accuracy','Test accuracy',pct],['macro_f1','Macro F1',pct],['evaluation_protocol','Protocol']]);
-    else {textP(met,'Prior notebook report — model binaries are not installed. These scores are reference only.','notice');table(met,d.prior_notebook_metrics,[['model','Model'],['test_rows','Test rows'],['accuracy','Test accuracy',pct],['macro_f1','Macro F1',pct],['evaluation_protocol','Protocol']]);}
-    if(d.crop_metrics)textP(met,'Locally recreated '+d.crop_metrics.model+': '+pct(d.crop_metrics.test_accuracy)+' on '+d.crop_metrics.test_rows+' test rows. '+d.crop_metrics.scope);
+    else {textP(met,'Prior notebook evaluation — current model metrics are not installed.','notice');table(met,d.prior_notebook_metrics,[['model','Model'],['test_rows','Test rows'],['accuracy','Test accuracy',pct],['macro_f1','Macro F1',pct],['evaluation_protocol','Protocol']]);}
+    if(d.crop_metrics)textP(met,'Locally trained '+d.crop_metrics.model+': '+pct(d.crop_metrics.test_accuracy)+' on '+d.crop_metrics.test_rows+' test rows. '+d.crop_metrics.scope);
   }catch(err){message('modelBanner','Server status unavailable. '+err.message,'banner caution');}
 }
 $('refreshStatus').addEventListener('click',loadStatus);loadStatus();
