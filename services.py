@@ -156,31 +156,10 @@ class SourceService:
                     'risk_note':'Weather anomalies are warning indicators, not a trained crop-failure probability. No anomaly does not establish safety.'}
         return self.cached(('weather',round(lat,4),round(lon,4)),900,fetch)
     def mandi(self,state,crop,district=None):
-        key=os.getenv('DATA_GOV_IN_API_KEY','').strip()
-        resource=os.getenv('MARKET_RESOURCE_ID','9ef84268-d588-465a-a308-a864a43d0070')
-        import re
-        if not key:return {'status':'not_configured','rows':[],'note':'Add your own DATA_GOV_IN_API_KEY to .env and restart, or import an official CSV.'}
-        if not re.fullmatch(r'[0-9a-fA-F-]{36}',resource):return {'status':'unavailable','rows':[],'note':'Invalid configured resource ID.'}
-        def fetch():
-            try:
-                params={'api-key':key,'format':'json','limit':500,'filters[state]':state}
-                if district:params['filters[district]']=district
-                response=requests.get('https://api.data.gov.in/resource/'+resource,params=params,timeout=(6,15))
-                response.raise_for_status()
-                raw=response.json().get('records',[])
-                out=[]
-                for row in raw:
-                    r={str(k).casefold():v for k,v in row.items()}
-                    commodity=str(r.get('commodity',''))
-                    if crop and normalise_crop(commodity)!=normalise_crop(crop):continue
-                    if district and str(r.get('district','')).casefold()!=district.casefold():continue
-                    out.append({'state':r.get('state'),'district':r.get('district'),'market':r.get('market'),'crop':commodity,
-                      'variety':r.get('variety'),'date':r.get('arrival_date'),'min_price_inr_per_quintal':r.get('min_price'),
-                      'max_price_inr_per_quintal':r.get('max_price'),'modal_price_inr_per_quintal':r.get('modal_price')})
-                return {'status':'live' if out else 'no_records','rows':out[:100],'note':'Data.gov.in live response; check arrival date, units and commodity. Result limited to first 500 state records.'}
-            except Exception:
-                return {'status':'unavailable','rows':[],'note':'Live market prices are unavailable. Check the API configuration or import an official market CSV.'}
-        return self.cached(('mandi',state,crop,district or ''),600,fetch)
+        # Keep the existing service method compatible with the new real-data backend.
+        from agri_live import live_market
+        return live_market(state,crop,district or '')
+
 
 IMPORTS={
     'market':('Market Price REAL TEMPLATE.csv','Market Price History DEMO.csv',['state','district','market','crop','date','modal_price_inr_per_quintal','source']),
@@ -192,7 +171,11 @@ def import_records(kind,content):
     if not content:raise ValueError('Choose a CSV file.')
     if not len(content)<=8_000_000:raise ValueError('CSV must be less than 8 MB.')
     frame=pd.read_csv(io.BytesIO(content),encoding='utf-8-sig')
-    frame.columns=[str(x).strip() for x in frame.columns]
+    # frame.columns=[str(x).strip().lower() for x in frame.columns]
+    frame.columns = [
+    str(x).strip().lower().replace("_x0020_", "_")
+    for x in frame.columns
+]
     # Standard AGMARKNET column aliases.
     if kind=='market':
         aliases={'state':'state','district':'district','market':'market','commodity':'crop','variety':'variety',
@@ -200,6 +183,32 @@ def import_records(kind,content):
         frame=frame.rename(columns={c:aliases.get(c.lower(),c) for c in frame.columns})
         if 'source' not in frame:frame['source']='User-imported price CSV (source not independently verified)'
     needed=IMPORTS[kind][2]
+    
+    if kind == "production":
+        aliases = {
+            "state_name": "state",
+            "district_name": "district",
+            "crop_year": "year",
+            "area": "area_ha",
+            "production": "production_tonnes",
+        }
+
+        frame = frame.rename(
+            columns={
+                c: aliases.get(
+                    c.strip().lower(),
+                    c.strip().lower()
+                )
+                for c in frame.columns
+            }
+        )
+
+        if "source" not in frame:
+            frame["source"] = (
+                "User-imported production CSV "
+                "(origin not independently verified)"
+            )
+
     if not set(needed)<=set(frame):raise ValueError('CSV missing columns: '+', '.join(sorted(set(needed)-set(frame))))
     if frame.empty or len(frame)>100000:raise ValueError('CSV must contain 1–100,000 records.')
     if 'data_status' in frame and frame.data_status.astype(str).str.contains('synthetic|demo|manual_review',case=False,regex=True).any():
@@ -221,19 +230,30 @@ def import_records(kind,content):
     if kind=='production':
         if (frame.area_ha<=0).any() or (frame.year%1!=0).any():raise ValueError('Area must be positive and year must be an integer.')
         frame['yield_tonnes_per_ha']=frame.production_tonnes/frame.area_ha
+    # Remove duplicate observations even if source labels differ.
+    identity={
+        'market':['state','district','market','crop','variety','grade','date','modal_price_inr_per_quintal','min_price_inr_per_quintal','max_price_inr_per_quintal'],
+        'demand':['state','city','crop','month','buyer_requested_kg','market_arrivals_kg','quantity_sold_kg'],
+        'production':['state','district','year','season','crop','area_ha','production_tonnes']
+    }[kind]
+    frame=frame.drop_duplicates(subset=[c for c in identity if c in frame.columns])
+    if kind=='production':
+        category=['state','district','year','season','crop']
+        if frame.duplicated(subset=category).any():
+            raise ValueError('Conflicting production totals for the same district, crop, season and year. Resolve the conflicting observations before import.')
     frame['data_status']='user_imported_observations_unverified'
     p=STORAGE/(kind+'_import.csv');tmp=p.with_suffix('.tmp');frame.to_csv(tmp,index=False);tmp.replace(p)
     return len(frame)
 def analytics(kind,state,crop,demo=False,district=None):
     if kind not in IMPORTS:raise ValueError('Unknown category.')
     filename=DATA/IMPORTS[kind][1] if demo else STORAGE/(kind+'_import.csv')
-    if not filename.exists():return {'rows':[],'series':[],'status':'not_available','note':'No observed CSV imported. Import a real file, or explicitly switch on synthetic demonstration data.'}
-    frame=pd.read_csv(filename)
-    if state:frame=frame[frame.state.astype(str).str.casefold()==state.casefold()]
+    if not filename.exists():return {'rows':[],'series':[],'status':'not_available','note':'No observed CSV imported. Import an actual dataset for this analysis.'}
+    frame=pd.read_csv(filename).drop_duplicates()
+    if state:frame=frame[frame.state.astype(str).str.strip().str.casefold()==state.strip().casefold()]
     if crop:frame=frame[frame.crop.map(normalise_crop)==normalise_crop(crop)]
     if district:
         col='district' if 'district' in frame else 'city'
-        if col in frame:frame=frame[frame[col].astype(str).str.casefold()==district.casefold()]
+        if col in frame:frame=frame[frame[col].astype(str).str.strip().str.casefold()==district.strip().casefold()]
     f=frame.copy()
     if 'district' not in f and 'city' in f:f['district']=f.city
     if f.empty:return {'rows':[],'series':[],'status':'demo' if demo else 'user_imported','note':'No records match this state/crop.'}
@@ -244,6 +264,13 @@ def analytics(kind,state,crop,demo=False,district=None):
         series=f.groupby('month')[['buyer_requested_kg','market_arrivals_kg','quantity_sold_kg']].sum().sort_index().tail(36).reset_index().rename(columns={'month':'period','buyer_requested_kg':'value'})
         note='Buyer requested quantity, supply and sold quantity are separate. Sum monthly records in kg.'
     else:
+        # If a dataset includes a Whole Year total and seasonal entries for the same
+        # district/crop/year, use the total once instead of adding it to its components.
+        season=f.season.astype(str).str.strip().str.casefold()
+        annual=season.isin(['whole year','annual','all seasons','total'])
+        group=['state','district','crop','year']
+        has_annual=annual.groupby([f[c] for c in group]).transform('any')
+        f=f[annual | ~has_annual].copy()
         s=f.groupby('year')[['production_tonnes','area_ha']].sum().sort_index().tail(36)
         s['value']=s.production_tonnes/s.area_ha.replace(0,np.nan)
         series=s.reset_index().rename(columns={'year':'period'})

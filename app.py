@@ -8,6 +8,7 @@ from predictors import Predictor, ModelUnavailable, SOILS, FEATURES, BASE, DATA,
 from services import Store, SourceService, records, number, text, literal_season, literal_soil, import_records, analytics, IMPORTS
 from seedselect_runtime import variety_candidates, normalise_crop
 from install_models import install
+from agri_live import live_market, real_analytics
 
 load_dotenv(BASE/'.env')
 app=Flask(__name__)
@@ -106,12 +107,45 @@ def recommend():
 @app.post('/api/weather')
 def weather():
     d=payload();return jsonify(sources.weather(d.get('latitude'),d.get('longitude')))
-@app.post('/api/market')
+@app.post("/api/market")
 def market():
-    d=payload();return jsonify(sources.mandi(state_value(d.get('state')),text(d.get('crop'),'crop',60,False),text(d.get('district'),'district',100,False)))
-@app.post('/api/analytics')
+    d = payload()
+
+    state = state_value(d.get("state"))
+    crop = text(
+        d.get("crop"), "crop", 60, False
+    )
+    district = text(
+        d.get("district"), "district", 100, False
+    )
+
+    return jsonify(
+        live_market(state, crop, district)
+    )
+
+
+@app.post("/api/analytics")
 def trend():
-    d=payload();return jsonify(analytics(d.get('kind'),state_value(d.get('state')),text(d.get('crop'),'crop',60),demo=d.get('demo') is True,district=text(d.get('district'),'district',100,False)))
+    d = payload()
+
+    state = state_value(d.get("state"))
+    crop = text(
+        d.get("crop"), "crop", 60
+    )
+    district = text(
+        d.get("district"), "district", 100, False
+    )
+
+    result = real_analytics(
+        kind=d.get("kind"),
+        state=state,
+        crop=crop,
+        district=district,
+        demo=d.get("demo") is True,
+    )
+
+    return jsonify(result)
+
 @app.post('/api/import')
 def imported():
     f=request.files.get('file');kind=request.form.get('kind')
