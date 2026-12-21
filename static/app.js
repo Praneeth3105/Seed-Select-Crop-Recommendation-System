@@ -44,6 +44,7 @@ async function api(url, body, method = "POST") {
     }
   }
   const res = await fetch(url, options);
+  if (res.status === 401) { location.href = "/login"; throw Error("Please sign in again."); }
   let d;
   try {
     d = await res.json();
@@ -670,7 +671,7 @@ $("liveMandi").addEventListener("click", async () => {
   );
 });
 
-$("importForm").addEventListener("submit", async (e) => {
+if ($("importForm")) $("importForm").addEventListener("submit", async (e) => {
   e.preventDefault();
   const btn = e.target.querySelector("button[type=submit]");
   await busy(btn, "Importing…", async () => {
@@ -686,6 +687,7 @@ $("importForm").addEventListener("submit", async (e) => {
       if ($("demoToggle")) $("demoToggle").checked = false;
       $("marketKind").value = fd.get("kind");
       $("schemaLink").href = "/api/template/" + fd.get("kind");
+      $("marketForm").requestSubmit();
     } catch (err) {
       message("importMsg", err.message, "error");
     }
@@ -703,7 +705,8 @@ for (const [id, endpoint, msg] of [
         const d = readForm(e.target);
         d.consent = e.target.elements.consent.checked;
         await api(endpoint, d);
-        message(msg, "Saved locally.", "success");
+        message(msg, "Saved to your MongoDB account.", "success");
+        $("recordForm").requestSubmit();
         $("recordForm").elements.farmer_id.value = d.farmer_id;
         loadStatus();
       } catch (err) {
@@ -717,7 +720,7 @@ $("recordForm").addEventListener("submit", async (e) => {
   const id = readForm(e.target).farmer_id;
   try {
     const d = await api(
-      "/api/records?farmer_id=" + encodeURIComponent(id),
+      "/api/records",
       null,
       "GET",
     );
@@ -755,7 +758,7 @@ for (const [id, kind] of [
       return;
     }
     location.href =
-      "/api/export/" + kind + "?farmer_id=" + encodeURIComponent(farmer);
+      "/api/export/" + kind;
   });
 }
 async function loadStatus() {
@@ -853,5 +856,16 @@ async function loadStatus() {
     );
   }
 }
+$("profileForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const btn = e.target.querySelector("button[type=submit]");
+  await busy(btn, "Saving…", async () => {
+    try {
+      const d = await api("/api/profile", readForm(e.target));
+      $("experienceLabel").textContent = d.experience_label;
+      message("profileMsg", "Experience saved to your account.", "success");
+    } catch (err) { message("profileMsg", err.message, "error"); }
+  });
+});
 $("refreshStatus").addEventListener("click", loadStatus);
 loadStatus();

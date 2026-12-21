@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T12:56:05.116Z",
-  "generatedAtEpochMs": 1797857765116,
+  "generatedAt": "2026-12-21T16:44:11.243Z",
+  "generatedAtEpochMs": 1797871451243,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -14,7 +14,7 @@
   "workspace": {
     "name": "Seed Select Flask",
     "root": "d:\\Engineering Projects\\Seed Select Crop Recomendation System\\Seed Select Flask\\Seed Select Flask",
-    "activeFile": "fix_market_csv.py",
+    "activeFile": ".env",
     "refreshReason": "tracked-change",
     "outputFiles": {
       "markdown": "graphify-out/WORKSPACE_MEMORY.md",
@@ -22,25 +22,25 @@
       "structuredManifest": "workspace.json"
     },
     "suggestedStartingPoints": [
-      "fix_market_csv.py",
+      ".env",
       "app.py",
+      ".env.example",
       "static/app.js",
       "services.py",
       "agri_live.py",
-      "requirements.txt",
-      ".env",
+      "fix_market_csv.py",
+      "apply_mongodb_update.py",
       ".gitignore",
+      ".seedselect-backup-20261221-215050-049320/.gitignore",
       ".venv/Lib/site-packages/flask/sansio/README.md",
-      ".venv/Lib/site-packages/sklearn/externals/array_api_compat/README.md",
-      ".venv/Lib/site-packages/sklearn/externals/array_api_extra/README.md",
-      "README.md"
+      ".venv/Lib/site-packages/sklearn/externals/array_api_compat/README.md"
     ],
     "stats": {
-      "totalFiles": 15172,
+      "totalFiles": 15601,
       "topLevelAreas": [
         {
           "name": ".venv",
-          "count": 7825
+          "count": 8242
         },
         {
           "name": ".venv_colab",
@@ -48,7 +48,7 @@
         },
         {
           "name": "[root]",
-          "count": 19
+          "count": 24
         },
         {
           "name": "data",
@@ -59,26 +59,26 @@
           "count": 15
         },
         {
+          "name": ".seedselect-backup-20261221-215050-049320",
+          "count": 6
+        },
+        {
           "name": "cloud_server_template",
           "count": 6
         },
         {
           "name": "storage",
           "count": 6
-        },
-        {
-          "name": "static",
-          "count": 2
         }
       ],
       "primaryFileTypes": [
         {
           "name": ".py",
-          "count": 9271
+          "count": 9648
         },
         {
           "name": "[no extension]",
-          "count": 2114
+          "count": 2139
         },
         {
           "name": ".pyi",
@@ -86,7 +86,7 @@
         },
         {
           "name": ".pyd",
-          "count": 515
+          "count": 517
         },
         {
           "name": ".lib",
@@ -107,6 +107,7 @@
       ],
       "keyFiles": [
         ".gitignore",
+        ".seedselect-backup-20261221-215050-049320/.gitignore",
         ".venv/Lib/site-packages/flask/sansio/README.md",
         ".venv/Lib/site-packages/sklearn/externals/array_api_compat/README.md",
         ".venv/Lib/site-packages/sklearn/externals/array_api_extra/README.md",
@@ -126,6 +127,48 @@
           "topLevelArea": "[root]",
           "extension": "[no extension]",
           "isKeyFile": true
+        },
+        {
+          "path": ".python-version",
+          "topLevelArea": "[root]",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".seedselect-backup-20261221-215050-049320/.gitignore",
+          "topLevelArea": ".seedselect-backup-20261221-215050-049320",
+          "extension": "[no extension]",
+          "isKeyFile": true
+        },
+        {
+          "path": ".seedselect-backup-20261221-215050-049320/app.py",
+          "topLevelArea": ".seedselect-backup-20261221-215050-049320",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".seedselect-backup-20261221-215050-049320/requirements.txt",
+          "topLevelArea": ".seedselect-backup-20261221-215050-049320",
+          "extension": ".txt",
+          "isKeyFile": false
+        },
+        {
+          "path": ".seedselect-backup-20261221-215050-049320/services.py",
+          "topLevelArea": ".seedselect-backup-20261221-215050-049320",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".seedselect-backup-20261221-215050-049320/static/app.js",
+          "topLevelArea": ".seedselect-backup-20261221-215050-049320",
+          "extension": ".js",
+          "isKeyFile": false
+        },
+        {
+          "path": ".seedselect-backup-20261221-215050-049320/templates/index.html",
+          "topLevelArea": ".seedselect-backup-20261221-215050-049320",
+          "extension": ".html",
+          "isKeyFile": false
         },
         {
           "path": ".venv_colab/Lib/site-packages/_distutils_hack/__init__.py",
@@ -44546,6 +44589,192 @@
           "isKeyFile": false
         },
         {
+          "path": ".venv/Lib/site-packages/bson/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/_cbson.cp311-win_amd64.pyd",
+          "topLevelArea": ".venv",
+          "extension": ".pyd",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/_cbsonmodule.c",
+          "topLevelArea": ".venv",
+          "extension": ".c",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/_cbsonmodule.h",
+          "topLevelArea": ".venv",
+          "extension": ".h",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/_helpers.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/binary.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/bson-endian.h",
+          "topLevelArea": ".venv",
+          "extension": ".h",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/buffer.c",
+          "topLevelArea": ".venv",
+          "extension": ".c",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/buffer.h",
+          "topLevelArea": ".venv",
+          "extension": ".h",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/code.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/codec_options.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/datetime_ms.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/dbref.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/decimal128.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/errors.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/int64.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/json_util.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/max_key.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/min_key.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/objectid.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/py.typed",
+          "topLevelArea": ".venv",
+          "extension": ".typed",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/raw_bson.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/regex.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/son.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/time64_config.h",
+          "topLevelArea": ".venv",
+          "extension": ".h",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/time64_limits.h",
+          "topLevelArea": ".venv",
+          "extension": ".h",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/time64.c",
+          "topLevelArea": ".venv",
+          "extension": ".c",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/time64.h",
+          "topLevelArea": ".venv",
+          "extension": ".h",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/timestamp.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/typings.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/bson/tz_util.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
           "path": ".venv/Lib/site-packages/certifi-2026.11.20.dist-info/INSTALLER",
           "topLevelArea": ".venv",
           "extension": "[no extension]",
@@ -45434,6 +45663,1014 @@
           "isKeyFile": false
         },
         {
+          "path": ".venv/Lib/site-packages/dns/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_asyncbackend.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_asyncio_backend.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_ddr.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_features.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_file_util.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_immutable_ctx.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_no_ssl.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_render_util.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_text_util.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_tls_util.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/_trio_backend.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/asyncbackend.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/asyncquery.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/asyncresolver.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/btree.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/btreezone.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssec.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssecalgs/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssecalgs/base.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssecalgs/cryptography.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssecalgs/dsa.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssecalgs/ecdsa.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssecalgs/eddsa.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssecalgs/mldsa.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssecalgs/rsa.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/dnssectypes.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/e164.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/edns.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/entropy.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/enum.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/exception.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/flags.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/grange.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/immutable.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/inet.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/ipv4.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/ipv6.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/message.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/name.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/namedict.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/nameserver.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/node.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/opcode.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/py.typed",
+          "topLevelArea": ".venv",
+          "extension": ".typed",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/query.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/quic/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/quic/_asyncio.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/quic/_common.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/quic/_sync.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/quic/_trio.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rcode.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdata.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdataclass.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdataset.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdatatype.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/AFSDB.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/AMTRELAY.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/AVC.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/BRID.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/CAA.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/CDNSKEY.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/CDS.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/CERT.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/CNAME.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/CSYNC.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/DLV.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/DNAME.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/DNSKEY.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/DS.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/DSYNC.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/EUI48.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/EUI64.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/GPOS.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/HHIT.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/HINFO.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/HIP.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/ISDN.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/KEY.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/L32.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/L64.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/LOC.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/LP.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/MX.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/NID.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/NINFO.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/NS.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/NSEC.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/NSEC3.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/NSEC3PARAM.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/OPENPGPKEY.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/OPT.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/PTR.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/RESINFO.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/RP.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/RRSIG.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/RT.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/SIG.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/SMIMEA.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/SOA.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/SPF.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/SSHFP.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/TKEY.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/TLSA.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/TSIG.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/TXT.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/URI.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/WALLET.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/X25.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/ANY/ZONEMD.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/base64base.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/CH/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/CH/A.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/dnskeybase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/dsbase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/euibase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/A.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/AAAA.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/APL.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/DHCID.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/HTTPS.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/IPSECKEY.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/KX.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/NAPTR.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/NSAP_PTR.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/NSAP.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/PX.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/SRV.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/SVCB.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/IN/WKS.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/mxbase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/nsbase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/rrsigbase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/svcbbase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/tlsabase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/txtbase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rdtypes/util.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/renderer.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/resolver.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/reversename.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/rrset.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/serial.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/set.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/style.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/tokenizer.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/transaction.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/tsig.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/tsigkeyring.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/ttl.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/update.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/version.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/versioned.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/win32util.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/wire.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/wirebase.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/xfr.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/zone.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/zonefile.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dns/zonetypes.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dnspython-2.9.2.dist-info/INSTALLER",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dnspython-2.9.2.dist-info/licenses/LICENSE",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dnspython-2.9.2.dist-info/METADATA",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dnspython-2.9.2.dist-info/RECORD",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dnspython-2.9.2.dist-info/REQUESTED",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/dnspython-2.9.2.dist-info/WHEEL",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
           "path": ".venv/Lib/site-packages/dotenv/__init__.py",
           "topLevelArea": ".venv",
           "extension": ".py",
@@ -46137,6 +47374,312 @@
         },
         {
           "path": ".venv/Lib/site-packages/google/protobuf/wrappers_pb2.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gridfs/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gridfs/asynchronous/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gridfs/asynchronous/grid_file.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gridfs/errors.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gridfs/grid_file_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gridfs/grid_file.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gridfs/py.typed",
+          "topLevelArea": ".venv",
+          "extension": ".typed",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gridfs/synchronous/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gridfs/synchronous/grid_file.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn-23.0.0.dist-info/entry_points.txt",
+          "topLevelArea": ".venv",
+          "extension": ".txt",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn-23.0.0.dist-info/INSTALLER",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn-23.0.0.dist-info/LICENSE",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn-23.0.0.dist-info/METADATA",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn-23.0.0.dist-info/RECORD",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn-23.0.0.dist-info/REQUESTED",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn-23.0.0.dist-info/top_level.txt",
+          "topLevelArea": ".venv",
+          "extension": ".txt",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn-23.0.0.dist-info/WHEEL",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/__main__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/app/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/app/base.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/app/pasterapp.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/app/wsgiapp.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/arbiter.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/config.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/debug.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/errors.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/glogging.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/http/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/http/body.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/http/errors.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/http/message.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/http/parser.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/http/unreader.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/http/wsgi.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/instrument/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/instrument/statsd.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/pidfile.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/reloader.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/sock.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/systemd.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/util.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/workers/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/workers/base_async.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/workers/base.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/workers/geventlet.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/workers/ggevent.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/workers/gthread.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/workers/gtornado.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/workers/sync.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/gunicorn/workers/workertmp.py",
           "topLevelArea": ".venv",
           "extension": ".py",
           "isKeyFile": false
@@ -55007,6 +56550,186 @@
           "path": ".venv/Lib/site-packages/opencv_python_headless-5.1.0.95.dist-info/WHEEL",
           "topLevelArea": ".venv",
           "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging-26.4.dist-info/INSTALLER",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging-26.4.dist-info/licenses/LICENSE",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+          "topLevelArea": ".venv",
+          "extension": ".apache",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging-26.4.dist-info/licenses/LICENSE.BSD",
+          "topLevelArea": ".venv",
+          "extension": ".bsd",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging-26.4.dist-info/METADATA",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging-26.4.dist-info/RECORD",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging-26.4.dist-info/WHEEL",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/_elffile.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/_manylinux.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/_musllinux.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/_parser.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/_ranges.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/_structures.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/_tokenizer.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/dependency_groups.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/direct_url.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/errors.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/licenses/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/licenses/_spdx.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/markers.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/metadata.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/py.typed",
+          "topLevelArea": ".venv",
+          "extension": ".typed",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/pylock.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/ranges.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/requirements.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/specifiers.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/tags.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/utils.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/packaging/version.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
           "isKeyFile": false
         },
         {
@@ -68777,6 +70500,822 @@
           "path": ".venv/Lib/site-packages/protobuf-7.37.1.dist-info/WHEEL",
           "topLevelArea": ".venv",
           "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo-4.20.3.dist-info/INSTALLER",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo-4.20.3.dist-info/licenses/LICENSE",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo-4.20.3.dist-info/METADATA",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo-4.20.3.dist-info/RECORD",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo-4.20.3.dist-info/REQUESTED",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo-4.20.3.dist-info/WHEEL",
+          "topLevelArea": ".venv",
+          "extension": "[no extension]",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_asyncio_lock.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_azure_helpers.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_client_bulk_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_cmessage.cp311-win_amd64.pyd",
+          "topLevelArea": ".venv",
+          "extension": ".pyd",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_cmessagemodule.c",
+          "topLevelArea": ".venv",
+          "extension": ".c",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_csot.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_gcp_helpers.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_kms_connect_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_op_id.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_psl.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_telemetry.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/_version.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/_kms_connect.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/aggregation.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/auth_aws.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/auth_oidc.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/auth.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/bulk.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/change_stream.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/client_bulk.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/client_session.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/collection.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/command_cursor.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/command_runner.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/cursor_base.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/cursor.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/database.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/encryption.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/helpers.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/mongo_client.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/monitor.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/pool.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/server.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/settings.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/srv_resolver.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/topology.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/asynchronous/uri_parser.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/auth_oidc_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/auth_oidc.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/auth_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/auth.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/bulk_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/change_stream_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/change_stream.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/client_options.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/client_session_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/client_session.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/collation.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/collection.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/command_cursor.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/common.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/compression_support.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/cursor_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/cursor.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/daemon.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/database_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/database.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/driver_info.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/encryption_options.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/encryption_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/encryption.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/errors.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/event_loggers.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/hello.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/helpers_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/lock.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/logger.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/max_staleness_selectors.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/message.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/mongo_client_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/mongo_client.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/monitoring.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/network_layer.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/ocsp_cache.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/ocsp_support.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/operations.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/periodic_executor.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/pool_options.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/pool_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/pool.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/public_suffix_list.dat",
+          "topLevelArea": ".venv",
+          "extension": ".dat",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/py.typed",
+          "topLevelArea": ".venv",
+          "extension": ".typed",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/pyopenssl_context.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/read_concern.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/read_preferences.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/response.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/results.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/saslprep.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/server_api.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/server_description.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/server_selectors.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/server_type.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/settings_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/socket_checker.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/ssl_context.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/ssl_support.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/__init__.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/_kms_connect.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/aggregation.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/auth_aws.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/auth_oidc.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/auth.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/bulk.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/change_stream.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/client_bulk.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/client_session.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/collection.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/command_cursor.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/command_runner.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/cursor_base.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/cursor.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/database.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/encryption.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/helpers.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/mongo_client.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/monitor.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/pool.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/server.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/settings.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/srv_resolver.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/topology.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/synchronous/uri_parser.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/topology_description.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/topology_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/typings.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/uri_parser_shared.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/uri_parser.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": ".venv/Lib/site-packages/pymongo/write_concern.py",
+          "topLevelArea": ".venv",
+          "extension": ".py",
           "isKeyFile": false
         },
         {
@@ -90692,6 +93231,12 @@
           "isKeyFile": false
         },
         {
+          "path": ".venv/Scripts/gunicorn.exe",
+          "topLevelArea": ".venv",
+          "extension": ".exe",
+          "isKeyFile": false
+        },
+        {
           "path": ".venv/Scripts/idna.exe",
           "topLevelArea": ".venv",
           "extension": ".exe",
@@ -90759,6 +93304,12 @@
         },
         {
           "path": "app.py",
+          "topLevelArea": "[root]",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": "apply_mongodb_update.py",
           "topLevelArea": "[root]",
           "extension": ".py",
           "isKeyFile": false
@@ -90920,6 +93471,12 @@
           "isKeyFile": false
         },
         {
+          "path": "migrate_farmer_records.py",
+          "topLevelArea": "[root]",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
           "path": "models/crop_neural.h5",
           "topLevelArea": "models",
           "extension": ".h5",
@@ -91010,6 +93567,12 @@
           "isKeyFile": false
         },
         {
+          "path": "mongo_store.py",
+          "topLevelArea": "[root]",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
           "path": "PATCH_README.txt",
           "topLevelArea": "[root]",
           "extension": ".txt",
@@ -91023,6 +93586,12 @@
         },
         {
           "path": "prepare_cloud.py",
+          "topLevelArea": "[root]",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": "prepare_host.py",
           "topLevelArea": "[root]",
           "extension": ".py",
           "isKeyFile": false
@@ -91124,6 +93693,12 @@
           "isKeyFile": false
         },
         {
+          "path": "templates/auth.html",
+          "topLevelArea": "templates",
+          "extension": ".html",
+          "isKeyFile": false
+        },
+        {
           "path": "templates/index.html",
           "topLevelArea": "templates",
           "extension": ".html",
@@ -91155,17 +93730,33 @@
     "error": "package.json was not found."
   },
   "currentStack": {
-    "lastActivityAt": "2026-12-21T12:55:59.955Z",
+    "lastActivityAt": "2026-12-21T16:44:06.234Z",
     "trackedChangeCount": 40,
-    "trackedFileSnapshotCount": 11,
+    "trackedFileSnapshotCount": 12,
     "changeTypeCounts": {
-      "save": 37,
+      "save": 35,
       "create": 3,
-      "delete": 0,
-      "rename": 0
+      "delete": 1,
+      "rename": 1
     }
   },
   "trackedSnapshots": [
+    {
+      "filePath": ".env",
+      "updatedAt": 1797871446234,
+      "lineCount": 12,
+      "charCount": 734,
+      "hash": "5aa4dabf9935",
+      "preview": "MONGODB_URI=mongodb://muvvalapraneeth_db_user:JTUdt2qn2LCscnNw@ac-5xekd7o-shard-00-00.8owv3sk.mongodb.net:27017,ac-5xekd7o-shard-00-01.8owv3sk.mongodb.net:27017,ac-5xekd7o-shard-00-02.8owv3sk.mongodb.net:27017/?ssl=tr..."
+    },
+    {
+      "filePath": "apply_mongodb_update.py",
+      "updatedAt": 1797870025032.118,
+      "lineCount": 2429,
+      "charCount": 150029,
+      "hash": "2366400a700b",
+      "preview": "\"\"\"SeedSelect cloud update: complete replacement source files, no project ZIP. / Place this script next to the existing app.py and run it once. / It does NOT upload your files or contain your credentials. / \"\"\" / from..."
+    },
     {
       "filePath": "fix_market_csv.py",
       "updatedAt": 1797857759955,
@@ -91181,14 +93772,6 @@
       "charCount": 17584,
       "hash": "60adebf7014a",
       "preview": "\"\"\"Data source handling. Generated data is never represented as field evidence.\"\"\" / import csv, io, os, sqlite3, threading, time, uuid / from datetime import datetime, date, timezone / from pathlib import Path / impo..."
-    },
-    {
-      "filePath": ".env",
-      "updatedAt": 1797855813539,
-      "lineCount": 6,
-      "charCount": 253,
-      "hash": "82b6cabcaa47",
-      "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84..."
     },
     {
       "filePath": "data/SeedSelect_Market_Prices_2026-12-21.csv",
@@ -91221,17 +93804,419 @@
       "charCount": 10158,
       "hash": "e4baf41ce866",
       "preview": "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /..."
-    },
-    {
-      "filePath": ".gitignore",
-      "updatedAt": 1797827379722,
-      "lineCount": 12,
-      "charCount": 162,
-      "hash": "b97a1ceafb93",
-      "preview": ".env / .venv/ / venv/ / __pycache__/ / *.pyc / storage/* / !storage/.gitkeep / models/* / !models/README.txt / SeedSelect_Trained_Artifacts.zip / SeedSelect_Trained_Artifacts_V3.zip"
     }
   ],
   "recentChanges": [
+    {
+      "type": "save",
+      "path": ".env",
+      "toPath": "",
+      "summary": "Line 1: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-21T16:44:06.234Z",
+      "recordedAtEpochMs": 1797871446234,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 544,
+        "hash": "a21ddd9a235f",
+        "preview": "MONGODB_URI=mongodb+srv://muvvalapraneeth_db_user:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9 / ADMIN_USERNAME=se...",
+        "updatedAt": 1797871446234
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 734,
+        "hash": "5aa4dabf9935",
+        "preview": "MONGODB_URI=mongodb://muvvalapraneeth_db_user:JTUdt2qn2LCscnNw@ac-5xekd7o-shard-00-00.8owv3sk.mongodb.net:27017,ac-5xekd7o-shard-00-01.8owv3sk.mongodb.net:27017,ac-5xekd7o-shard-00-02.8owv3sk.mongodb.net:27017/?ssl=tr...",
+        "updatedAt": 1797871446234
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 1: replaced 1 line with 1 line.",
+        "beforeFragment": "+srv://muvvalapraneeth_db_user:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net",
+        "afterFragment": "://muvvalapraneeth_db_user:JTUdt2qn2LCscnNw@ac-5xekd7o-shard-00-00.8owv3sk.mongodb.net:27017,ac-5xekd7o-shard-00-01.8owv3sk.mongodb.net:27017,ac-5xekd7o-shard-00-02.8owv3sk.mong..."
+      }
+    },
+    {
+      "type": "save",
+      "path": ".env",
+      "toPath": "",
+      "summary": "Line 10: replaced 2 lines with 2 lines.",
+      "recordedAt": "2026-12-21T16:36:33.597Z",
+      "recordedAtEpochMs": 1797870993597,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 540,
+        "hash": "a2262263250a",
+        "preview": "MONGODB_URI=mongodb+srv://muvvalapraneeth_db_user:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9 / ADMIN_USERNAME=se...",
+        "updatedAt": 1797870993597
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 544,
+        "hash": "a21ddd9a235f",
+        "preview": "MONGODB_URI=mongodb+srv://muvvalapraneeth_db_user:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9 / ADMIN_USERNAME=se...",
+        "updatedAt": 1797870993597
+      },
+      "diff": {
+        "lineStart": 10,
+        "removedLines": 2,
+        "addedLines": 2,
+        "summary": "Line 10: replaced 2 lines with 2 lines.",
+        "beforeFragment": "MODEL_ARCHIVE_URL=",
+        "afterFragment": "# MODEL_ARCHIVE_URL= / #"
+      }
+    },
+    {
+      "type": "save",
+      "path": ".env",
+      "toPath": "",
+      "summary": "Line 5: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-21T16:36:25.716Z",
+      "recordedAtEpochMs": 1797870985716,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 525,
+        "hash": "5772fd1b9ccd",
+        "preview": "MONGODB_URI=mongodb+srv://muvvalapraneeth_db_user:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9 / ADMIN_USERNAME=se...",
+        "updatedAt": 1797870985716
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 540,
+        "hash": "a2262263250a",
+        "preview": "MONGODB_URI=mongodb+srv://muvvalapraneeth_db_user:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9 / ADMIN_USERNAME=se...",
+        "updatedAt": 1797870985716
+      },
+      "diff": {
+        "lineStart": 5,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 5: replaced 1 line with 1 line.",
+        "beforeFragment": "AKTM@2231",
+        "afterFragment": "bzRBlnENH-CRIl7kzJRQrhod"
+      }
+    },
+    {
+      "type": "save",
+      "path": ".env",
+      "toPath": "",
+      "summary": "Saved without a textual diff.",
+      "recordedAt": "2026-12-21T16:35:28.629Z",
+      "recordedAtEpochMs": 1797870928629,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 525,
+        "hash": "5772fd1b9ccd",
+        "preview": "MONGODB_URI=mongodb+srv://muvvalapraneeth_db_user:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9 / ADMIN_USERNAME=se...",
+        "updatedAt": 1797870928629
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 525,
+        "hash": "5772fd1b9ccd",
+        "preview": "MONGODB_URI=mongodb+srv://muvvalapraneeth_db_user:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9 / ADMIN_USERNAME=se...",
+        "updatedAt": 1797870928629
+      },
+      "diff": null
+    },
+    {
+      "type": "save",
+      "path": ".env",
+      "toPath": "",
+      "summary": "Line 1: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-21T16:35:20.606Z",
+      "recordedAtEpochMs": 1797870920606,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 577,
+        "hash": "65c0a507cd37",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be5661...",
+        "updatedAt": 1797870920606
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 522,
+        "hash": "1e0d559efcc0",
+        "preview": "MONGODB_URI=mongodb+srv://muvvalapraneeth_db_user:<db_password>@cluster0.halywci.mongodb.net / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9 / ADMIN_USERNAME=seeda...",
+        "updatedAt": 1797870920606
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 1: replaced 1 line with 1 line.",
+        "beforeFragment": "ongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/",
+        "afterFragment": "uvvalapraneeth_db_user:<db_password>@cluster0.halywci.mongodb.net"
+      }
+    },
+    {
+      "type": "rename",
+      "path": ".env.example",
+      "toPath": ".env",
+      "summary": "Renamed file.",
+      "recordedAt": "2026-12-21T16:32:54.809Z",
+      "recordedAtEpochMs": 1797870774809,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 577,
+        "hash": "65c0a507cd37",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be5661...",
+        "updatedAt": 1797870656650
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 577,
+        "hash": "65c0a507cd37",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be5661...",
+        "updatedAt": 1797870656652.6992,
+        "extension": "[no extension]",
+        "sizeBytes": 577
+      },
+      "diff": null
+    },
+    {
+      "type": "save",
+      "path": ".env.example",
+      "toPath": "",
+      "summary": "Line 3: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-21T16:30:56.650Z",
+      "recordedAtEpochMs": 1797870656650,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 577,
+        "hash": "8ddc805ea57b",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=15b60e2372812e0126073197dbf63a99...",
+        "updatedAt": 1797870656650
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 577,
+        "hash": "65c0a507cd37",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be5661...",
+        "updatedAt": 1797870656650
+      },
+      "diff": {
+        "lineStart": 3,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 3: replaced 1 line with 1 line.",
+        "beforeFragment": "15b60e2372812e0126073197dbf63a99244bd798666b84b6a2c3fb591633a448",
+        "afterFragment": "0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9"
+      }
+    },
+    {
+      "type": "save",
+      "path": ".env.example",
+      "toPath": "",
+      "summary": "Line 5: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-21T16:30:37.833Z",
+      "recordedAtEpochMs": 1797870637833,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 607,
+        "hash": "dd9316870a67",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=15b60e2372812e0126073197dbf63a99...",
+        "updatedAt": 1797870637833
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 577,
+        "hash": "8ddc805ea57b",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=15b60e2372812e0126073197dbf63a99...",
+        "updatedAt": 1797870637833
+      },
+      "diff": {
+        "lineStart": 5,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 5: replaced 1 line with 1 line.",
+        "beforeFragment": "REPLACE_WITH_YOUR_STRONG_ADMIN_PASSWORD",
+        "afterFragment": "AKTM@2231"
+      }
+    },
+    {
+      "type": "save",
+      "path": ".env.example",
+      "toPath": "",
+      "summary": "Line 3: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-21T16:30:21.784Z",
+      "recordedAtEpochMs": 1797870621784,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 588,
+        "hash": "546df18855a0",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=REPLACE_WITH_A_RANDOM_64_CHARACT...",
+        "updatedAt": 1797870621784
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 607,
+        "hash": "dd9316870a67",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=15b60e2372812e0126073197dbf63a99...",
+        "updatedAt": 1797870621784
+      },
+      "diff": {
+        "lineStart": 3,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 3: replaced 1 line with 1 line.",
+        "beforeFragment": "REPLACE_WITH_A_RANDOM_64_CHARACTER_HEX_STRING",
+        "afterFragment": "15b60e2372812e0126073197dbf63a99244bd798666b84b6a2c3fb591633a448"
+      }
+    },
+    {
+      "type": "save",
+      "path": ".env.example",
+      "toPath": "",
+      "summary": "Line 1: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-21T16:29:14.427Z",
+      "recordedAtEpochMs": 1797870554427,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 558,
+        "hash": "b685d4aff152",
+        "preview": "MONGODB_URI=mongodb+srv://YOUR_DATABASE_USER:YOUR_URL_ENCODED_PASSWORD@YOUR_CLUSTER_HOST/?retryWrites=true&w=majority / MONGODB_DB=seedselect / SECRET_KEY=REPLACE_WITH_A_RANDOM_64_CHARACTER_HEX_STRING / ADMIN_USERNAME...",
+        "updatedAt": 1797870554427
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 588,
+        "hash": "546df18855a0",
+        "preview": "MONGODB_URI=mongodb+srv://mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/ / MONGODB_DB=seedselect / SECRET_KEY=REPLACE_WITH_A_RANDOM_64_CHARACT...",
+        "updatedAt": 1797870554427
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 1: replaced 1 line with 1 line.",
+        "beforeFragment": "YOUR_DATABASE_USER:YOUR_URL_ENCODED_PASSWORD@YOUR_CLUSTER_HOST/?retryWrites=true&w=majority",
+        "afterFragment": "mongodb+srv://<db_username>:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net/"
+      }
+    },
+    {
+      "type": "delete",
+      "path": ".env",
+      "toPath": "",
+      "summary": "Deleted file.",
+      "recordedAt": "2026-12-21T16:24:48.184Z",
+      "recordedAtEpochMs": 1797870288184,
+      "before": {
+        "kind": "text",
+        "lineCount": 6,
+        "charCount": 253,
+        "hash": "82b6cabcaa47",
+        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84...",
+        "updatedAt": 1797855813539
+      },
+      "after": null,
+      "diff": null
+    },
+    {
+      "type": "save",
+      "path": ".env.example",
+      "toPath": "",
+      "summary": "Line 8: removed 2 lines.",
+      "recordedAt": "2026-12-21T16:24:28.514Z",
+      "recordedAtEpochMs": 1797870268514,
+      "before": {
+        "kind": "text",
+        "lineCount": 13,
+        "charCount": 580,
+        "hash": "e3058261b6a1",
+        "preview": "MONGODB_URI=mongodb+srv://YOUR_DATABASE_USER:YOUR_URL_ENCODED_PASSWORD@YOUR_CLUSTER_HOST/?retryWrites=true&w=majority / MONGODB_DB=seedselect / SECRET_KEY=REPLACE_WITH_A_RANDOM_64_CHARACTER_HEX_STRING / ADMIN_USERNAME...",
+        "updatedAt": 1797870268514
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 558,
+        "hash": "b685d4aff152",
+        "preview": "MONGODB_URI=mongodb+srv://YOUR_DATABASE_USER:YOUR_URL_ENCODED_PASSWORD@YOUR_CLUSTER_HOST/?retryWrites=true&w=majority / MONGODB_DB=seedselect / SECRET_KEY=REPLACE_WITH_A_RANDOM_64_CHARACTER_HEX_STRING / ADMIN_USERNAME...",
+        "updatedAt": 1797870268514
+      },
+      "diff": {
+        "lineStart": 8,
+        "removedLines": 2,
+        "addedLines": 0,
+        "summary": "Line 8: removed 2 lines.",
+        "beforeFragment": "DATA_GOV_IN_API_KEY=",
+        "afterFragment": ""
+      }
+    },
+    {
+      "type": "save",
+      "path": ".env.example",
+      "toPath": "",
+      "summary": "Line 7: inserted 2 lines.",
+      "recordedAt": "2026-12-21T16:24:25.547Z",
+      "recordedAtEpochMs": 1797870265547,
+      "before": {
+        "kind": "text",
+        "lineCount": 12,
+        "charCount": 502,
+        "hash": "0f29e9dbc94a",
+        "preview": "MONGODB_URI=mongodb+srv://YOUR_DATABASE_USER:YOUR_URL_ENCODED_PASSWORD@YOUR_CLUSTER_HOST/?retryWrites=true&w=majority / MONGODB_DB=seedselect / SECRET_KEY=REPLACE_WITH_A_RANDOM_64_CHARACTER_HEX_STRING / ADMIN_USERNAME...",
+        "updatedAt": 1797870265547
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 13,
+        "charCount": 580,
+        "hash": "e3058261b6a1",
+        "preview": "MONGODB_URI=mongodb+srv://YOUR_DATABASE_USER:YOUR_URL_ENCODED_PASSWORD@YOUR_CLUSTER_HOST/?retryWrites=true&w=majority / MONGODB_DB=seedselect / SECRET_KEY=REPLACE_WITH_A_RANDOM_64_CHARACTER_HEX_STRING / ADMIN_USERNAME...",
+        "updatedAt": 1797870265547
+      },
+      "diff": {
+        "lineStart": 7,
+        "removedLines": 0,
+        "addedLines": 2,
+        "summary": "Line 7: inserted 2 lines.",
+        "beforeFragment": "",
+        "afterFragment": "579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b / DATA_GOV_IN_API_KEY="
+      }
+    },
+    {
+      "type": "create",
+      "path": "apply_mongodb_update.py",
+      "toPath": "",
+      "summary": "Created file.",
+      "recordedAt": "2026-12-21T16:20:36.457Z",
+      "recordedAtEpochMs": 1797870036457,
+      "before": null,
+      "after": {
+        "kind": "text",
+        "lineCount": 2429,
+        "charCount": 150029,
+        "hash": "2366400a700b",
+        "preview": "\"\"\"SeedSelect cloud update: complete replacement source files, no project ZIP. / Place this script next to the existing app.py and run it once. / It does NOT upload your files or contain your credentials. / \"\"\" / from...",
+        "updatedAt": 1797870025032.118,
+        "extension": ".py",
+        "sizeBytes": 150131
+      },
+      "diff": null
+    },
     {
       "type": "save",
       "path": "fix_market_csv.py",
@@ -91263,398 +94248,20 @@
         "beforeFragment": "",
         "afterFragment": "from pathlib import Path / import ast / import shutil / root = Path.cwd() / services_path = root / \"services.py\" / live_path = root / \"agri_live.py\" / js_path = root / \"static\"..."
       }
-    },
-    {
-      "type": "create",
-      "path": "fix_market_csv.py",
-      "toPath": "",
-      "summary": "Created file.",
-      "recordedAt": "2026-12-21T12:55:32.976Z",
-      "recordedAtEpochMs": 1797857732976,
-      "before": null,
-      "after": {
-        "kind": "text",
-        "lineCount": 0,
-        "charCount": 0,
-        "hash": "empty",
-        "preview": "",
-        "updatedAt": 1797857732967.0364,
-        "extension": ".py",
-        "sizeBytes": 0
-      },
-      "diff": null
-    },
-    {
-      "type": "save",
-      "path": "services.py",
-      "toPath": "",
-      "summary": "Line 175: inserted 5 lines.",
-      "recordedAt": "2026-12-21T12:26:42.790Z",
-      "recordedAtEpochMs": 1797856002790,
-      "before": {
-        "kind": "text",
-        "lineCount": 275,
-        "charCount": 17482,
-        "hash": "4c09738cf14c",
-        "preview": "\"\"\"Data source handling. Generated data is never represented as field evidence.\"\"\" / import csv, io, os, sqlite3, threading, time, uuid / from datetime import datetime, date, timezone / from pathlib import Path / impo...",
-        "updatedAt": 1797856002790
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 279,
-        "charCount": 17584,
-        "hash": "60adebf7014a",
-        "preview": "\"\"\"Data source handling. Generated data is never represented as field evidence.\"\"\" / import csv, io, os, sqlite3, threading, time, uuid / from datetime import datetime, date, timezone / from pathlib import Path / impo...",
-        "updatedAt": 1797856002790
-      },
-      "diff": {
-        "lineStart": 175,
-        "removedLines": 0,
-        "addedLines": 5,
-        "summary": "Line 175: inserted 5 lines.",
-        "beforeFragment": "",
-        "afterFragment": "frame.columns = [ / str(x).strip().lower().replace(\"_x0020_\", \"_\") / for x in frame.columns / ]"
-      }
-    },
-    {
-      "type": "save",
-      "path": "services.py",
-      "toPath": "",
-      "summary": "Line 174: inserted 1 line.",
-      "recordedAt": "2026-12-21T12:26:31.743Z",
-      "recordedAtEpochMs": 1797855991743,
-      "before": {
-        "kind": "text",
-        "lineCount": 275,
-        "charCount": 17480,
-        "hash": "075b74d67551",
-        "preview": "\"\"\"Data source handling. Generated data is never represented as field evidence.\"\"\" / import csv, io, os, sqlite3, threading, time, uuid / from datetime import datetime, date, timezone / from pathlib import Path / impo...",
-        "updatedAt": 1797855991743
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 275,
-        "charCount": 17482,
-        "hash": "4c09738cf14c",
-        "preview": "\"\"\"Data source handling. Generated data is never represented as field evidence.\"\"\" / import csv, io, os, sqlite3, threading, time, uuid / from datetime import datetime, date, timezone / from pathlib import Path / impo...",
-        "updatedAt": 1797855991743
-      },
-      "diff": {
-        "lineStart": 174,
-        "removedLines": 0,
-        "addedLines": 1,
-        "summary": "Line 174: inserted 1 line.",
-        "beforeFragment": "",
-        "afterFragment": "#"
-      }
-    },
-    {
-      "type": "create",
-      "path": "data/SeedSelect_Market_Prices_2026-12-21.csv",
-      "toPath": "",
-      "summary": "Created file.",
-      "recordedAt": "2026-12-21T12:24:47.407Z",
-      "recordedAtEpochMs": 1797855887407,
-      "before": null,
-      "after": {
-        "kind": "file",
-        "extension": ".csv",
-        "sizeBytes": 1643978,
-        "preview": "Binary or large file; content preview omitted.",
-        "updatedAt": 1797855642303.1626
-      },
-      "diff": null
-    },
-    {
-      "type": "save",
-      "path": ".env",
-      "toPath": "",
-      "summary": "Saved without a textual diff.",
-      "recordedAt": "2026-12-21T12:23:33.539Z",
-      "recordedAtEpochMs": 1797855813539,
-      "before": {
-        "kind": "text",
-        "lineCount": 6,
-        "charCount": 253,
-        "hash": "82b6cabcaa47",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84...",
-        "updatedAt": 1797855813539
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 6,
-        "charCount": 253,
-        "hash": "82b6cabcaa47",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84...",
-        "updatedAt": 1797855813539
-      },
-      "diff": null
-    },
-    {
-      "type": "save",
-      "path": "agri_live.py",
-      "toPath": "",
-      "summary": "Line 99: replaced 1 line with 6 lines.",
-      "recordedAt": "2026-12-21T12:15:31.613Z",
-      "recordedAtEpochMs": 1797855331613,
-      "before": {
-        "kind": "text",
-        "lineCount": 375,
-        "charCount": 15984,
-        "hash": "b674af377652",
-        "preview": "\"\"\"SeedSelect: real mandi prices, cached observations, and experimental trends.\"\"\" / import os / import re / import threading / import time / from datetime import date, datetime, timedelta / import numpy as np / impor...",
-        "updatedAt": 1797855331613
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 380,
-        "charCount": 16087,
-        "hash": "d645c7b76d71",
-        "preview": "\"\"\"SeedSelect: real mandi prices, cached observations, and experimental trends.\"\"\" / import os / import re / import threading / import time / from datetime import date, datetime, timedelta / import numpy as np / impor...",
-        "updatedAt": 1797855331613
-      },
-      "diff": {
-        "lineStart": 99,
-        "removedLines": 1,
-        "addedLines": 6,
-        "summary": "Line 99: replaced 1 line with 6 lines.",
-        "beforeFragment": "response = requests.get(ENDPOINT + resource, params=params, timeout=(5, 10)",
-        "afterFragment": "# response = requests.get(ENDPOINT + resource, params=params, timeout=(5, 10)) / response = requests.get( / ENDPOINT + resource, / params=params, / timeout=(15, 60)"
-      }
-    },
-    {
-      "type": "save",
-      "path": "static/app.js",
-      "toPath": "",
-      "summary": "Line 1: replaced 246 lines with 857 lines.",
-      "recordedAt": "2026-12-21T12:13:05.970Z",
-      "recordedAtEpochMs": 1797855185970,
-      "before": {
-        "kind": "text",
-        "lineCount": 247,
-        "charCount": 21183,
-        "hash": "189726e967a5",
-        "preview": "'use strict'; / const $=id=>document.getElementById(id), token=document.querySelector('meta[name=seedselect-token]').content; / const titles={recommend:'Crop recommendation',weather:'Weather & risk',market:'Market & y...",
-        "updatedAt": 1797855185970
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 858,
-        "charCount": 27571,
-        "hash": "3a820f2d10ab",
-        "preview": "\"use strict\"; / const $ = (id) => document.getElementById(id), / token = document.querySelector(\"meta[name=seedselect-token]\").content; / const titles = { / recommend: \"Crop recommendation\", / weather: \"Weather & risk...",
-        "updatedAt": 1797855185970
-      },
-      "diff": {
-        "lineStart": 1,
-        "removedLines": 246,
-        "addedLines": 857,
-        "summary": "Line 1: replaced 246 lines with 857 lines.",
-        "beforeFragment": "'use strict'; / const $=id=>document.getElementById(id), token=document.querySelector('meta[name=seedselect-token]').content; / const titles={recommend:'Crop recommendation',wea...",
-        "afterFragment": "\"use strict\"; / const $ = (id) => document.getElementById(id), / token = document.querySelector(\"meta[name=seedselect-token]\").content; / const titles = { / recommend: \"Crop rec..."
-      }
-    },
-    {
-      "type": "save",
-      "path": "agri_live.py",
-      "toPath": "",
-      "summary": "Line 1: replaced 453 lines with 374 lines.",
-      "recordedAt": "2026-12-21T12:10:40.174Z",
-      "recordedAtEpochMs": 1797855040174,
-      "before": {
-        "kind": "text",
-        "lineCount": 454,
-        "charCount": 11207,
-        "hash": "666d7bf7bd3e",
-        "preview": "\"\"\"Government mandi observations and experimental price/yield trends.\"\"\" / import os / import re / from datetime import timedelta / import numpy as np / import pandas as pd / import requests / from services import STO...",
-        "updatedAt": 1797855040174
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 375,
-        "charCount": 15984,
-        "hash": "b674af377652",
-        "preview": "\"\"\"SeedSelect: real mandi prices, cached observations, and experimental trends.\"\"\" / import os / import re / import threading / import time / from datetime import date, datetime, timedelta / import numpy as np / impor...",
-        "updatedAt": 1797855040174
-      },
-      "diff": {
-        "lineStart": 1,
-        "removedLines": 453,
-        "addedLines": 374,
-        "summary": "Line 1: replaced 453 lines with 374 lines.",
-        "beforeFragment": "\"\"\"Government mandi observations and experimental price/yield trends.\"\"\" / import os / import re / from datetime import timedelta / import numpy as np / import pandas as pd / im...",
-        "afterFragment": "\"\"\"SeedSelect: real mandi prices, cached observations, and experimental trends.\"\"\" / import os / import re / import threading / import time / from datetime import date, datetime..."
-      }
-    },
-    {
-      "type": "save",
-      "path": "services.py",
-      "toPath": "",
-      "summary": "Saved without a textual diff.",
-      "recordedAt": "2026-12-21T12:10:23.241Z",
-      "recordedAtEpochMs": 1797855023241,
-      "before": {
-        "kind": "text",
-        "lineCount": 275,
-        "charCount": 17480,
-        "hash": "075b74d67551",
-        "preview": "\"\"\"Data source handling. Generated data is never represented as field evidence.\"\"\" / import csv, io, os, sqlite3, threading, time, uuid / from datetime import datetime, date, timezone / from pathlib import Path / impo...",
-        "updatedAt": 1797855023241
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 275,
-        "charCount": 17480,
-        "hash": "075b74d67551",
-        "preview": "\"\"\"Data source handling. Generated data is never represented as field evidence.\"\"\" / import csv, io, os, sqlite3, threading, time, uuid / from datetime import datetime, date, timezone / from pathlib import Path / impo...",
-        "updatedAt": 1797855023241
-      },
-      "diff": null
-    },
-    {
-      "type": "save",
-      "path": "app.py",
-      "toPath": "",
-      "summary": "Line 110: removed 8 lines.",
-      "recordedAt": "2026-12-21T12:09:28.148Z",
-      "recordedAtEpochMs": 1797854968148,
-      "before": {
-        "kind": "text",
-        "lineCount": 196,
-        "charCount": 10603,
-        "hash": "a707d775075b",
-        "preview": "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /...",
-        "updatedAt": 1797854968148
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 189,
-        "charCount": 10158,
-        "hash": "e4baf41ce866",
-        "preview": "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /...",
-        "updatedAt": 1797854968148
-      },
-      "diff": {
-        "lineStart": 110,
-        "removedLines": 8,
-        "addedLines": 0,
-        "summary": "Line 110: removed 8 lines.",
-        "beforeFragment": "# @app.post('/api/market') / # def market(): / #     d=payload();return jsonify(sources.mandi(state_value(d.get('state')),text(d.get('crop'),'crop',60,False),text(d.get('distric...",
-        "afterFragment": ""
-      }
-    },
-    {
-      "type": "save",
-      "path": ".env",
-      "toPath": "",
-      "summary": "Line 2: inserted 1 line.",
-      "recordedAt": "2026-12-21T12:04:20.891Z",
-      "recordedAtEpochMs": 1797854660891,
-      "before": {
-        "kind": "text",
-        "lineCount": 6,
-        "charCount": 197,
-        "hash": "302d3f75dcf6",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY= / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a308-a864a43d0070 / PORT=5000",
-        "updatedAt": 1797854660891
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 6,
-        "charCount": 253,
-        "hash": "82b6cabcaa47",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84...",
-        "updatedAt": 1797854660891
-      },
-      "diff": {
-        "lineStart": 2,
-        "removedLines": 0,
-        "addedLines": 1,
-        "summary": "Line 2: inserted 1 line.",
-        "beforeFragment": "",
-        "afterFragment": "579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b"
-      }
-    },
-    {
-      "type": "save",
-      "path": ".env",
-      "toPath": "",
-      "summary": "Line 2: removed 1 line.",
-      "recordedAt": "2026-12-21T12:02:34.649Z",
-      "recordedAtEpochMs": 1797854554649,
-      "before": {
-        "kind": "text",
-        "lineCount": 6,
-        "charCount": 237,
-        "hash": "cc743e7a9f10",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY=kbqQRTP6Hq9RTQqwNpjCjPwPm8KCW7f9pKThLpmd / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a3...",
-        "updatedAt": 1797854554649
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 6,
-        "charCount": 197,
-        "hash": "302d3f75dcf6",
-        "preview": "# Optional. Do not commit .env. / DATA_GOV_IN_API_KEY= / # Mandi resource may not be available; official CSV import remains supported. / MARKET_RESOURCE_ID=9ef84268-d588-465a-a308-a864a43d0070 / PORT=5000",
-        "updatedAt": 1797854554649
-      },
-      "diff": {
-        "lineStart": 2,
-        "removedLines": 1,
-        "addedLines": 0,
-        "summary": "Line 2: removed 1 line.",
-        "beforeFragment": "kbqQRTP6Hq9RTQqwNpjCjPwPm8KCW7f9pKThLpmd",
-        "afterFragment": ""
-      }
-    },
-    {
-      "type": "save",
-      "path": "static/app.js",
-      "toPath": "",
-      "summary": "Line 184: inserted 17 lines.",
-      "recordedAt": "2026-12-21T12:01:09.892Z",
-      "recordedAtEpochMs": 1797854469892,
-      "before": {
-        "kind": "text",
-        "lineCount": 231,
-        "charCount": 20740,
-        "hash": "651bd8df48b1",
-        "preview": "'use strict'; / const $=id=>document.getElementById(id), token=document.querySelector('meta[name=seedselect-token]').content; / const titles={recommend:'Crop recommendation',weather:'Weather & risk',market:'Market & y...",
-        "updatedAt": 1797854469891
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 247,
-        "charCount": 21183,
-        "hash": "189726e967a5",
-        "preview": "'use strict'; / const $=id=>document.getElementById(id), token=document.querySelector('meta[name=seedselect-token]').content; / const titles={recommend:'Crop recommendation',weather:'Weather & risk',market:'Market & y...",
-        "updatedAt": 1797854469892
-      },
-      "diff": {
-        "lineStart": 184,
-        "removedLines": 0,
-        "addedLines": 17,
-        "summary": "Line 184: inserted 17 lines.",
-        "beforeFragment": "",
-        "afterFragment": "if (d.prediction) { / const p = d.prediction; / const estimate = / p.estimated_modal_price_inr_per_quintal != null / ? `Experimental price estimate for ${p.date}: ₹${fmt( / p.es..."
-      }
-    },
-    {
-      "type": "save",
-      "path": "static/app.js",
-      "toPath": "",
-      "summary": "",
-      "recordedAt": "2026-12-21T12:01:05.693Z",
-      "recordedAtEpochMs": 1797854465693,
-      "before": null,
-      "after": null,
-      "diff": null
     }
   ],
   "hotFiles": [
     {
+      "filePath": ".env",
+      "count": 10
+    },
+    {
       "filePath": "app.py",
-      "count": 11
+      "count": 7
+    },
+    {
+      "filePath": ".env.example",
+      "count": 6
     },
     {
       "filePath": "static/app.js",
@@ -91666,48 +94273,45 @@
     },
     {
       "filePath": "agri_live.py",
-      "count": 4
-    },
-    {
-      "filePath": "requirements.txt",
-      "count": 4
-    },
-    {
-      "filePath": ".env",
-      "count": 3
-    },
-    {
-      "filePath": ".gitignore",
       "count": 2
     },
     {
       "filePath": "fix_market_csv.py",
       "count": 2
+    },
+    {
+      "filePath": "apply_mongodb_update.py",
+      "count": 1
     }
   ],
   "git": {
     "available": true,
     "branch": "main",
-    "headSummary": "2026-12-21 a6b8f9e Commit",
-    "statusSummary": "6 modifieds, 4 untrackeds",
-    "changedFileCount": 10,
+    "headSummary": "2026-12-21 74553b5 Changes",
+    "statusSummary": "9 modifieds, 6 untrackeds",
+    "changedFileCount": 15,
     "statusLines": [
+      "M .gitignore",
       "M app.py",
       "M graphify-out/WORKSPACE_MEMORY.md",
+      "M requirements.txt",
       "M services.py",
       "M static/app.js",
+      "M templates/index.html",
       "M workspace.json",
       "M workspacememory.md",
-      "?? .venv_colab/",
-      "?? agri_live.py",
-      "?? data/SeedSelect_Market_Prices_2026-12-21.csv",
-      "?? fix_market_csv.py"
+      "?? .python-version",
+      "?? apply_mongodb_update.py",
+      "?? migrate_farmer_records.py",
+      "?? mongo_store.py",
+      "?? prepare_host.py",
+      "?? templates/auth.html"
     ],
     "error": ""
   },
   "github": {
     "available": true,
-    "summary": "GitHub Repository: Praneeth3105/Seed-Select-Crop-Recommendation-System\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- a6b8f9e by Praneeth3105 on 2026-12-21\n  Commit\n\nURL: https://github.com/Praneeth3105/Seed-Select-Crop-Recommendation-System"
+    "summary": "GitHub Repository: Praneeth3105/Seed-Select-Crop-Recommendation-System\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 74553b5 by Praneeth3105 on 2026-12-21\n  Changes\n\nURL: https://github.com/Praneeth3105/Seed-Select-Crop-Recommendation-System"
   },
   "graphify": {
     "reportAvailable": false,

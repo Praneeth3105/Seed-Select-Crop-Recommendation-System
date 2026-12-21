@@ -16,7 +16,7 @@
     <button type="button" data-page="farm" class="nav"><span>▤</span> Farmer records</button>
     <button type="button" data-page="models" class="nav"><span>◎</span> Model health</button>
   </nav>
-  <div class="side-note"><span class="status-dot"></span> Local workspace<br><small>Private farm records remain on this computer.</small></div>
+  <div class="side-note"><span class="status-dot"></span> Cloud workspace<br><small>Signed in as {{ account.username }}{% if account.role == "admin" %} (admin){% endif %}. Your farm records are private.</small><form method="post" action="{{ url_for('logout') }}"><input type="hidden" name="csrf" value="{{ token }}"><button class="button secondary small" type="submit">Sign out</button></form></div>
 </aside>
 <main class="workspace">
   <header class="topbar"><div><span class="eyebrow">SEEDSELECT / DECISION WORKSPACE</span><h1 id="pageTitle">Crop recommendation</h1></div><button id="refreshStatus" type="button" class="button secondary small">Refresh model status</button></header>
@@ -31,7 +31,7 @@
             <label>State<select id="recState" name="state">{% for s in states %}<option {% if s=='Andhra Pradesh' %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
             <label>Growing season<select id="recSeason" name="season"><option>Kharif</option><option>Rabi</option><option>Zaid</option></select></label>
           </div>
-          <label>Farmer ID <small>(optional, pseudonymous)</small><input id="recFarmer" name="farmer_id" maxlength="60" placeholder="e.g. FARM-001"></label>
+          <input type="hidden" id="recFarmer" name="farmer_id" value="{{ account._id }}"><p class="help">Your farming experience: <strong id="experienceLabel">{{ experiences[account.experience] }}</strong> · Update in Farmer records.</p>
           <div class="section-heading"><h4>Soil type</h4><span id="soilSource" class="tag neutral">Manual selection</span></div>
           <label class="upload" id="dropZone"><img id="imagePreview" alt="Selected soil image" hidden><span id="uploadLabel"><strong>Choose a soil photograph</strong><small>JPEG, PNG or WebP · up to 6 MB</small></span><input id="soilImage" type="file" accept="image/jpeg,image/png,image/webp,image/bmp,image/tiff"></label>
           <button class="button secondary" id="classifyBtn" type="button">Classify soil image</button>
@@ -55,7 +55,7 @@
       <div class="results-stack">
         <div class="panel"><div class="section-heading"><h3>Crop predictions</h3><span class="tag neutral">Numeric ML</span></div><div id="cropResult" class="empty">Enter your measured soil and climate values to see ranked crop predictions.</div></div>
         <div class="panel"><div class="section-heading"><h3>Seed variety recommendations</h3><span class="tag neutral">Regional guidance</span></div><div id="varietyResult" class="empty">Choose a region, season and soil type to find suitable candidates for local review.</div></div>
-        <div class="panel"><h3>Farmer experience</h3><div id="experienceResult" class="empty">Add prior consented harvest records with a farmer ID to find experience-based evidence.</div></div>
+        <div class="panel"><h3>Farmer experience</h3><div id="experienceResult" class="empty">Add prior consented harvest records in your account to find experience-based evidence.</div></div>
         <div class="panel muted"><h3>Before planting</h3><p>Confirm the cultivar, local water conditions and soil chemistry with agricultural extension. A model score is not a guarantee of yield or crop suitability.</p></div>
       </div>
     </div>
@@ -81,28 +81,29 @@
     </div>
   </section>
   <section id="market" class="page">
-    <div class="intro"><h2>Local market and agricultural trends</h2><p>Compare actual mandi price records, local buyer demand, market arrivals and production. Demo data is opt-in and clearly identified.</p></div>
+    <div class="intro"><h2>Local market and agricultural trends</h2><p>Compare actual mandi price records, local buyer demand, market arrivals and production. Only observed datasets are used.</p></div>
     <div class="panel">
       <form id="marketForm"><div class="form-grid four">
         <label>State<select name="state" id="marketState">{% for s in states %}<option {% if s=='Andhra Pradesh' %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
         <label>Crop<select name="crop" id="marketCrop">{% for c in crops %}<option value="{{ c }}" {% if c=='rice' %}selected{% endif %}>{{ c|title }}</option>{% endfor %}</select></label>
         <label>Analysis<select name="kind" id="marketKind"><option value="market">Market price history</option><option value="demand">Historical demand</option><option value="production">District yield</option></select></label>
         <button type="submit" class="button primary">View trends</button>
-      </div><label>District or city (optional exact match)<input name="district" id="marketDistrict" maxlength="100" placeholder="e.g. Guntur"></label><label class="check"><input name="demo" id="demoToggle" type="checkbox"> Use simulated demonstration data</label></form>
+      </div><label>District or city (optional exact match)<input name="district" id="marketDistrict" maxlength="100" placeholder="e.g. Guntur"></label></form>
       <div class="actions"><button id="liveMandi" type="button" class="button secondary">Fetch government mandi prices</button><a href="/api/template/market" class="button ghost" id="schemaLink">Download CSV schema</a></div>
       <div id="marketMessage" class="result" aria-live="polite"></div>
     </div>
     <div class="panel"><div class="section-heading"><h3>Historical trend</h3><span id="marketTag" class="tag neutral">No data requested</span></div><div id="marketChart" class="empty">Choose a data source and run analysis.</div></div>
     <div class="panel"><h3>Records</h3><div id="marketRecords" class="empty">No records loaded.</div></div>
-    <div class="panel"><h3>Import your observed data</h3><form id="importForm"><div class="form-grid"><label>Dataset<select name="kind"><option value="market">Market prices</option><option value="demand">Buyer demand</option><option value="production">Production / yield</option></select></label><label>CSV file<input name="file" type="file" accept=".csv,text/csv" required></label></div><label class="check"><input type="checkbox" name="confirm" required> I confirm these are actual observations, not generated demo records.</label><button class="button primary" type="submit">Import records</button><div id="importMsg" class="result" aria-live="polite"></div></form><p class="help">Import replaces the previous file of that category. Use the downloadable schema. Standard AGMARKNET price headers are accepted; actual data is still user-supplied and not independently verified.</p></div>
+    {% if account.role == "admin" %}<div class="panel"><h3>Import your observed data</h3><form id="importForm"><div class="form-grid"><label>Dataset<select name="kind"><option value="market">Market prices</option><option value="demand">Buyer demand</option><option value="production">Production / yield</option></select></label><label>CSV file<input name="file" type="file" accept=".csv,text/csv" required></label></div><label class="check"><input type="checkbox" name="confirm" required> I confirm these are actual observations, not generated demo records.</label><button class="button primary" type="submit">Import records</button><div id="importMsg" class="result" aria-live="polite"></div></form><p class="help">Import replaces the previous file of that category. Use the downloadable schema. Standard AGMARKNET price headers are accepted; actual data is still user-supplied and not independently verified. The shared data is stored in MongoDB.</p></div>{% else %}<div class="panel"><p>Shared observed data is maintained by the administrator.</p></div>{% endif %}
   </section>
   <section id="farm" class="page">
-    <div class="intro"><h2>Farmer experience and feedback</h2><p>Record actual outcomes with consent and pseudonymous IDs. Prior user-reported observations support contextual recommendations; retraining requires a separate validated process.</p></div>
+    <div class="intro"><h2>Farmer experience and feedback</h2><p>Record actual outcomes with consent in your own cloud account. Prior user-reported observations support contextual recommendations; retraining requires a separate validated process.</p></div>
+    <div class="panel"><h3>Farming experience</h3><form id="profileForm" class="form-grid"><label>Years of farming<select name="experience" required>{% for key, label in experiences.items() %}<option value="{{ key }}" {% if key == account.experience %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label><button class="button primary" type="submit">Save experience</button></form><div id="profileMsg" class="result" aria-live="polite"></div><p class="help">Your experience level is self-reported. The recommendation uses your actual matching past harvests and feedback, not years alone.</p></div>
     <div class="columns equal">
       <div class="panel">
         <h3>Add previous harvest</h3>
         <form id="historyForm">
-          <label>Farmer ID<input name="farmer_id" required maxlength="60" placeholder="FARM-001"></label>
+          <input type="hidden" name="farmer_id" value="{{ account._id }}">
           <div class="form-grid">
             <label>State<select name="state">{% for s in states %}<option {% if s=='Andhra Pradesh' %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
             <label>District / city<input name="city" maxlength="100"></label>
@@ -116,13 +117,13 @@
             <label>Actual harvest (kg)<input name="harvest_kg" type="number" min="0" step="any" required></label>
           </div>
           <label>Observed outcome<select name="outcome"><option value="successful">Successful</option><option value="partial_loss">Partial loss</option><option value="failure">Failure</option></select></label>
-          <label class="check"><input name="consent" type="checkbox" required> I consent to saving this actual harvest record locally.</label>
+          <label class="check"><input name="consent" type="checkbox" required> I consent to saving this actual harvest record in my private cloud account.</label>
           <button class="button primary full" type="submit">Save harvest record</button><div id="historyMsg" class="result" aria-live="polite"></div>
         </form>
       </div>
       <div class="panel"><h3>Give recommendation feedback</h3>
         <form id="feedbackForm">
-          <label>Farmer ID<input name="farmer_id" required maxlength="60" placeholder="FARM-001"></label>
+          <input type="hidden" name="farmer_id" value="{{ account._id }}">
           <div class="form-grid">
             <label>State<select name="state">{% for s in states %}<option {% if s=='Andhra Pradesh' %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
             <label>Season<select name="season"><option>Kharif</option><option>Rabi</option><option>Zaid</option></select></label>
@@ -134,12 +135,12 @@
             <label>Observed outcome<select name="observed_outcome"><option value="not_observed">Not observed yet</option><option value="successful">Successful</option><option value="partial_loss">Partial loss</option><option value="failure">Failure</option></select></label>
           </div>
           <label>Feedback<textarea name="feedback_text" rows="3" maxlength="1000" placeholder="What worked well?"></textarea></label>
-          <label class="check"><input name="consent" type="checkbox" required> I consent to saving this actual feedback locally.</label>
+          <label class="check"><input name="consent" type="checkbox" required> I consent to saving this actual feedback in my private cloud account.</label>
           <button class="button primary full" type="submit">Save feedback</button><div id="feedbackMsg" class="result" aria-live="polite"></div>
         </form>
       </div>
     </div>
-    <div class="panel"><h3>Saved records</h3><form id="recordForm" class="form-grid"><label>Farmer ID<input name="farmer_id" maxlength="60" required></label><button type="submit" class="button primary">View saved records</button></form><div class="actions"><button id="downloadHistory" class="button secondary" type="button">Download harvest CSV</button><button id="downloadFeedback" class="button secondary" type="button">Download feedback CSV</button></div><div id="savedRecords" class="empty">Enter your farmer ID.</div></div>
+    <div class="panel"><h3>Saved records</h3><form id="recordForm" class="form-grid"><input type="hidden" name="farmer_id" value="{{ account._id }}"><button type="submit" class="button primary">View saved records</button></form><div class="actions"><button id="downloadHistory" class="button secondary" type="button">Download harvest CSV</button><button id="downloadFeedback" class="button secondary" type="button">Download feedback CSV</button></div><div id="savedRecords" class="empty">Select View saved records.</div></div>
   </section>
   <section id="models" class="page">
     <div class="intro"><h2>Model health and deployment</h2><p>Review installed models, test results and data sources.</p></div>
@@ -147,7 +148,7 @@
     <div class="panel"><h3>Measured model metrics</h3><div id="metricsTable" class="empty">Model metrics are shown only from installed artifacts or locally recreated crop training.</div><p class="help">Soil scores use the evaluation protocol shown in the table; an independent original-photo test is needed for field validation. Crop CSV scores describe held-out dataset performance.</p></div>
     <div class="panel"><h3>Data sources and evaluation</h3><details class="source-details"><summary>View dataset and evaluation notes</summary><p>Soil training uses existing augmented images; independent testing is recommended. Seed variety recommendations combine curated regional guidance with model scores. Simulated market and farmer datasets are explicitly labelled and are not observational evidence. Imported observations are user-supplied. Feedback supports contextual ranking and future reviewed retraining. Weather indicators are not calibrated crop-failure probabilities.</p></details></div>
   </section>
-  <footer>SeedSelect · Local agricultural decision support · Verify recommendations before field use</footer>
+  <footer>SeedSelect · Cloud agricultural decision support · Verify recommendations before field use</footer>
 </main>
 <script src="{{ url_for('static',filename='app.js') }}" defer></script>
 </body></html>

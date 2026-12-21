@@ -7,3 +7,6 @@ Pillow>=10.4,<14
 opencv-python-headless>=4.10,<6
 requests>=2.32,<3
 python-dotenv>=1.0,<2
+pymongo>=4.8,<5
+dnspython>=2.6,<3
+gunicorn>=23,<24

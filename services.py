@@ -166,16 +166,15 @@ IMPORTS={
     'demand':('Historical Demand REAL TEMPLATE.csv','Historical Demand DEMO.csv',['state','city','crop','month','buyer_requested_kg','market_arrivals_kg','quantity_sold_kg','source']),
     'production':('District Production REAL TEMPLATE.csv','District Production DEMO.csv',['state','district','year','season','crop','area_ha','production_tonnes','source'])
 }
+# Set by the hosted app to keep validated shared observations in MongoDB.
+DATASET_BACKEND = None
+
 def import_records(kind,content):
     if kind not in IMPORTS:raise ValueError('Unknown dataset category.')
     if not content:raise ValueError('Choose a CSV file.')
     if not len(content)<=8_000_000:raise ValueError('CSV must be less than 8 MB.')
     frame=pd.read_csv(io.BytesIO(content),encoding='utf-8-sig')
-    # frame.columns=[str(x).strip().lower() for x in frame.columns]
-    frame.columns = [
-    str(x).strip().lower().replace("_x0020_", "_")
-    for x in frame.columns
-]
+    frame.columns=[str(c).strip().lower().replace('_x0020_','_') for c in frame.columns]
     # Standard AGMARKNET column aliases.
     if kind=='market':
         aliases={'state':'state','district':'district','market':'market','commodity':'crop','variety':'variety',
@@ -242,13 +241,22 @@ def import_records(kind,content):
         if frame.duplicated(subset=category).any():
             raise ValueError('Conflicting production totals for the same district, crop, season and year. Resolve the conflicting observations before import.')
     frame['data_status']='user_imported_observations_unverified'
-    p=STORAGE/(kind+'_import.csv');tmp=p.with_suffix('.tmp');frame.to_csv(tmp,index=False);tmp.replace(p)
+    if DATASET_BACKEND is not None:
+        DATASET_BACKEND.save_dataset(kind, frame.to_csv(index=False).encode('utf-8'), len(frame))
+    else:
+        STORAGE.mkdir(parents=True, exist_ok=True)
+        p=STORAGE/(kind+'_import.csv');tmp=p.with_suffix('.tmp');frame.to_csv(tmp,index=False);tmp.replace(p)
     return len(frame)
 def analytics(kind,state,crop,demo=False,district=None):
     if kind not in IMPORTS:raise ValueError('Unknown category.')
-    filename=DATA/IMPORTS[kind][1] if demo else STORAGE/(kind+'_import.csv')
-    if not filename.exists():return {'rows':[],'series':[],'status':'not_available','note':'No observed CSV imported. Import an actual dataset for this analysis.'}
-    frame=pd.read_csv(filename).drop_duplicates()
+    if DATASET_BACKEND is not None and not demo:
+        content=DATASET_BACKEND.load_dataset(kind)
+        if content is None:return {'rows':[],'series':[],'status':'not_available','note':'No observed CSV imported. Ask the administrator to import actual records.'}
+        frame=pd.read_csv(io.BytesIO(content)).drop_duplicates()
+    else:
+        filename=DATA/IMPORTS[kind][1] if demo else STORAGE/(kind+'_import.csv')
+        if not filename.exists():return {'rows':[],'series':[],'status':'not_available','note':'No observed CSV imported. Import an actual dataset for this analysis.'}
+        frame=pd.read_csv(filename).drop_duplicates()
     if state:frame=frame[frame.state.astype(str).str.strip().str.casefold()==state.strip().casefold()]
     if crop:frame=frame[frame.crop.map(normalise_crop)==normalise_crop(crop)]
     if district:
