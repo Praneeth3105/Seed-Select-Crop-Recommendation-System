@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T16:44:11.243Z",
-  "generatedAtEpochMs": 1797871451243,
+  "generatedAt": "2026-12-22T15:13:27.681Z",
+  "generatedAtEpochMs": 1797952407681,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -14,7 +14,7 @@
   "workspace": {
     "name": "Seed Select Flask",
     "root": "d:\\Engineering Projects\\Seed Select Crop Recomendation System\\Seed Select Flask\\Seed Select Flask",
-    "activeFile": ".env",
+    "activeFile": "README.md",
     "refreshReason": "tracked-change",
     "outputFiles": {
       "markdown": "graphify-out/WORKSPACE_MEMORY.md",
@@ -22,9 +22,10 @@
       "structuredManifest": "workspace.json"
     },
     "suggestedStartingPoints": [
+      "README.md",
       ".env",
-      "app.py",
       ".env.example",
+      "app.py",
       "static/app.js",
       "services.py",
       "agri_live.py",
@@ -32,8 +33,7 @@
       "apply_mongodb_update.py",
       ".gitignore",
       ".seedselect-backup-20261221-215050-049320/.gitignore",
-      ".venv/Lib/site-packages/flask/sansio/README.md",
-      ".venv/Lib/site-packages/sklearn/externals/array_api_compat/README.md"
+      ".venv/Lib/site-packages/flask/sansio/README.md"
     ],
     "stats": {
       "totalFiles": 15601,
@@ -93730,7 +93730,7 @@
     "error": "package.json was not found."
   },
   "currentStack": {
-    "lastActivityAt": "2026-12-21T16:44:06.234Z",
+    "lastActivityAt": "2026-12-22T15:13:23.034Z",
     "trackedChangeCount": 40,
     "trackedFileSnapshotCount": 12,
     "changeTypeCounts": {
@@ -93741,6 +93741,14 @@
     }
   },
   "trackedSnapshots": [
+    {
+      "filePath": "README.md",
+      "updatedAt": 1797952403034,
+      "lineCount": 852,
+      "charCount": 48360,
+      "hash": "620acec827b8",
+      "preview": "# 🌱 SeedSelect — Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support system that combines soil-image classification, machine-learning crop prediction, region-..."
+    },
     {
       "filePath": ".env",
       "updatedAt": 1797871446234,
@@ -93796,17 +93804,41 @@
       "charCount": 27571,
       "hash": "3a820f2d10ab",
       "preview": "\"use strict\"; / const $ = (id) => document.getElementById(id), / token = document.querySelector(\"meta[name=seedselect-token]\").content; / const titles = { / recommend: \"Crop recommendation\", / weather: \"Weather & risk..."
-    },
-    {
-      "filePath": "app.py",
-      "updatedAt": 1797854968148,
-      "lineCount": 189,
-      "charCount": 10158,
-      "hash": "e4baf41ce866",
-      "preview": "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /..."
     }
   ],
   "recentChanges": [
+    {
+      "type": "save",
+      "path": "README.md",
+      "toPath": "",
+      "summary": "Line 1: replaced 333 lines with 850 lines.",
+      "recordedAt": "2026-12-22T15:13:23.034Z",
+      "recordedAtEpochMs": 1797952403034,
+      "before": {
+        "kind": "text",
+        "lineCount": 335,
+        "charCount": 14812,
+        "hash": "0b6710a7ace1",
+        "preview": "# SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning f...",
+        "updatedAt": 1797952403034
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 852,
+        "charCount": 48360,
+        "hash": "620acec827b8",
+        "preview": "# 🌱 SeedSelect — Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support system that combines soil-image classification, machine-learning crop prediction, region-...",
+        "updatedAt": 1797952403034
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 333,
+        "addedLines": 850,
+        "summary": "Line 1: replaced 333 lines with 850 lines.",
+        "beforeFragment": "SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil im...",
+        "afterFragment": "🌱 SeedSelect — Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support system that combines soil-image classification, mac..."
+      }
+    },
     {
       "type": "save",
       "path": ".env",
@@ -94216,38 +94248,6 @@
         "sizeBytes": 150131
       },
       "diff": null
-    },
-    {
-      "type": "save",
-      "path": "fix_market_csv.py",
-      "toPath": "",
-      "summary": "Line 1: inserted 85 lines.",
-      "recordedAt": "2026-12-21T12:55:59.955Z",
-      "recordedAtEpochMs": 1797857759955,
-      "before": {
-        "kind": "text",
-        "lineCount": 0,
-        "charCount": 0,
-        "hash": "empty",
-        "preview": "",
-        "updatedAt": 1797857759954
-      },
-      "after": {
-        "kind": "text",
-        "lineCount": 85,
-        "charCount": 4109,
-        "hash": "3053df80db61",
-        "preview": "from pathlib import Path / import ast / import shutil / root = Path.cwd() / services_path = root / \"services.py\" / live_path = root / \"agri_live.py\" / js_path = root / \"static\" / \"app.js\" / for path in (services_path,...",
-        "updatedAt": 1797857759955
-      },
-      "diff": {
-        "lineStart": 1,
-        "removedLines": 0,
-        "addedLines": 85,
-        "summary": "Line 1: inserted 85 lines.",
-        "beforeFragment": "",
-        "afterFragment": "from pathlib import Path / import ast / import shutil / root = Path.cwd() / services_path = root / \"services.py\" / live_path = root / \"agri_live.py\" / js_path = root / \"static\"..."
-      }
     }
   ],
   "hotFiles": [
@@ -94256,11 +94256,11 @@
       "count": 10
     },
     {
-      "filePath": "app.py",
-      "count": 7
+      "filePath": ".env.example",
+      "count": 6
     },
     {
-      "filePath": ".env.example",
+      "filePath": "app.py",
       "count": 6
     },
     {
@@ -94287,31 +94287,20 @@
   "git": {
     "available": true,
     "branch": "main",
-    "headSummary": "2026-12-21 74553b5 Changes",
-    "statusSummary": "9 modifieds, 6 untrackeds",
-    "changedFileCount": 15,
+    "headSummary": "2026-12-21 d15543d Trained and Inmproived Data",
+    "statusSummary": "4 modifieds",
+    "changedFileCount": 4,
     "statusLines": [
-      "M .gitignore",
-      "M app.py",
+      "M README.md",
       "M graphify-out/WORKSPACE_MEMORY.md",
-      "M requirements.txt",
-      "M services.py",
-      "M static/app.js",
-      "M templates/index.html",
       "M workspace.json",
-      "M workspacememory.md",
-      "?? .python-version",
-      "?? apply_mongodb_update.py",
-      "?? migrate_farmer_records.py",
-      "?? mongo_store.py",
-      "?? prepare_host.py",
-      "?? templates/auth.html"
+      "M workspacememory.md"
     ],
     "error": ""
   },
   "github": {
     "available": true,
-    "summary": "GitHub Repository: Praneeth3105/Seed-Select-Crop-Recommendation-System\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 74553b5 by Praneeth3105 on 2026-12-21\n  Changes\n\nURL: https://github.com/Praneeth3105/Seed-Select-Crop-Recommendation-System"
+    "summary": "GitHub Repository: Praneeth3105/Seed-Select-Crop-Recommendation-System\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- d15543d by Praneeth3105 on 2026-12-21\n  Trained and Inmproived Data\n\nURL: https://github.com/Praneeth3105/Seed-Select-Crop-Recommendation-System"
   },
   "graphify": {
     "reportAvailable": false,

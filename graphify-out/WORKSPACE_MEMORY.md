@@ -1,6 +1,6 @@
 # Workspace Memory
 This file is maintained automatically by Code Janitor so Claude, Codex, Bob, and any other AI agent can reuse repo context without rescanning everything from scratch.
-Generated: 2026-12-21T16:44:11.243Z
+Generated: 2026-12-22T15:13:27.681Z
 Workspace: Seed Select Flask
 Workspace root: d:\Engineering Projects\Seed Select Crop Recomendation System\Seed Select Flask\Seed Select Flask
 Refresh reason: tracked-change
@@ -16,13 +16,13 @@ Structured manifest: workspace.json
 - Audience: any AI agent working in this repository can treat this file as the current handoff ledger.
 - Graphify report: not available yet
 - Graphify graph: not available yet
-- Last activity: 2026-12-21T16:44:06.234Z
+- Last activity: 2026-12-22T15:13:23.034Z
 ## Workspace Focus
-- Active file in focus: .env
-- Hottest files right now: .env (10), app.py (7), .env.example (6), static/app.js (6)
-- Suggested starting points: .env, app.py, .env.example, static/app.js, services.py, agri_live.py
+- Active file in focus: README.md
+- Hottest files right now: .env (10), .env.example (6), app.py (6), static/app.js (6)
+- Suggested starting points: README.md, .env, .env.example, app.py, static/app.js, services.py
 ## Current Workspace
-- Active file: .env
+- Active file: README.md
 - Tracked files in snapshot: 15601
 - Top-level areas: .venv (8242), .venv_colab (7279), [root] (24), data (18), models (15), .seedselect-backup-20261221-215050-049320 (6), cloud_server_template (6), storage (6)
 - Primary file types: .py (9648), [no extension] (2139), .pyi (650), .pyd (517), .lib (268), .a (224), .mat (220), .gz (194)
@@ -33,8 +33,11 @@ Structured manifest: workspace.json
 - Logged change events: 40
 - Change mix: save (35), create (3), delete (1), rename (1)
 - Remembered file snapshots: 12
-- Working tree summary: 9 modifieds, 6 untrackeds
+- Working tree summary: 4 modifieds
 ## Tracked Snapshots
+- README.md | 852 lines | 48360 chars | hash 620acec827b8
+  Last snapshot: 2026-12-22T15:13:23.034Z
+  Preview: "# 🌱 SeedSelect — Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support system that combines soil-image classification, machine-learning crop prediction, region-..."
 - .env | 12 lines | 734 chars | hash 5aa4dabf9935
   Last snapshot: 2026-12-21T16:44:06.234Z
   Preview: "MONGODB_URI=mongodb://muvvalapraneeth_db_user:JTUdt2qn2LCscnNw@ac-5xekd7o-shard-00-00.8owv3sk.mongodb.net:27017,ac-5xekd7o-shard-00-01.8owv3sk.mongodb.net:27017,ac-5xekd7o-shard-00-02.8owv3sk.mongodb.net:27017/?ssl=tr..."
@@ -56,11 +59,15 @@ Structured manifest: workspace.json
 - static/app.js | 858 lines | 27571 chars | hash 3a820f2d10ab
   Last snapshot: 2026-12-21T12:13:05.970Z
   Preview: ""use strict"; / const $ = (id) => document.getElementById(id), / token = document.querySelector("meta[name=seedselect-token]").content; / const titles = { / recommend: "Crop recommendation", / weather: "Weather & risk..."
-- app.py | 189 lines | 10158 chars | hash e4baf41ce866
-  Last snapshot: 2026-12-21T12:09:28.148Z
-  Preview: "import io, os, json, csv, secrets / from datetime import date / from pathlib import Path / import pandas as pd / from flask import Flask, render_template, request, jsonify, Response / from dotenv import load_dotenv /..."
 
 ## Recent Changes
+### 2026-12-22T15:13:23.034Z | saved | README.md
+- Summary: Line 1: replaced 333 lines with 850 lines.
+- Before: 335 lines | 14,812 chars | hash 0b6710a7ace1 | preview: "# SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil image classification, machine learning f..."
+- After: 852 lines | 48,360 chars | hash 620acec827b8 | preview: "# 🌱 SeedSelect — Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support system that combines soil-image classification, machine-learning crop prediction, region-..."
+- Previous fragment: "SeedSelect / ## Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support application that combines deep learning for soil im..."
+- Current fragment: "🌱 SeedSelect — Crop Variety Recommendation for Region and Season / SeedSelect is a Flask-based agricultural decision-support system that combines soil-image classification, mac..."
+
 ### 2026-12-21T16:44:06.234Z | saved | .env
 - Summary: Line 1: replaced 1 line with 1 line.
 - Before: 12 lines | 544 chars | hash a21ddd9a235f | preview: "MONGODB_URI=mongodb+srv://muvvalapraneeth_db_user:rC7K6pWmg1gdqlNc@cluster0.halywci.mongodb.net / MONGODB_DB=seedselect / SECRET_KEY=0047cb1b0dab383452d20c2420be56616ad72798a8f7efa8ac6e5f1d6c9770a9 / ADMIN_USERNAME=se..."
@@ -147,17 +154,11 @@ Structured manifest: workspace.json
 - Summary: Created file.
 - After: 2429 lines | 150,029 chars | hash 2366400a700b | preview: """"SeedSelect cloud update: complete replacement source files, no project ZIP. / Place this script next to the existing app.py and run it once. / It does NOT upload your files or contain your credentials. / """ / from..."
 
-### 2026-12-21T12:55:59.955Z | saved | fix_market_csv.py
-- Summary: Line 1: inserted 85 lines.
-- Before: 0 lines | 0 chars | hash empty
-- After: 85 lines | 4,109 chars | hash 3053df80db61 | preview: "from pathlib import Path / import ast / import shutil / root = Path.cwd() / services_path = root / "services.py" / live_path = root / "agri_live.py" / js_path = root / "static" / "app.js" / for path in (services_path,..."
-- Current fragment: "from pathlib import Path / import ast / import shutil / root = Path.cwd() / services_path = root / "services.py" / live_path = root / "agri_live.py" / js_path = root / "static"..."
-
 
 ## Hot Files
 - .env (10 tracked changes)
-- app.py (7 tracked changes)
 - .env.example (6 tracked changes)
+- app.py (6 tracked changes)
 - static/app.js (6 tracked changes)
 - services.py (5 tracked changes)
 - agri_live.py (2 tracked changes)
@@ -166,21 +167,12 @@ Structured manifest: workspace.json
 
 ## Git Snapshot
 - Branch: main
-- HEAD: 2026-12-21 74553b5 Changes
-- Working tree summary: 9 modifieds, 6 untrackeds
-- M .gitignore
-- M app.py
+- HEAD: 2026-12-21 d15543d Trained and Inmproived Data
+- Working tree summary: 4 modifieds
+- M README.md
 - M graphify-out/WORKSPACE_MEMORY.md
-- M requirements.txt
-- M services.py
-- M static/app.js
-- M templates/index.html
 - M workspace.json
 - M workspacememory.md
-- ?? .python-version
-- ?? apply_mongodb_update.py
-- ?? migrate_farmer_records.py
-- Additional git status lines were omitted for brevity.
 
 ## GitHub Snapshot
 GitHub Repository: Praneeth3105/Seed-Select-Crop-Recommendation-System
@@ -188,8 +180,8 @@ Visibility: public | Default branch: main
 Stars: 0 | Forks: 0 | Open issues: 0
 
 Latest commit on main:
-- 74553b5 by Praneeth3105 on 2026-12-21
-  Changes
+- d15543d by Praneeth3105 on 2026-12-21
+  Trained and Inmproived Data
 
 URL: https://github.com/Praneeth3105/Seed-Select-Crop-Recommendation-System
 
